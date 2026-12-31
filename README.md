@@ -7,8 +7,8 @@ Through the course you build **DeskMate**, a support assistant for a fictional o
 shop called Kestrel Bikes. Each lab adds one piece: an eval harness, retrieval, tools,
 structured extraction, a cost budget. This repo grows the same way, one lab at a time.
 
-> **Status:** early skeleton. It has the provider adapter, the model catalogue, sample data
-> and tests. The labs are added as the course lessons are written.
+> **Status:** early. It has the provider adapter, the model catalogue, sample data and the
+> first lab (the eval harness). More labs are added as the course lessons are written.
 
 > **How to use it:** do each lab yourself first, then compare with the code here. The
 > skill the course teaches is building and measuring. Copying skips both.
@@ -39,6 +39,24 @@ No key yet? Use the built-in fake provider to see the flow for free:
 ```bash
 LLM_PROVIDER=fake uv run python -m deskmate.hello "Can I return a bike after 20 days?"
 ```
+
+## Run the eval
+
+```bash
+LLM_PROVIDER=fake uv run python -m deskmate.evals      # free: the fake provider should fail
+uv run python -m deskmate.evals                        # your provider, code graders only
+uv run python -m deskmate.evals --judge                # add the model grader
+uv run python -m deskmate.evals --show safety-e30      # one case: the answer and each grade
+```
+
+The dataset is [data/evals/support-v0.jsonl](data/evals/support-v0.jsonl): 20 cases, of which
+10 are normal questions, 6 are edge cases and 4 are traps.
+
+## Labs
+
+| Tag | Lesson | Adds |
+|---|---|---|
+| `lab-101-040` | Your First Eval | `deskmate.assistant` (DeskMate v0), `deskmate.evals`, the 20-case dataset |
 
 ## Choosing a provider
 
@@ -132,8 +150,11 @@ src/deskmate/
   llm/            the provider interface and adapters
   models.yml      model names and prices
   hello.py        the first call
+  assistant.py    DeskMate v0: answers from the help centre articles
+  evals/          dataset loader, graders, runner
 data/
   helpdocs/       Kestrel Bikes help centre articles
+  evals/          eval datasets
   tickets.jsonl   sample support tickets
 tests/
 ```
