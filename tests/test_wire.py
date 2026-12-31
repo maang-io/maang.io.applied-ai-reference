@@ -3,9 +3,17 @@
 Each adapter is run against a fake HTTP transport. The test checks the request the
 adapter builds and that a canned response is read correctly. The canned responses
 follow each provider's documented format; they are not recordings of real calls.
+
+To run these against an adapter class of your own, name it in DESKMATE_ADAPTER. The class
+replaces the built-in adapter that has the same `name`; the other provider's tests still
+run against the built-in one.
+
+DESKMATE_ADAPTER=labs.provider_adapter.claude_adapter:ClaudeAdapter \\
+    uv run pytest tests/test_wire.py -k claude
 """
 
 import json
+import os
 
 import anthropic
 import httpx2
@@ -13,9 +21,25 @@ import openai
 import pytest
 from pydantic import BaseModel, ConfigDict
 
-from deskmate.llm import ToolSpec, tool_result, user
+from deskmate.llm import Message, ToolCall, ToolSpec, load_adapter, tool_result, user
 from deskmate.llm.anthropic_provider import AnthropicProvider
 from deskmate.llm.openai_provider import OpenAIProvider
+
+ADAPTER = os.environ.get("DESKMATE_ADAPTER")  # read once, at import
+_TARGET = load_adapter(ADAPTER) if ADAPTER else None
+
+
+def adapter_for(builtin):
+    """The class under test: the built-in one, or yours when it has the same `name`."""
+    return _TARGET if _TARGET is not None and _TARGET.name == builtin.name else builtin
+
+
+# Some tests cover things the lab does not ask for (token counting, the fallback option).
+# They run for the adapters in this repo and are skipped for a class of your own.
+reference_only = pytest.mark.skipif(
+    _TARGET is not None and not _TARGET.__module__.startswith("deskmate."),
+    reason="not part of the provider adapter lab",
+)
 
 ORDER_TOOL = ToolSpec(
     name="get_order_status",
@@ -56,7 +80,7 @@ def claude(handler):
         max_retries=0,
         http_client=anthropic.DefaultHttpxClient(transport=httpx2.MockTransport(wrapped)),
     )
-    return AnthropicProvider(client), seen
+    return adapter_for(AnthropicProvider)(client), seen
 
 
 def claude_message(content, stop_reason="end_turn", model="claude-haiku-5-5"):
@@ -132,11 +156,11 @@ def test_claude_tool_round_trip():
 
 
 def test_claude_groups_parallel_tool_results_in_one_message():
-    llm, _ = claude(lambda req: None)
-    from deskmate.llm import Message, ToolCall
+    body = claude_message([{"type": "text", "text": "Both shipped."}])
+    llm, seen = claude(lambda req: httpx2.Response(200, json=body))
 
     a, b = ToolCall("t1", "x", {}), ToolCall("t2", "x", {})
-    out = llm._messages(
+    llm.complete(
         [
             user("q"),
             Message("assistant", tool_calls=[a, b]),
@@ -144,6 +168,7 @@ def test_claude_groups_parallel_tool_results_in_one_message():
             tool_result(b, "2", is_error=True),
         ]
     )
+    out = seen[0]["messages"]
     assert len(out) == 3
     assert [r["tool_use_id"] for r in out[2]["content"]] == ["t1", "t2"]
     assert out[2]["content"][1]["is_error"] is True
@@ -192,6 +217,7 @@ def test_claude_structured():
     assert completion.usage.output_tokens == 3
 
 
+@reference_only
 def test_claude_larger_models_ask_for_server_fallback():
     body = claude_message([{"type": "text", "text": "ok"}], model="claude-opus-5-5")
     llm, seen = claude(lambda req: httpx2.Response(200, json=body))
@@ -202,6 +228,7 @@ def test_claude_larger_models_ask_for_server_fallback():
     assert "server-side-fallback-2026-07-01" in seen[0]["_beta"]
 
 
+@reference_only
 def test_claude_count_tokens():
     llm, seen = claude(lambda req: httpx2.Response(200, json={"input_tokens": 42}))
     count = llm.count_tokens([user("Where is order KB-204817?")], system="be brief")
@@ -236,7 +263,7 @@ def gpt(handler):
         max_retries=0,
         http_client=openai.DefaultHttpxClient(transport=httpx2.MockTransport(wrapped)),
     )
-    return OpenAIProvider(client), seen
+    return adapter_for(OpenAIProvider)(client), seen
 
 
 def gpt_response(message, finish_reason="stop"):
@@ -358,6 +385,7 @@ def test_openai_structured():
     assert triage == Triage(urgency="high", product_area="brakes")
 
 
+@reference_only
 def test_openai_count_tokens_says_why_it_cannot():
     llm, seen = gpt(lambda req: None)
     with pytest.raises(NotImplementedError, match="no token counting endpoint"):

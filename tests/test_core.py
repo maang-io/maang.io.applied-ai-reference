@@ -30,6 +30,15 @@ def test_fake_stream_joins_to_the_completion_text():
     assert "".join(pieces) == stream.completion.text == "one two three"
 
 
+def test_a_stream_you_stop_reading_has_no_completion():
+    stream = FakeProvider(["one two three"]).stream([user("count")])
+    for seen, _piece in enumerate(stream, start=1):
+        if seen == 2:
+            break
+    # The final result is built after the last piece. Stop early and there is none.
+    assert stream.completion is None
+
+
 def test_fake_structured_validates():
     llm = FakeProvider([{"urgency": "high", "product_area": "brakes"}])
     triage, completion = llm.structured([user("brakes failed")], Triage)

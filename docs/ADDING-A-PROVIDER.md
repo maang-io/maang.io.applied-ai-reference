@@ -33,5 +33,11 @@ A provider is one class with three methods. No lesson or lab changes when you ad
    [`tests/conformance/test_contract.py`](../tests/conformance/test_contract.py) and run
    `uv run pytest --live`. All four contract tests must pass.
 
+   While you are still writing the adapter, you can test the class before you register it.
+   Name it in `DESKMATE_ADAPTER` as `package.module:ClassName`:
+   `DESKMATE_ADAPTER=deskmate.llm.<name>_provider:<Class> uv run pytest --live tests/conformance -v`.
+   If its `name` is `anthropic` or `openai`, the offline shape tests in `tests/test_wire.py`
+   run against it too.
+
 If the provider speaks the OpenAI Chat Completions protocol, you may not need an adapter at
 all: set `OPENAI_BASE_URL` and use `LLM_PROVIDER=openai`.

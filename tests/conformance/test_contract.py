@@ -2,6 +2,11 @@
 
 uv run pytest --live                      # every provider you have a key for
 uv run pytest --live -k anthropic
+
+To run the contract against an adapter class of your own, name it in DESKMATE_ADAPTER:
+
+DESKMATE_ADAPTER=labs.provider_adapter.claude_adapter:ClaudeAdapter \\
+    uv run pytest --live tests/conformance -v
 """
 
 import os
@@ -9,15 +14,23 @@ import os
 import pytest
 from pydantic import BaseModel, ConfigDict
 
-from deskmate.llm import ToolSpec, get_provider, tool_result, user
+from deskmate.llm import ToolSpec, get_provider, load_adapter, tool_result, user
 
 LIVE_PROVIDERS = {"anthropic": "ANTHROPIC_API_KEY", "openai": "OPENAI_API_KEY"}
+# Read once, at import: the class under test when it is not one of the built-in providers.
+ADAPTER = os.environ.get("DESKMATE_ADAPTER")
 
 pytestmark = pytest.mark.live
 
 
-@pytest.fixture(params=sorted(LIVE_PROVIDERS))
+@pytest.fixture(params=[ADAPTER] if ADAPTER else sorted(LIVE_PROVIDERS))
 def llm(request):
+    if ADAPTER:
+        adapter = load_adapter(ADAPTER)
+        key = LIVE_PROVIDERS.get(adapter.name)
+        if key and not os.environ.get(key):
+            pytest.skip(f"{key} is not set")
+        return adapter()
     if not os.environ.get(LIVE_PROVIDERS[request.param]):
         pytest.skip(f"{LIVE_PROVIDERS[request.param]} is not set")
     return get_provider(request.param)

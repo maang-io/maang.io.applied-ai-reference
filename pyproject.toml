@@ -23,6 +23,7 @@ packages = ["src/deskmate"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]  # so the lab starters under labs/ can be imported by the tests
 markers = ["live: calls a real provider API and costs money (run with --live)"]
 
 [tool.ruff]

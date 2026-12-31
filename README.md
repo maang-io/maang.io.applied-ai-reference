@@ -7,9 +7,9 @@ Through the course you build **DeskMate**, a support assistant for a fictional o
 shop called Kestrel Bikes. Each lab adds one piece: an eval harness, retrieval, tools,
 structured extraction, a cost budget. This repo grows the same way, one lab at a time.
 
-> **Status:** early. It has the provider adapter, the model catalogue, sample data and three
-> labs (setup, the token and cost meter, the eval harness). More labs are added as the course
-> lessons are written.
+> **Status:** early. It has the provider adapter, the model catalogue, sample data and four
+> labs (setup, the token and cost meter, the provider adapter, the eval harness). More labs are
+> added as the course lessons are written.
 
 > **How to use it:** do each lab yourself first, then compare with the code here. The
 > skill the course teaches is building and measuring. Copying skips both.
@@ -92,12 +92,48 @@ DESKMATE_REPLAY=replay uv run python -m deskmate.meter --budget 0.0006
 In a replay the tokens and costs are the recorded ones. The times are near zero, because
 nothing is sent.
 
+## The raw SDKs, and writing the adapter yourself
+
+[examples/raw_sdk/](examples/raw_sdk/) shows the Claude and OpenAI SDKs side by side, with no
+adapter in between: messages and a system prompt, streaming, structured output and one tool
+call. It is the only place in this repo that calls an SDK outside the adapters.
+
+```bash
+uv run python examples/raw_sdk/messages_claude.py     # needs ANTHROPIC_API_KEY
+uv run python examples/raw_sdk/tool_call_openai.py    # needs OPENAI_API_KEY
+uv run pytest tests/test_raw_sdk_examples.py -v       # the same scripts against canned responses
+```
+
+The Claude scripts were run against the live API on 2026-12-30. The OpenAI scripts have been
+checked only against canned responses, never the live API.
+
+[labs/provider_adapter/](labs/provider_adapter/) is the starter for writing the adapter
+yourself: two classes whose three methods raise `NotImplementedError`. Name your class in
+`DESKMATE_ADAPTER` to run the tests against it, and in `LLM_PROVIDER` to run any lab on it:
+
+```bash
+DESKMATE_ADAPTER=labs.provider_adapter.claude_adapter:ClaudeAdapter \
+    uv run pytest tests/test_wire.py -k claude          # no key needed
+
+DESKMATE_ADAPTER=labs.provider_adapter.claude_adapter:ClaudeAdapter \
+    uv run pytest --live tests/conformance -v           # the real API
+
+LLM_PROVIDER=labs.provider_adapter.claude_adapter:ClaudeAdapter \
+    uv run python -m deskmate.hello "Can I return a bike after 20 days?"
+
+LLM_PROVIDER=fake uv run python labs/provider_adapter/try_it.py   # the three operations, free
+```
+
+This lab has no recorded run. In replay mode the adapter is never called, so a replay would
+pass with nothing written.
+
 ## Labs
 
 | Tag | Lesson | Adds |
 |---|---|---|
 | `lab-101-000` | The Applied AI Engineer | Setup, `deskmate.hello` (the first call), two recorded calls |
 | `lab-101-010` | How LLMs Behave | `count_tokens` on the adapters, `deskmate.tokens`, `deskmate.meter` (ledger, cost, budget), one recorded run |
+| `lab-101-020` | The API | `examples/raw_sdk/` (Claude and OpenAI SDKs side by side), `labs/provider_adapter/` (starter adapters), `DESKMATE_ADAPTER` and a class path in `LLM_PROVIDER` |
 | `lab-101-040` | Your First Eval | `deskmate.assistant` (DeskMate v0), `deskmate.evals`, the 20-case dataset, one recorded run |
 
 ## Choosing a provider
@@ -110,6 +146,7 @@ vendor. Set `LLM_PROVIDER`:
 | `anthropic` (default) | Claude, through the `anthropic` SDK | `ANTHROPIC_API_KEY` |
 | `openai` | OpenAI, through the `openai` SDK (Chat Completions) | `OPENAI_API_KEY` |
 | `fake` | Nothing. Echoes or follows a script. | none |
+| `package.module:ClassName` | Whatever that adapter class calls. Run from the repository root. | the one its SDK needs |
 
 Many other providers and local model servers speak the OpenAI Chat Completions protocol.
 To use one, keep `LLM_PROVIDER=openai` and set `OPENAI_BASE_URL`, `OPENAI_API_KEY` and
@@ -188,14 +225,15 @@ spend money by accident.
 
 | Tests | What they prove | Need a key |
 |---|---|---|
-| `tests/test_*.py` | The fake provider, cost maths, replay, and that each adapter builds the request shape its SDK expects and reads the response correctly. Responses are canned. | No |
+| `tests/test_*.py` | The fake provider, cost maths, replay, and that each adapter and each raw SDK example builds the request shape its SDK expects and reads the response correctly. Responses are canned. | No |
 | `tests/conformance/` | That a real provider behaves as the interface promises: text, streaming, structured output and a full tool round trip. | Yes: `uv run pytest --live` |
 
 The offline tests run on every push. The live tests cost a few cents and run by hand.
 
 **Live status.** The Claude adapter passed all four contract tests on 2026-12-30. The OpenAI
 adapter has passed only the offline shape tests: nobody has run it against the real API yet.
-Run `uv run pytest --live` with your own key before you rely on it.
+Run `uv run pytest --live` with your own key before you rely on it. The same is true of the
+`*_openai.py` scripts in `examples/raw_sdk/`.
 
 ## Layout
 
@@ -208,10 +246,14 @@ src/deskmate/
   meter.py        MeteredProvider: a ledger of tokens, cost and time, with a budget
   assistant.py    DeskMate v0: answers from the help centre articles
   evals/          dataset loader, graders, runner
+examples/
+  raw_sdk/        the Claude and OpenAI SDKs side by side, with no adapter
+labs/
+  provider_adapter/   starter classes for writing the adapter yourself
 data/
   helpdocs/       Kestrel Bikes help centre articles
   evals/          eval datasets
-recordings/       recorded live runs, for replay without a key
   tickets.jsonl   sample support tickets
+recordings/       recorded live runs, for replay without a key
 tests/
 ```
