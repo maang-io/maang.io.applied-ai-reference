@@ -68,6 +68,7 @@ will differ a little: model output varies from run to run.
 
 | Tag | Lesson | Adds |
 |---|---|---|
+| `lab-101-000` | The Applied AI Engineer | Setup, `deskmate.hello` (the first call), two recorded calls |
 | `lab-101-040` | Your First Eval | `deskmate.assistant` (DeskMate v0), `deskmate.evals`, the 20-case dataset, one recorded run |
 
 ## Choosing a provider

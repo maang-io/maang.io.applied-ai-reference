@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.2115900004282594,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I don't have Kestrel Bikes' exact return window in front of me, so I can't confirm whether a 20-day return is eligible. Please check the returns page on our website or contact our support team with your order number, and they can tell you your options.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 64,
+      "output_tokens": 150
+    }
+  }
+}

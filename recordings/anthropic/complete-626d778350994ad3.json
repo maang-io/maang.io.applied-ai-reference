@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.8886302905157208,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I'm DeskMate, Kestrel Bikes' support assistant. I can help with questions about our bikes, orders, shipping, returns, and other customer support needs. What can I help you with today?",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 58,
+      "output_tokens": 64
+    }
+  }
+}
