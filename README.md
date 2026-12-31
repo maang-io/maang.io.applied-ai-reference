@@ -47,6 +47,7 @@ LLM_PROVIDER=fake uv run python -m deskmate.evals      # free: the fake provider
 uv run python -m deskmate.evals                        # your provider, code graders only
 uv run python -m deskmate.evals --judge                # add the model grader
 uv run python -m deskmate.evals --show safety-e30      # one case: the answer and each grade
+uv run python -m deskmate.evals --save answers.jsonl   # every answer and grade, to check by hand
 ```
 
 The dataset is [data/evals/support-v0.jsonl](data/evals/support-v0.jsonl): 20 cases, of which

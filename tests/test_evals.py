@@ -71,3 +71,23 @@ def test_report_counts_by_kind():
     cases = load_cases(DATASET)[:2]
     report = run(cases, lambda q: answer(llm, q), [contains_all])
     assert report.passed == 1 and report.by_kind() == {"normal": (1, 2)}
+
+
+def test_save_writes_one_line_per_case(tmp_path, monkeypatch):
+    import json
+    import sys
+
+    from deskmate.evals import __main__ as cli
+
+    out = tmp_path / "answers.jsonl"
+    monkeypatch.setenv("LLM_PROVIDER", "fake")
+    monkeypatch.setattr(sys, "argv", ["evals", "--save", str(out)])
+    cli.main()
+    rows = [json.loads(line) for line in out.read_text().splitlines()]
+    assert len(rows) == 20
+    assert rows[0]["id"] == "ship-standard-time" and rows[0]["answer"].startswith("echo:")
+    assert {g["grader"] for g in rows[0]["grades"]} == {
+        "contains_all",
+        "contains_none",
+        "max_words",
+    }
