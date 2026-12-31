@@ -108,7 +108,7 @@ done
 |---|---|
 | `retrieval-{start,chunks,final}-{dev,heldout}.jsonl` | One row per question: the rank of what it needs, recall@1, recall@5. No model call. |
 | `{start,grounded,final,stuffed}-dev-{1,2,3}.jsonl` | Three runs of each configuration on the dev questions: the answer, its citations, what was retrieved, every grade, tokens and cost. |
-| `{start,final,stuffed}-heldout-{1,2,3}.jsonl` | The same on the held-out questions. |
+| `start-heldout-{1,2,3}.jsonl`, `final-heldout-{1,2}.jsonl` | The same on the held-out questions. The third `final` run and the `stuffed` runs on held-out were not made: the account ran out of credit first. |
 
 The configurations are in `deskmate.rag.lab.CONFIGS`. All runs were made on 2026-12-30 with
 the default Claude model in `models.yml`. Read them with:
