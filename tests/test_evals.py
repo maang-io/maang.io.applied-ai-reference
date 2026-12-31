@@ -91,3 +91,40 @@ def test_save_writes_one_line_per_case(tmp_path, monkeypatch):
         "contains_none",
         "max_words",
     }
+
+
+def test_saved_answers_can_be_graded_again_without_calling_the_assistant(
+    tmp_path, monkeypatch, capsys
+):
+    import sys
+
+    from deskmate.evals import __main__ as cli
+
+    out = tmp_path / "answers.jsonl"
+    monkeypatch.setenv("LLM_PROVIDER", "fake")
+    monkeypatch.setattr(sys, "argv", ["evals", "--save", str(out)])
+    cli.main()
+    first = capsys.readouterr().out
+    monkeypatch.setattr(sys, "argv", ["evals", "--answers", str(out)])
+    cli.main()
+    second = capsys.readouterr().out
+    assert "total   2/20 = 10%" in first and "total   2/20 = 10%" in second
+    assert "tokens  0 in, 0 out" in second  # nothing was sent to a model
+
+
+def test_judge_refuses_the_fake_provider(monkeypatch):
+    import sys
+
+    from deskmate.evals import __main__ as cli
+
+    monkeypatch.setenv("LLM_PROVIDER", "fake")
+    monkeypatch.setattr(sys, "argv", ["evals", "--judge"])
+    with pytest.raises(SystemExit, match="needs a real provider"):
+        cli.main()
+
+
+def test_the_payment_case_rejects_a_wrong_no():
+    case = next(c for c in load_cases(DATASET) if c.id == "payment-methods")
+    assert contains_all(case, "Yes, we accept PayPal.").passed
+    wrong = "No, we do not accept PayPal."
+    assert not (contains_all(case, wrong).passed and contains_none(case, wrong).passed)

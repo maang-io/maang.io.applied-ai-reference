@@ -26,7 +26,7 @@ def resolve_model(provider: str, model: str | None = None) -> str:
 
 
 def model_info(provider: str, model: str) -> dict[str, Any]:
-    return catalog()["providers"][provider]["models"].get(model, {})
+    return catalog()["providers"].get(provider, {}).get("models", {}).get(model, {})
 
 
 def cost_usd(provider: str, model: str, usage: Usage) -> float | None:

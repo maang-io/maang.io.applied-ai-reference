@@ -48,6 +48,7 @@ uv run python -m deskmate.evals                        # your provider, code gra
 uv run python -m deskmate.evals --judge                # add the model grader
 uv run python -m deskmate.evals --show safety-e30      # one case: the answer and each grade
 uv run python -m deskmate.evals --save answers.jsonl   # every answer and grade, to check by hand
+uv run python -m deskmate.evals --answers answers.jsonl --judge   # grade those saved answers again
 ```
 
 The dataset is [data/evals/support-v0.jsonl](data/evals/support-v0.jsonl): 20 cases, of which
