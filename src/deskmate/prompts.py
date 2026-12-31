@@ -104,7 +104,14 @@ def load_prompt(name: str, version: str | None = None, *, directory: Path = PROM
             f"prompt {name!r} has no version {version!r}; it has: {', '.join(available)}"
         )
     path = directory / name / f"{version}.md"
-    meta, text = _split_header(path.read_text(encoding="utf-8"))
+    try:
+        meta, text = _split_header(path.read_text(encoding="utf-8"))
+    except yaml.YAMLError as err:
+        raise PromptError(
+            f"{path}: the header is not valid YAML ({type(err).__name__}). "
+            "A value that contains a colon must be in double quotes, "
+            'for example  change: "my fix: shorter answers"'
+        ) from err
     return Prompt(name=name, version=version, text=text, meta=meta, path=path)
 
 

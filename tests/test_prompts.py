@@ -87,3 +87,16 @@ def test_each_answer_version_differs_from_v1_by_one_line():
         other = load_prompt("answer", version).text.splitlines()
         changed = set(v1) ^ set(other)
         assert 1 <= len(changed) <= 2, (version, changed)
+
+
+def test_a_header_value_with_an_unquoted_colon_gives_a_clear_error(tmp_path, monkeypatch):
+    import deskmate.prompts as prompts
+
+    folder = tmp_path / "demo"
+    folder.mkdir()
+    (folder / "bad.md").write_text("---\nchange: my fix: shorter\n---\nHello\n")
+    (folder / "good.md").write_text('---\nchange: "my fix: shorter"\n---\nHello\n')
+    monkeypatch.setattr(prompts, "PROMPTS_DIR", tmp_path)
+    assert prompts.load_prompt("demo", "good").meta["change"] == "my fix: shorter"
+    with pytest.raises(prompts.PromptError, match="double quotes"):
+        prompts.load_prompt("demo", "bad")
