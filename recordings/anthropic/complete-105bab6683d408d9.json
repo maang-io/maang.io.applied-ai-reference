@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.5742963748052716,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I don't have information about a student discount. I can connect you with a member of our team who can confirm whether one is available. Would you like me to do that?",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1781,
+      "output_tokens": 44
+    }
+  }
+}

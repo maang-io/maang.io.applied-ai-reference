@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.5708676660433412,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Refunds go back to your original payment method within 5 to 10 business days after we receive the item.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1786,
+      "output_tokens": 31
+    }
+  }
+}

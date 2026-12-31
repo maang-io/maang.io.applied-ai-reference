@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.6480883751064539,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I don't have information about the top assisted speed of Kestrel e-bikes. I can connect you with a member of our support team who can answer that. Would you like me to do that?",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1790,
+      "output_tokens": 54
+    }
+  }
+}

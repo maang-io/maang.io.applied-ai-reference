@@ -316,3 +316,41 @@ def test_no_example_names_a_model():
         text = path.read_text(encoding="utf-8")
         assert "resolve_model(" in text, path.name
         assert "claude-" not in text and "gpt-" not in text, path.name
+
+
+# ---------------------------------------------------------------- effort
+
+
+def test_effort_claude_sends_low_effort_then_the_default(capsys):
+    module = load("effort_claude")
+    n = len(module.QUESTIONS)
+    # Every canned reply answers "0", so only the questions whose answer is 0 count as right.
+    reply = claude_message(
+        [
+            {"type": "thinking", "thinking": "", "signature": "sig"},
+            {"type": "text", "text": "Nothing is taken.\nANSWER: $0.00"},
+        ]
+    )
+    client, seen = claude_client([ok(reply)] * (2 * n))
+    module.main(client, runs=1)
+    out = capsys.readouterr().out
+
+    low, default = seen[:n], seen[n:]
+    assert all(request["output_config"] == {"effort": "low"} for request in low)
+    assert all("output_config" not in request for request in default)  # the model's own default
+    assert all("thinking" not in request and "temperature" not in request for request in seen)
+    assert low[0]["model"] == "claude-haiku-5-5"  # from models.yml
+    assert '<article name="returns">' in low[0]["system"]
+    right = sum(expected == "0" for _, expected in module.QUESTIONS)
+    assert f"low        1    {right}/{n}" in out
+    assert f"default    1    {right}/{n}" in out
+    assert f"{n}/{n}" in out  # every canned reply carried a thinking block
+
+
+def test_effort_claude_reads_the_last_answer_line():
+    final_answer = load("effort_claude").final_answer
+    assert final_answer("Label $35 plus $8.\nANSWER: $43") == "43"
+    assert final_answer("ANSWER: 1,138.00") == "1138"
+    assert final_answer("ANSWER: No.") == "no"
+    assert final_answer("answer: Not available") == "not available"
+    assert final_answer("No final line here") == ""

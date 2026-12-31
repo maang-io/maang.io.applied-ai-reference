@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.7284700004383922,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I don't have details on a price match policy in our help centre. Many online bike shops will match a lower price from an authorized retailer on an identical item, usually with proof such as a link or screenshot, but terms vary and may exclude clearance or marketplace sellers. For a definitive answer on Kestrel Bikes, please contact our support team, who can check for you.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1695,
+      "output_tokens": 248
+    }
+  }
+}

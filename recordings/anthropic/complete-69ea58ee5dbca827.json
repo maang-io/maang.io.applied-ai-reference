@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.3563454169780016,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "To start a return, sign in to your Kestrel account and open the order. Choose \"Return items\", then follow the steps. You will need your order number, which starts with \"KB-\" and is in your confirmation email.\n\nMost items can be returned within 30 days of delivery. Bikes must be clean, in the original box, and essentially unridden. Return shipping is free if the item arrived damaged or was the wrong item. Otherwise, the return label costs $35 for a bike or $8 for other items, deducted from your refund.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1648,
+      "output_tokens": 162
+    }
+  }
+}

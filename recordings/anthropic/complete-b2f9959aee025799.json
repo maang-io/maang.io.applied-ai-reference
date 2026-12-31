@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.8603015001863241,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"urgency\": \"safety\", \"area\": \"e-bike motor\", \"order_number\": \"KB-199902\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 284,
+      "output_tokens": 36
+    }
+  }
+}

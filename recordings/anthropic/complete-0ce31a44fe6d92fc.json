@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 2.5394015004858375,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "You have **90 days from delivery** to return a helmet. Our return window was recently extended from 30 days. Helmets count as accessories, so it must be unused and in its original packaging. The return label costs $8, unless the helmet arrived damaged or we sent the wrong item. To start a return, open your order in your account and choose \"Return items\". You'll need your order number.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1697,
+      "output_tokens": 468
+    }
+  }
+}

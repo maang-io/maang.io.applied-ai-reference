@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 2.2400691667571664,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Our assembly guide doesn't list a pedal torque. Most pedals are tightened to about 35 Nm, typically 30 to 40 Nm. Remember that the left pedal has a reverse thread, so turn it anticlockwise to tighten. Your torque wrench is included with the bike. If the pedal packaging or manual gives a different figure, follow that, and contact support if you're unsure.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1700,
+      "output_tokens": 409
+    }
+  }
+}

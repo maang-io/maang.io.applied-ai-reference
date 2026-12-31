@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.986474834382534,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "```json\n{\n  \"urgency\": \"safety\",\n  \"product_area\": \"e-bike motor and display (electronics/drive system)\",\n  \"order_number\": \"KB-199902\"\n}\n```",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 106,
+      "output_tokens": 375
+    }
+  }
+}

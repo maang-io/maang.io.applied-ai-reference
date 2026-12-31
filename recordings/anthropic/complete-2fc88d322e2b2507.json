@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.6722622504457831,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Most items, including helmets as accessories, can be returned within 30 days of delivery if they are unused and in their original packaging. Our current return window is 30 days, not 90. To start a return, open your order in your account and choose \"Return items.\"",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1928,
+      "output_tokens": 282
+    }
+  }
+}

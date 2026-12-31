@@ -7,9 +7,9 @@ Through the course you build **DeskMate**, a support assistant for a fictional o
 shop called Kestrel Bikes. Each lab adds one piece: an eval harness, retrieval, tools,
 structured extraction, a cost budget. This repo grows the same way, one lab at a time.
 
-> **Status:** early. It has the provider adapter, the model catalogue, sample data and four
-> labs (setup, the token and cost meter, the provider adapter, the eval harness). More labs are
-> added as the course lessons are written.
+> **Status:** early. It has the provider adapter, the model catalogue, sample data and five
+> labs (setup, the token and cost meter, the provider adapter, prompts as files, the eval
+> harness). More labs are added as the course lessons are written.
 
 > **How to use it:** do each lab yourself first, then compare with the code here. The
 > skill the course teaches is building and measuring. Copying skips both.
@@ -127,6 +127,67 @@ LLM_PROVIDER=fake uv run python labs/provider_adapter/try_it.py   # the three op
 This lab has no recorded run. In replay mode the adapter is never called, so a replay would
 pass with nothing written.
 
+## Prompts as files, and trying a prompt on a few inputs
+
+A prompt is a file: `prompts/<name>/<version>.md`. A field is written `{{field}}`, and a file
+may start with a short header that says what changed in that version.
+
+```python
+from deskmate.prompts import load_prompt
+
+prompt = load_prompt("answer", "v1")  # no version: the highest numbered one
+system = prompt.render(articles=...)  # raises if a field has no value
+```
+
+```bash
+uv run python -m deskmate.prompts                 # every prompt and its versions
+uv run python -m deskmate.prompts answer v2       # one version: header, fields, text
+git diff --no-index prompts/answer/v1.md prompts/answer/v2.md   # review a change
+```
+
+`deskmate.trials` runs one prompt version over a short list of inputs, several times each.
+Every input has one plain Python check. It prints what passed in each run, then the tokens and
+the cost from the meter.
+
+```bash
+uv run python -m deskmate.trials                              # the input sets and their prompts
+LLM_PROVIDER=fake uv run python -m deskmate.trials lab-format --version broken   # free: all fail
+uv run python -m deskmate.trials answer --version vague       # 8 inputs, 3 runs each
+uv run python -m deskmate.trials answer --version v1 --show T-1002   # also print one input's outputs
+uv run python -m deskmate.trials triage --version examples --runs 5 --save out.jsonl
+uv run python -m deskmate.trials lab-unusual --version fixed --max-tokens 4000 --budget 0.02
+```
+
+The inputs and checks are in [src/deskmate/trial_sets.py](src/deskmate/trial_sets.py). This
+is a quick way to see whether a change to a prompt helped. It is not an eval: the next lab
+replaces it with a dataset, graders and a report.
+
+The lab is three broken prompts, each with its fixed version beside it:
+
+| Set | Prompt files | What is wrong with `broken.md` |
+|---|---|---|
+| `lab-format` | `prompts/lab-format/` | The output is not the JSON the code expects |
+| `lab-grounding` | `prompts/lab-grounding/` | It answers questions the help centre does not cover |
+| `lab-unusual` | `prompts/lab-unusual/` | It mishandles Spanish, a very long message and a message that carries instructions |
+
+Fix each `broken.md` in a file of your own (`prompts/lab-format/mine.md`, run with
+`--version mine`) before you open `fixed.md`. `prompts/lab-unusual/word-limit.md` is a first
+fix that was tried and kept, because it shows a fix that creates a new failure.
+
+No key? Replay the recorded run of each one (one real run each, made on 2026-12-30 with the
+default Claude model in `models.yml`):
+
+```bash
+DESKMATE_REPLAY=replay uv run python -m deskmate.trials lab-format --version broken --runs 1
+DESKMATE_REPLAY=replay uv run python -m deskmate.trials lab-format --version fixed --runs 1
+```
+
+A recording holds one answer for each request, so replay with `--runs 1`. With more runs, every
+run repeats the same answer.
+
+`examples/raw_sdk/effort_claude.py` compares low effort with the default on eight policy
+questions (Claude only: the adapter has no effort setting).
+
 ## Labs
 
 | Tag | Lesson | Adds |
@@ -134,6 +195,7 @@ pass with nothing written.
 | `lab-101-000` | The Applied AI Engineer | Setup, `deskmate.hello` (the first call), two recorded calls |
 | `lab-101-010` | How LLMs Behave | `count_tokens` on the adapters, `deskmate.tokens`, `deskmate.meter` (ledger, cost, budget), one recorded run |
 | `lab-101-020` | The API | `examples/raw_sdk/` (Claude and OpenAI SDKs side by side), `labs/provider_adapter/` (starter adapters), `DESKMATE_ADAPTER` and a class path in `LLM_PROVIDER` |
+| `lab-101-030` | Prompts as Code | `prompts/` (prompt files with versions), `deskmate.prompts` (loader), `deskmate.trials` and `deskmate.trial_sets` (a prompt over a few inputs, counted), three broken lab prompts with fixes, `examples/raw_sdk/effort_claude.py`, six recorded runs |
 | `lab-101-040` | Your First Eval | `deskmate.assistant` (DeskMate v0), `deskmate.evals`, the 20-case dataset, one recorded run |
 
 ## Choosing a provider
@@ -244,8 +306,12 @@ src/deskmate/
   hello.py        the first call
   tokens.py       count the tokens in a text or in the DeskMate prompt
   meter.py        MeteredProvider: a ledger of tokens, cost and time, with a budget
+  prompts.py      load a prompt file by name and version, and fill in its fields
+  trials.py       run one prompt version over a few inputs, several times, and count
+  trial_sets.py   the inputs and the check for each one
   assistant.py    DeskMate v0: answers from the help centre articles
   evals/          dataset loader, graders, runner
+prompts/          prompt files: prompts/<name>/<version>.md
 examples/
   raw_sdk/        the Claude and OpenAI SDKs side by side, with no adapter
 labs/

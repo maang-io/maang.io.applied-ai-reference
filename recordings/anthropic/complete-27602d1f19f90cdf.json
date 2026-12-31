@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.1713393749669194,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I don't have the pedal torque specification in my help articles. I can connect you with a member of our support team, who can confirm the correct value for your bike.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1787,
+      "output_tokens": 180
+    }
+  }
+}

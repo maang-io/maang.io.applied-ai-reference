@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.9654962494969368,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "```json\n{\n  \"urgency\": \"routine\",\n  \"product_area\": \"e-bike battery (charging and range)\",\n  \"order_number\": null\n}\n```",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 90,
+      "output_tokens": 300
+    }
+  }
+}

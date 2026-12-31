@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 2.0068805841729045,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I don't have any information about a student discount for Kestrel Bikes, so I can't confirm one exists. Many online bike shops offer student pricing through verification services, and we run sales from time to time. Check the site's current deals, or contact our support team to ask about student pricing before you order. Our standard shipping is free on orders over $150, and you can pay with major credit cards, PayPal, or gift cards.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1694,
+      "output_tokens": 315
+    }
+  }
+}

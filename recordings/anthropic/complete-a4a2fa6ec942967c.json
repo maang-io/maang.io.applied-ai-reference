@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.3556190002709627,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I don't have a phone number for Kestrel Bikes support. The best way to reach our team is through the contact or support page on our website, or through your account. If you have an order, include your order number (it starts with \"KB-\" and is in your confirmation email) so they can find it quickly.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1694,
+      "output_tokens": 189
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 2.1491989586502314,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Express shipping for parts and accessories costs **$18** and takes 2 business days. Our help articles don't list helmets by name, so if you're unsure which rate applies, I can connect you with a person to confirm.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1786,
+      "output_tokens": 375
+    }
+  }
+}

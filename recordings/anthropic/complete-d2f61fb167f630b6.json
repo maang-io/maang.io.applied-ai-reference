@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.7103429585695267,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I don't have Kestrel's exact rider weight limit for e-bikes. The limit is usually listed on each model's product page and in its manual, so check there first. Most e-bikes are rated for riders up to about 250 to 300 lb (113 to 136 kg), including the rider's gear. If you can't find it, contact our support team with the model name and they'll confirm the figure for you.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1703,
+      "output_tokens": 269
+    }
+  }
+}

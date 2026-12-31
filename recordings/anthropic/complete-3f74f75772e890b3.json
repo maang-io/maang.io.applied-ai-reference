@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.806142040528357,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "El env\u00edo est\u00e1ndar tarda de 5 a 7 d\u00edas h\u00e1biles. Es gratis en pedidos de m\u00e1s de $150; si el pedido es menor, cuesta $12.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1898,
+      "output_tokens": 57
+    }
+  }
+}

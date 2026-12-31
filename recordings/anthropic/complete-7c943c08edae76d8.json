@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.7722617918625474,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Once we receive your returned item, refunds go back to your original payment method within 5 to 10 business days. Return shipping is free if the item arrived damaged or was the wrong one; otherwise the return label is $35 for a bike or $8 for other items, deducted from your refund.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1699,
+      "output_tokens": 89
+    }
+  }
+}

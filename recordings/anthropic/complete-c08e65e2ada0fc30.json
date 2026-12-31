@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 4.612279208377004,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Hi Sam, thanks for your message.\n\nOur return window is 30 days from delivery. Your bike is eligible if it is clean, in its original box, and unridden beyond a short test ride. The return label costs $35, taken from your refund, since the bike arrived undamaged. Refunds go to your original payment method within 5 to 10 business days after we receive the bike.\n\nTo start, open your order and choose \"Return items\". You will need your order number. You can keep the helmet, pump and bottle cages.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1971,
+      "output_tokens": 842
+    }
+  }
+}

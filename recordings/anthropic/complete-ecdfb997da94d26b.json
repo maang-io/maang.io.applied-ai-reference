@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.5725052924826741,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I don't have that information in the help centre articles. I can connect you with a member of our support team who can give you the phone number. Would you like me to do that?",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1781,
+      "output_tokens": 46
+    }
+  }
+}

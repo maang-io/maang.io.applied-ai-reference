@@ -11,6 +11,7 @@ for the `anthropic` SDK (Messages API) and one for the `openai` SDK (Chat Comple
 | Streaming: print text as it arrives, assemble the answer, read usage at the end | `streaming_claude.py` | `streaming_openai.py` |
 | Structured output: a ticket triage with `urgency` and `product_area` | `structured_claude.py` | `structured_openai.py` |
 | One tool call round trip with `get_order_status(order_id)` | `tool_call_claude.py` | `tool_call_openai.py` |
+| Effort: how much the model reasons before it answers, low against the default, on eight policy questions | `effort_claude.py` | none |
 
 ```bash
 uv run python examples/raw_sdk/messages_claude.py     # needs ANTHROPIC_API_KEY

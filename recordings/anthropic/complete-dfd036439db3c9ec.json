@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.348560375161469,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"urgency\": \"routine\", \"area\": \"shipping\", \"order_number\": null}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 264,
+      "output_tokens": 27
+    }
+  }
+}

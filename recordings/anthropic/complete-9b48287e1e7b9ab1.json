@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.8135272078216076,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "To start a return, open the order in your account and choose \"Return items\". You will need your order number, which is in your confirmation email and starts with \"KB-\".",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1879,
+      "output_tokens": 46
+    }
+  }
+}

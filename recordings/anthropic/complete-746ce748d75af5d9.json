@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.6599252922460437,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I don't have the top assisted speed for our e-bikes in my help articles. Most e-bikes in the US are limited to 20 mph (class 1 and 2) or 28 mph (class 3) of motor assistance, but the exact limit depends on the model and assist mode. Please check the spec table on the product page, or contact support for the exact figure for the bike you're considering.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1703,
+      "output_tokens": 255
+    }
+  }
+}

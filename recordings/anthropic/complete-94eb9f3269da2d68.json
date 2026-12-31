@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.6729854177683592,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "```json\n{\n  \"urgency\": \"routine\",\n  \"product_area\": \"orders\",\n  \"order_number\": \"KB-204990\"\n}\n```",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 103,
+      "output_tokens": 46
+    }
+  }
+}

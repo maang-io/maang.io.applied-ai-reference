@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.2592952502891421,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Hi, I'm DeskMate from Kestrel Bikes. Your message didn't come through, so could you send it again? I can help with:\n\n- Assembling your bike\n- E-bike range, charging and error codes\n- Orders, payment and order changes\n- Returns and refunds\n- Shipping and delivery\n- Warranty claims",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1640,
+      "output_tokens": 155
+    }
+  }
+}

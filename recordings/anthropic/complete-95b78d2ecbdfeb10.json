@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.5872915415093303,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"urgency\": \"safety\", \"area\": \"brakes\", \"order_number\": \"KB-198330\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 287,
+      "output_tokens": 33
+    }
+  }
+}
