@@ -294,9 +294,9 @@ def test_generate_refuses_the_fake_provider(monkeypatch):
 
 def test_scrub_replaces_what_has_a_shape_and_misses_names():
     text, counts = scrub.scrub(
-        "Order KB-204817. Mail priya.raman@example.com or call 303-555-0142. Priya"
+        "Order KB-204817. Mail dana.whitlock@example.com or call 303-555-0142. Dana"
     )
-    assert text == "Order KB-000000. Mail [email] or call [phone]. Priya"
+    assert text == "Order KB-000000. Mail [email] or call [phone]. Dana"
     assert counts == {"email": 1, "order": 1, "phone": 1}
     text, counts = scrub.scrub("Card 4111 1111 1111 1111, call +1 (720) 555-0199.")
     assert text == "Card [card number], call [phone]." and counts == {"card": 1, "phone": 1}
