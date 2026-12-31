@@ -1,0 +1,68 @@
+# Model names, prices and limits. These change often.
+# Lessons treat every number here as an assumption: check the provider's own
+# pricing page before you rely on one. Prices are US dollars per million tokens.
+#
+# `verified` is the date a maintainer last checked the entry against the provider.
+
+providers:
+  anthropic:
+    default: small
+    tiers:
+      small: claude-haiku-5-5
+      medium: claude-sonnet-5-5
+      large: claude-opus-5-5
+    models:
+      claude-haiku-5-5:
+        input: 0.10
+        output: 0.50
+        cached_input: null
+        context_tokens: 1000000
+        verified: 2026-11-03
+      claude-sonnet-5-5:
+        input: 2.00
+        output: 10.00
+        cached_input: 0.10
+        context_tokens: 1000000
+        server_fallback: true
+        verified: 2026-11-03
+      claude-opus-5-5:
+        input: 4.00
+        output: 20.00
+        cached_input: 0.20
+        context_tokens: 1000000
+        server_fallback: true
+        verified: 2026-11-03
+
+  openai:
+    default: small
+    tiers:
+      small: gpt-5-mini
+    models:
+      gpt-5-mini:
+        input: 0.25
+        output: 2.00
+        cached_input: 0.025
+        context_tokens: null
+        verified: null   # from third-party price lists, December 2026; not checked against OpenAI
+
+  fake:
+    default: small
+    tiers:
+      small: fake-1
+    models:
+      fake-1:
+        input: 0.0
+        output: 0.0
+        cached_input: 0.0
+        context_tokens: null
+        verified: null
+
+embeddings:
+  openai:
+    model: text-embedding-3-small
+    input: 0.02
+    verified: null       # not checked against OpenAI
+  fake:
+    model: fake-embed-1
+    input: 0.0
+    verified: null

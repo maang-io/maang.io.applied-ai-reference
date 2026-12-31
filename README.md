@@ -1,0 +1,139 @@
+# DeskMate — reference code for the Applied AI Engineer course
+
+This is the runnable code behind the **maang.io Applied AI Engineer** course, which takes an
+experienced software engineer to an applied AI engineering role.
+
+Through the course you build **DeskMate**, a support assistant for a fictional online bike
+shop called Kestrel Bikes. Each lab adds one piece: an eval harness, retrieval, tools,
+structured extraction, a cost budget. This repo grows the same way, one lab at a time.
+
+> **Status:** early skeleton. It has the provider adapter, the model catalogue, sample data
+> and tests. The labs are added as the course lessons are written.
+
+> **How to use it:** do each lab yourself first, then compare with the code here. The
+> skill the course teaches is building and measuring. Copying skips both.
+
+## Run it
+
+You need Python 3.11 or later and [uv](https://docs.astral.sh/uv/).
+
+```bash
+git clone https://github.com/maang-io/maang.io.applied-ai-reference
+cd maang.io.applied-ai-reference
+uv sync
+uv run pytest              # offline tests: no key needed, nothing is spent
+```
+
+Make your first call:
+
+```bash
+cp .env.example .env       # then put one provider key in .env
+set -a; source .env; set +a
+uv run python -m deskmate.hello "Can I return a bike after 20 days?"
+```
+
+It prints the answer, then the tokens used, the cost and the time taken.
+
+No key yet? Use the built-in fake provider to see the flow for free:
+
+```bash
+LLM_PROVIDER=fake uv run python -m deskmate.hello "Can I return a bike after 20 days?"
+```
+
+## Choosing a provider
+
+The code talks to a model through one small interface, so the labs do not depend on one
+vendor. Set `LLM_PROVIDER`:
+
+| `LLM_PROVIDER` | Calls | Key |
+|---|---|---|
+| `anthropic` (default) | Claude, through the `anthropic` SDK | `ANTHROPIC_API_KEY` |
+| `openai` | OpenAI, through the `openai` SDK (Chat Completions) | `OPENAI_API_KEY` |
+| `fake` | Nothing. Echoes or follows a script. | none |
+
+Many other providers and local model servers speak the OpenAI Chat Completions protocol.
+To use one, keep `LLM_PROVIDER=openai` and set `OPENAI_BASE_URL`, `OPENAI_API_KEY` and
+`LLM_MODEL`.
+
+To add a provider with its own SDK, see [docs/ADDING-A-PROVIDER.md](docs/ADDING-A-PROVIDER.md).
+
+### The interface
+
+```python
+from deskmate.llm import get_provider, user
+
+llm = get_provider()
+
+# 1. One call
+result = llm.complete([user("Where is my order?")], system="You are DeskMate.")
+print(result.text, result.usage)
+
+# 2. The same call, with text arriving as it is produced
+stream = llm.stream([user("Where is my order?")])
+for piece in stream:
+    print(piece, end="")
+print(stream.completion.usage)
+
+# 3. An answer validated against a schema
+from pydantic import BaseModel
+
+
+class Triage(BaseModel):
+    urgency: str
+    product_area: str
+
+
+triage, _ = llm.structured([user("My brakes failed on a hill!")], Triage)
+```
+
+Pass `tools=[...]` to `complete` and the result may carry `tool_calls`. Your code runs
+them and sends the results back. The model never runs anything itself.
+
+Embeddings are a separate interface (`get_embedder()`), because not every model provider
+has an embeddings API. Set `EMBED_PROVIDER` to `openai` or `fake`.
+
+## Models and prices
+
+Model names, prices and context sizes change often, so they live in one file:
+[src/deskmate/models.yml](src/deskmate/models.yml). Treat every number in it as an
+assumption and check the provider's pricing page before you rely on one. Each entry has a
+`verified` date; `null` means nobody has checked it against the provider.
+
+The default for each provider is its small, cheap model. Set `LLM_MODEL` to a tier
+(`small`, `medium`, `large`) or to an exact model name to change it.
+
+## Recorded responses
+
+```bash
+DESKMATE_REPLAY=record   # call the provider and save each response under recordings/
+DESKMATE_REPLAY=replay   # answer from recordings/ and never call the provider
+```
+
+In replay mode a request that was not recorded raises an error, so a replay run cannot
+spend money by accident.
+
+## What is tested, and how
+
+| Tests | What they prove | Need a key |
+|---|---|---|
+| `tests/test_*.py` | The fake provider, cost maths, replay, and that each adapter builds the request shape its SDK expects and reads the response correctly. Responses are canned. | No |
+| `tests/conformance/` | That a real provider behaves as the interface promises: text, streaming, structured output and a full tool round trip. | Yes: `uv run pytest --live` |
+
+The offline tests run on every push. The live tests cost a few cents and run by hand.
+
+**As of this version, the live tests have not been run against either provider.** The
+adapters follow each SDK's documentation and pass the offline shape tests. Run
+`uv run pytest --live` with your own key before you trust them.
+
+## Layout
+
+```
+src/deskmate/
+  llm/            the provider interface and adapters
+  models.yml      model names and prices
+  hello.py        the first call
+data/
+  helpdocs/       Kestrel Bikes help centre articles
+  tickets.jsonl   sample support tickets
+tests/
+```
