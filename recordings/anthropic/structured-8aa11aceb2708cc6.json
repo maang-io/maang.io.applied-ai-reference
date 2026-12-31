@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8570439172908664,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements that stock can be held for up to 14 days and that the order is refunded after that are directly supported by the 'Out of stock' section. The closing suggestion to contact support with an order number is a request for an order number, which needs no support. All factual statements are supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1139,
+      "output_tokens": 101
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements that stock can be held for up to 14 days and that the order is refunded after that are directly supported by the 'Out of stock' section. The closing suggestion to contact support with an order number is a request for an order number, which needs no support. All factual statements are supported."
+  }
+}

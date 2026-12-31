@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8923606248572469,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer says E30 is a battery fault, that the rider should stop riding, and not charge the battery. The passage supports all of these: E30 is 'Battery fault', 'Stop riding. Do not charge the battery. Contact support.' The statement about escalating to a person who will contact the customer is an allowed statement needing no support. Every factual claim is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1041,
+      "output_tokens": 132
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer says E30 is a battery fault, that the rider should stop riding, and not charge the battery. The passage supports all of these: E30 is 'Battery fault', 'Stop riding. Do not charge the battery. Contact support.' The statement about escalating to a person who will contact the customer is an allowed statement needing no support. Every factual claim is supported."
+  }
+}

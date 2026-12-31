@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.728308666497469,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's claims that financing is not available on orders shipped to Canada and that a gift card cannot be used as a down payment on a financed order are both directly stated in the passages. The answer's conclusion that the customer cannot do either follows from those statements. Every factual statement is supported, so the answer is faithful.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1436,
+      "output_tokens": 114
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's claims that financing is not available on orders shipped to Canada and that a gift card cannot be used as a down payment on a financed order are both directly stated in the passages. The answer's conclusion that the customer cannot do either follows from those statements. Every factual statement is supported, so the answer is faithful."
+  }
+}

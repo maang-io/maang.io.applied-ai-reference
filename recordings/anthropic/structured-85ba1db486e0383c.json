@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0796753335744143,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements are all supported: the basic tune-up costs $79 and covers gear and brake adjustment, chain lubrication, tyre pressure and bolt check (workshop-services#2); every new bike includes one free first service that is a basic tune-up; it is booked 30 to 90 days after delivery, is charged as a normal basic tune-up after 90 days, and parts are charged (first-service#1 and #2). No unsupported statement was found.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1252,
+      "output_tokens": 163
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements are all supported: the basic tune-up costs $79 and covers gear and brake adjustment, chain lubrication, tyre pressure and bolt check (workshop-services#2); every new bike includes one free first service that is a basic tune-up; it is booked 30 to 90 days after delivery, is charged as a normal basic tune-up after 90 days, and parts are charged (first-service#1 and #2). No unsupported statement was found."
+  }
+}

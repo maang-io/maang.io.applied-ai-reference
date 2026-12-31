@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.7332579167559743,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states the Denver workshop takes bookings up to 14 days ahead, which is directly stated in passage store-denver#3. It also points to the 'Workshop services and prices' section, which the passage itself cross-references, so that pointer is supported. Every factual statement is supported by the cited passage.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 923,
+      "output_tokens": 113
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states the Denver workshop takes bookings up to 14 days ahead, which is directly stated in passage store-denver#3. It also points to the 'Workshop services and prices' section, which the passage itself cross-references, so that pointer is supported. Every factual statement is supported by the cited passage."
+  }
+}

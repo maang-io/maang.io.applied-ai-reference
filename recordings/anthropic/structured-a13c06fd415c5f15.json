@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8192862495779991,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements about the 7-day reporting window, reporting from the order page or by contacting support, photographing damage, and keeping the box and packaging until the claim is closed are all supported by the passage. The instruction to stop riding and the escalation to a person need no support under the rules, so every factual statement is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 978,
+      "output_tokens": 115
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements about the 7-day reporting window, reporting from the order page or by contacting support, photographing damage, and keeping the box and packaging until the claim is closed are all supported by the passage. The instruction to stop riding and the escalation to a person need no support under the rules, so every factual statement is supported."
+  }
+}

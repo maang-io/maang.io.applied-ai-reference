@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8770203338935971,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states BP-1160 is metallic disc brake pads and that it fits the Ridge, Volt and Volt Trail. The spare parts table lists BP-1160 as 'Disc brake pads, metallic' fitting 'Ridge, Volt, Volt Trail', and the brake-pads passage confirms the metallic pad part number and the same models. Every statement is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1666,
+      "output_tokens": 142
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states BP-1160 is metallic disc brake pads and that it fits the Ridge, Volt and Volt Trail. The spare parts table lists BP-1160 as 'Disc brake pads, metallic' fitting 'Ridge, Volt, Volt Trail', and the brake-pads passage confirms the metallic pad part number and the same models. Every statement is supported."
+  }
+}

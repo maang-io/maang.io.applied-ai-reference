@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6588301658630371,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states Kestrel Care costs $99 per year for a bike, which matches the passage exactly. It also says members who joined before 1 September 2026 keep their old price until renewal, which the passage states directly. Every statement is supported by the cited passage.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1054,
+      "output_tokens": 98
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states Kestrel Care costs $99 per year for a bike, which matches the passage exactly. It also says members who joined before 1 September 2026 keep their old price until renewal, which the passage states directly. Every statement is supported by the cited passage."
+  }
+}

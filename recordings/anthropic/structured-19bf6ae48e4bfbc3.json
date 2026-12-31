@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 4.0090421652421355,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"The Ridge is sized S, M, L or XL by your height first, then checked against your inseam. If your height falls on the line between two sizes, choose the larger frame for stability on descents, or the smaller frame if you want a bike that is easier to move around. Most riders between sizes are happier on the larger one. If you tell me your height and inseam, I can tell you which size they match. If the size turns out wrong, you can exchange the bike for another size.\",\"citations\":[\"sizing-mountain\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22581,
+      "output_tokens": 734
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "The Ridge is sized S, M, L or XL by your height first, then checked against your inseam. If your height falls on the line between two sizes, choose the larger frame for stability on descents, or the smaller frame if you want a bike that is easier to move around. Most riders between sizes are happier on the larger one. If you tell me your height and inseam, I can tell you which size they match. If the size turns out wrong, you can exchange the bike for another size.",
+    "citations": [
+      "sizing-mountain"
+    ]
+  }
+}

@@ -8,3 +8,5 @@ dist/
 .DS_Store
 # indexes built by `python -m deskmate.search build` (the saved one is in data/search/)
 /helpdocs-*.sqlite
+# index files built by `python -m deskmate.rag index` (the saved vectors are in data/rag/)
+/rag-*.sqlite

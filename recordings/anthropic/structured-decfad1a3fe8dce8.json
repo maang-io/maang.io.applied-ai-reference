@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.802068124525249,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Every statement in the answer maps to the single cited passage: deletion via account settings under Privacy with email confirmation, account closed at once, personal data deleted within 30 days, order and payment records kept 7 years for tax without sign-in details or marketing use, and warranty staying valid with order confirmation emails needed. No statement is unsupported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1074,
+      "output_tokens": 126
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "Every statement in the answer maps to the single cited passage: deletion via account settings under Privacy with email confirmation, account closed at once, personal data deleted within 30 days, order and payment records kept 7 years for tax without sign-in details or marketing use, and warranty staying valid with order confirmation emails needed. No statement is unsupported."
+  }
+}

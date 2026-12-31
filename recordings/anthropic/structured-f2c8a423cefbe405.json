@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8176303748041391,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements that no order is created and nothing is charged when a payment fails, that a bank may show a pending charge which is a hold rather than a payment, and that the bank usually removes it within 3 to 5 business days are all directly stated in the passages. The answer's conclusion 'No, you have not paid' follows from 'nothing is charged'. Every statement is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1257,
+      "output_tokens": 135
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements that no order is created and nothing is charged when a payment fails, that a bank may show a pending charge which is a hold rather than a payment, and that the bank usually removes it within 3 to 5 business days are all directly stated in the passages. The answer's conclusion 'No, you have not paid' follows from 'nothing is charged'. Every statement is supported."
+  }
+}

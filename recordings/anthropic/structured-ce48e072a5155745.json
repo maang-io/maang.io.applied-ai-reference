@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6364378742873669,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer correctly states the 15% discount on spare parts and accessories, which the passage supports. However, the claim of free shipping on every parts order does not appear anywhere in the cited passage, so it is an unsupported statement and fails the answer.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1036,
+      "output_tokens": 94
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The answer correctly states the 15% discount on spare parts and accessories, which the passage supports. However, the claim of free shipping on every parts order does not appear anywhere in the cited passage, so it is an unsupported statement and fails the answer."
+  }
+}

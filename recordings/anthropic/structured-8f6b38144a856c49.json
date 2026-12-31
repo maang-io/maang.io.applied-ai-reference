@@ -1,0 +1,24 @@
+{
+  "completion": {
+    "latency_s": 3.374207957647741,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"A gift card can't be used as the down payment on a financed order, so that isn't possible. Financing through a partner is available on orders over $500. Orders to Canada may be charged import duties on delivery, which are the customer's responsibility. I don't have information on whether financing is offered for Toronto deliveries, so I can't confirm that part.\",\"citations\":[\"gift-cards#2\",\"orders-and-payment#1\",\"orders-and-payment#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1205,
+      "output_tokens": 694
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "A gift card can't be used as the down payment on a financed order, so that isn't possible. Financing through a partner is available on orders over $500. Orders to Canada may be charged import duties on delivery, which are the customer's responsibility. I don't have information on whether financing is offered for Toronto deliveries, so I can't confirm that part.",
+    "citations": [
+      "gift-cards#2",
+      "orders-and-payment#1",
+      "orders-and-payment#2"
+    ]
+  }
+}

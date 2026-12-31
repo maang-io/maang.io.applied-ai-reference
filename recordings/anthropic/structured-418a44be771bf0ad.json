@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.006611917167902,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage states the recall covers Fledge 20 bikes with serial numbers KS24070001 to KS24079500. The serial KS24071234 falls within that range, and the recall R-2025-11 concerns the handlebar stem, so the answer's claims are supported. The statement that the notice is cut off and repair steps cannot be confirmed is an admission of not knowing, which needs no support.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1021,
+      "output_tokens": 143
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage states the recall covers Fledge 20 bikes with serial numbers KS24070001 to KS24079500. The serial KS24071234 falls within that range, and the recall R-2025-11 concerns the handlebar stem, so the answer's claims are supported. The statement that the notice is cut off and repair steps cannot be confirmed is an admission of not knowing, which needs no support."
+  }
+}

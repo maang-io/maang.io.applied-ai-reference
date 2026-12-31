@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9118438744917512,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states the account locks for 15 minutes after 5 wrong passwords in a row, which passage account-sign-in#2 supports. It says the customer can wait or use \", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1197,
+      "output_tokens": 80
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states the account locks for 15 minutes after 5 wrong passwords in a row, which passage account-sign-in#2 supports. It says the customer can wait or use "
+  }
+}

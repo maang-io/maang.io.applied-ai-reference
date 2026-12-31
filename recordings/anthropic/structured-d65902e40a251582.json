@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.7430015420541167,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The price of $189 and the inclusions (new cables, wheel truing, deep drivetrain clean) are directly supported by the workshop services table. However, the claim that a courtesy bike is lent free of charge while the bike is in the workshop appears nowhere in the passages, so it is an unsupported statement and the answer fails.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1084,
+      "output_tokens": 121
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The price of $189 and the inclusions (new cables, wheel truing, deep drivetrain clean) are directly supported by the workshop services table. However, the claim that a courtesy bike is lent free of charge while the bike is in the workshop appears nowhere in the passages, so it is an unsupported statement and the answer fails."
+  }
+}

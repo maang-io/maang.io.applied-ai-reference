@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6688405834138393,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage states that the left pedal has a reverse thread and that it is turned anticlockwise to tighten. The answer says the left pedal has a reverse thread and is turned anticlockwise to tighten, which matches the passage exactly. Every statement is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1019,
+      "output_tokens": 100
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage states that the left pedal has a reverse thread and that it is turned anticlockwise to tighten. The answer says the left pedal has a reverse thread and is turned anticlockwise to tighten, which matches the passage exactly. Every statement is supported."
+  }
+}

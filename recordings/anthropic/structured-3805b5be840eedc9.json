@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.0812833327800035,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"After 5 wrong passwords in a row, your account is locked for 15 minutes. You can wait that long and try again, or reset your password using \\\"Forgot password\\\" on the sign-in page.\",\"citations\":[\"account-sign-in#3\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1042,
+      "output_tokens": 90
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "After 5 wrong passwords in a row, your account is locked for 15 minutes. You can wait that long and try again, or reset your password using \"Forgot password\" on the sign-in page.",
+    "citations": [
+      "account-sign-in#3"
+    ]
+  }
+}

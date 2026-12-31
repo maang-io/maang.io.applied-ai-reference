@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.199076292105019,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage states tyres and tubes are wear items and not covered by the wheel warranty, which supports the first clause. However, the answer claims a '2-year wheel warranty' and a '6-month warranty against defects' for tyres; neither the 2-year term nor a 6-month tyre defect warranty appears in the passage. The passage instead says a tyre with a manufacturing fault within 30 days of delivery is replaced as a damaged item, not as a warranty claim. So the duration claims are unsupported and the 6-month tyre warranty contradicts the passage's treatment.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 977,
+      "output_tokens": 203
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The passage states tyres and tubes are wear items and not covered by the wheel warranty, which supports the first clause. However, the answer claims a '2-year wheel warranty' and a '6-month warranty against defects' for tyres; neither the 2-year term nor a 6-month tyre defect warranty appears in the passage. The passage instead says a tyre with a manufacturing fault within 30 days of delivery is replaced as a damaged item, not as a warranty claim. So the duration claims are unsupported and the 6-month tyre warranty contradicts the passage's treatment."
+  }
+}

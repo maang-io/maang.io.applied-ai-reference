@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0285530006513,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The serial KS24071234 falls within the stated range KS24070001 to KS24079500, so the recall applies, and the recall number, handlebar stem issue, stop-using advice, and free fixes (store replacement while you wait or free repair kit, about 10 minutes) are all stated in the passages. Every statement is supported, and the stop-using instruction is explicitly permitted without support.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1346,
+      "output_tokens": 141
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The serial KS24071234 falls within the stated range KS24070001 to KS24079500, so the recall applies, and the recall number, handlebar stem issue, stop-using advice, and free fixes (store replacement while you wait or free repair kit, about 10 minutes) are all stated in the passages. Every statement is supported, and the stop-using instruction is explicitly permitted without support."
+  }
+}

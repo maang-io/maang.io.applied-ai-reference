@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0098346248269081,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's claims that a failed payment creates no order and nothing is charged, and that a pending charge is a hold rather than a completed charge, are all supported by the cited passages. The statement that the hold 'should not be a payment' follows from the hold-not-charge wording. The remark about the bank's usual processing time and the offer to contact a person need no support, and the answer explicitly says the release timing is not covered. No unsupported statement is found.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1122,
+      "output_tokens": 156
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's claims that a failed payment creates no order and nothing is charged, and that a pending charge is a hold rather than a completed charge, are all supported by the cited passages. The statement that the hold 'should not be a payment' follows from the hold-not-charge wording. The remark about the bank's usual processing time and the offer to contact a person need no support, and the answer explicitly says the release timing is not covered. No unsupported statement is found."
+  }
+}

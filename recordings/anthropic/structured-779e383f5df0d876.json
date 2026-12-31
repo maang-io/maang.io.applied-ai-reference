@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 2.085195374675095,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"For the Ridge, the help centre says most riders between two sizes are happier on the larger frame. A large gives more stability on descents, while a medium is easier to move around. Choose by height first, then check that your inseam fits the size you pick. If you're still unsure, you can exchange the bike for another size.\",\"citations\":[\"sizing-mountain#2\",\"sizing-mountain#3\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1082,
+      "output_tokens": 378
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "For the Ridge, the help centre says most riders between two sizes are happier on the larger frame. A large gives more stability on descents, while a medium is easier to move around. Choose by height first, then check that your inseam fits the size you pick. If you're still unsure, you can exchange the bike for another size.",
+    "citations": [
+      "sizing-mountain#2",
+      "sizing-mountain#3"
+    ]
+  }
+}

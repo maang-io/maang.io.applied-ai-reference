@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6300152083858848,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage states Sunday hours are 11 am to 5 pm at the Denver store at 1840 Blake Street. The answer says the store is open Sundays 11 am to 5 pm, which matches the passage exactly. No unsupported statements.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1014,
+      "output_tokens": 96
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage states Sunday hours are 11 am to 5 pm at the Denver store at 1840 Blake Street. The answer says the store is open Sundays 11 am to 5 pm, which matches the passage exactly. No unsupported statements."
+  }
+}

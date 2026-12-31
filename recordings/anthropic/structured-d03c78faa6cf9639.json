@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9483087928965688,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage supports the 5-wrong-passwords lock and the 15-minute lock duration, and that waiting or resetting the password are options. However, the answer's claim that the reset is done via a \",\"passed\":true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 950,
+      "output_tokens": 85
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage supports the 5-wrong-passwords lock and the 15-minute lock duration, and that waiting or resetting the password are options. However, the answer's claim that the reset is done via a "
+  }
+}

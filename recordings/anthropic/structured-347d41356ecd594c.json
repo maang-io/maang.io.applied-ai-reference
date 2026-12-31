@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.3380610840395093,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's claims that PAY-117 means the billing address does not match, that the customer should enter the billing address exactly as on the card statement, and that no order is created and nothing is charged on a failed payment are all directly stated in the passages. The answer says 'the billing address does not match your card', which is a slight rewording of 'does not match' that follows from the table without adding a new fact. Every statement is supported, and 'try the payment again' is a reasonable reading of the instruction to enter the address and retry, but it is not explicitly stated; since it is a procedural instruction that follows from the 'what to do' column, it is treated as supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1066,
+      "output_tokens": 216
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's claims that PAY-117 means the billing address does not match, that the customer should enter the billing address exactly as on the card statement, and that no order is created and nothing is charged on a failed payment are all directly stated in the passages. The answer says 'the billing address does not match your card', which is a slight rewording of 'does not match' that follows from the table without adding a new fact. Every statement is supported, and 'try the payment again' is a reasonable reading of the instruction to enter the address and retry, but it is not explicitly stated; since it is a procedural instruction that follows from the 'what to do' column, it is treated as supported."
+  }
+}

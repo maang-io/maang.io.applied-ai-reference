@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 0.9889007499441504,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"You can use one promo code per order. Enter it in the basket before you pay, as codes cannot be added after an order is placed.\", \"citations\": [\"promo-codes#1\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 910,
+      "output_tokens": 69
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "You can use one promo code per order. Enter it in the basket before you pay, as codes cannot be added after an order is placed.",
+    "citations": [
+      "promo-codes#1"
+    ]
+  }
+}

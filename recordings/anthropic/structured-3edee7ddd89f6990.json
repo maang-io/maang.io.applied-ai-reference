@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8622008338570595,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's main claim (cancel within 30 days for a full refund if no tune-up has been used) is directly supported by the passage. Its statements that refunds after the window or after a tune-up are not covered, and that it does not know and will connect the customer with a person, are permitted disclaimers and offers requiring no support. No unsupported product, policy, price or time statement is made.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 992,
+      "output_tokens": 134
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's main claim (cancel within 30 days for a full refund if no tune-up has been used) is directly supported by the passage. Its statements that refunds after the window or after a tune-up are not covered, and that it does not know and will connect the customer with a person, are permitted disclaimers and offers requiring no support. No unsupported product, policy, price or time statement is made."
+  }
+}

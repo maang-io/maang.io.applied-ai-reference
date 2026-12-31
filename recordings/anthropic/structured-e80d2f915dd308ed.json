@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 0.838969667442143,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"You can book the Denver workshop up to 14 days ahead. For details on workshop services and prices, see \\\"Workshop services and prices\\\" on our help centre.\",\"citations\":[\"store-denver#3\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1069,
+      "output_tokens": 78
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "You can book the Denver workshop up to 14 days ahead. For details on workshop services and prices, see \"Workshop services and prices\" on our help centre.",
+    "citations": [
+      "store-denver#3"
+    ]
+  }
+}

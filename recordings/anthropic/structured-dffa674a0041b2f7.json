@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 1.078669250011444,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"Your personal data is deleted within 30 days of confirming the account deletion. The account itself closes straight away. Kestrel must keep order and payment records for 7 years for tax purposes, but these are stored without your sign-in details and are not used for marketing. To delete your account, go to account settings under Privacy and confirm by email.\", \"citations\": [\"account-deletion#1\", \"account-deletion#2\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 977,
+      "output_tokens": 143
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Your personal data is deleted within 30 days of confirming the account deletion. The account itself closes straight away. Kestrel must keep order and payment records for 7 years for tax purposes, but these are stored without your sign-in details and are not used for marketing. To delete your account, go to account settings under Privacy and confirm by email.",
+    "citations": [
+      "account-deletion#1",
+      "account-deletion#2"
+    ]
+  }
+}

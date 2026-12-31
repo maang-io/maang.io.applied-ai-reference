@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0764069575816393,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's claims that financing is available on orders over $500, that gift cards cannot be used as a down payment on a financed order, and that Canadian orders may be charged import duties on delivery are all directly stated in the passages. The suggestion to use a credit card or PayPal for the down payment follows from the listed accepted payment methods. Every statement is supported, so the answer is faithful.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1200,
+      "output_tokens": 138
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's claims that financing is available on orders over $500, that gift cards cannot be used as a down payment on a financed order, and that Canadian orders may be charged import duties on delivery are all directly stated in the passages. The suggestion to use a credit card or PayPal for the down payment follows from the listed accepted payment methods. Every statement is supported, so the answer is faithful."
+  }
+}

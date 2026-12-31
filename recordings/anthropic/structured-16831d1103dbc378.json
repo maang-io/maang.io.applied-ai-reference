@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 3.1240349169820547,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"Request deletion in account settings under Privacy, then confirm by the email we send. Your account closes at once and your personal data is deleted within 30 days. We must keep order and payment records for 7 years for tax purposes, but without your sign-in details and not for marketing. You can download a copy of your data first from the same page; the file is ready within 48 hours. Keep your order confirmation emails, because your warranty stays valid after deletion.\", \"citations\": [\"account-deletion\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22582,
+      "output_tokens": 536
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Request deletion in account settings under Privacy, then confirm by the email we send. Your account closes at once and your personal data is deleted within 30 days. We must keep order and payment records for 7 years for tax purposes, but without your sign-in details and not for marketing. You can download a copy of your data first from the same page; the file is ready within 48 hours. Keep your order confirmation emails, because your warranty stays valid after deletion.",
+    "citations": [
+      "account-deletion"
+    ]
+  }
+}

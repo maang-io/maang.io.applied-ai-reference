@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0438559586182237,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements about sizing (S/M/L/XL by height then inseam), the between-sizes advice, the note that most riders are happier on the larger frame, and the exchange option are all supported by the sizing passage. The offer to check height and inseam is a process offer that matches the table, and no unsupported product, price, or policy claim is made beyond what the passage says. The one claim to note is that the passage covers the Ridge, which it does by title.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1233,
+      "output_tokens": 158
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements about sizing (S/M/L/XL by height then inseam), the between-sizes advice, the note that most riders are happier on the larger frame, and the exchange option are all supported by the sizing passage. The offer to check height and inseam is a process offer that matches the table, and no unsupported product, price, or policy claim is made beyond what the passage says. The one claim to note is that the passage covers the Ridge, which it does by title."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.7301272917538881,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"Yes. Your Fledge 20 serial number, KS24071234, falls within the affected range for safety recall R-2025-11, which covers the handlebar stem on Fledge 20 bikes with serial numbers KS24070001 to KS24079500. Please stop riding the bike and contact Kestrel support so we can arrange the repair.\", \"citations\": [\"recall-fledge-2025#1\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1127,
+      "output_tokens": 279
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Yes. Your Fledge 20 serial number, KS24071234, falls within the affected range for safety recall R-2025-11, which covers the handlebar stem on Fledge 20 bikes with serial numbers KS24070001 to KS24079500. Please stop riding the bike and contact Kestrel support so we can arrange the repair.",
+    "citations": [
+      "recall-fledge-2025#1"
+    ]
+  }
+}

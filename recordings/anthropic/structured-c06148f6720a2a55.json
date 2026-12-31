@@ -1,0 +1,20 @@
+{
+  "completion": {
+    "latency_s": 2.1263749580830336,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"I don't know. I'll connect you with a person.\", \"citations\": [], \"abstain\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22568,
+      "output_tokens": 247
+    }
+  },
+  "parsed": {
+    "abstain": true,
+    "answer": "I don't know. I'll connect you with a person.",
+    "citations": []
+  }
+}

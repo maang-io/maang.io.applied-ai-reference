@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6192459994927049,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states that the Austin store has no electric bikes for test rides yet, which the passage says directly. It also states test rides are free, last up to 30 minutes, and require photo ID and a payment card, all of which appear in the passage. Every statement is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 931,
+      "output_tokens": 98
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states that the Austin store has no electric bikes for test rides yet, which the passage says directly. It also states test rides are free, last up to 30 minutes, and require photo ID and a payment card, all of which appear in the passage. Every statement is supported."
+  }
+}

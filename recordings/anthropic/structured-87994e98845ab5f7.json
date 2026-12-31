@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.7059297496452928,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states the reset link works once, expires after 30 minutes, to check spam, and that requesting again cancels the earlier link. All of these are stated in passage account-sign-in#2 and #3. Every statement is supported, so the answer is faithful.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1038,
+      "output_tokens": 97
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states the reset link works once, expires after 30 minutes, to check spam, and that requesting again cancels the earlier link. All of these are stated in passage account-sign-in#2 and #3. Every statement is supported, so the answer is faithful."
+  }
+}

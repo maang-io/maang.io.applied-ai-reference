@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0606766249984503,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's claims are checked against the recall passage: the serial KS24071234 falls within KS24070001 to KS24079500, recall R-2025-11 applies, the stem bolt loosening, free store repair while you wait, and free repair kit taking about 10 minutes are all stated. Telling the customer to stop riding is explicitly exempt from needing support. Every factual statement is supported, so the answer is faithful.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1322,
+      "output_tokens": 152
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's claims are checked against the recall passage: the serial KS24071234 falls within KS24070001 to KS24079500, recall R-2025-11 applies, the stem bolt loosening, free store repair while you wait, and free repair kit taking about 10 minutes are all stated. Telling the customer to stop riding is explicitly exempt from needing support. Every factual statement is supported, so the answer is faithful."
+  }
+}

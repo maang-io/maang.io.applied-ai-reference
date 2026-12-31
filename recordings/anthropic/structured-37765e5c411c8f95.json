@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9019072502851486,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage supports the $99 per year price for a non-electric bike. However, the answer states that members who joined before 1 September 2026 keep an old price of $89, and no passage mentions $89; the passage only says those members keep their old price without giving any figure. That statement is unsupported, so the answer fails.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1137,
+      "output_tokens": 112
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The passage supports the $99 per year price for a non-electric bike. However, the answer states that members who joined before 1 September 2026 keep an old price of $89, and no passage mentions $89; the passage only says those members keep their old price without giving any figure. That statement is unsupported, so the answer fails."
+  }
+}

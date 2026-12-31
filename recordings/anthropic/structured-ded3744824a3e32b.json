@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9014277923852205,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The 7-day reporting window, the reporting channels, the photo instructions, and keeping packaging until the claim is closed are all in the passage. The answer's advice to stop riding because a bent fork is a safety issue is an instruction to stop using a product, which needs no support, and escalating to a person also needs no support. Every product/policy statement is supported, so the answer is faithful.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1199,
+      "output_tokens": 137
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The 7-day reporting window, the reporting channels, the photo instructions, and keeping packaging until the claim is closed are all in the passage. The answer's advice to stop riding because a bent fork is a safety issue is an instruction to stop using a product, which needs no support, and escalating to a person also needs no support. Every product/policy statement is supported, so the answer is faithful."
+  }
+}

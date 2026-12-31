@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 0.8177877496927977,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"E42 means a display communication error. Check the display cable at the handlebar. You can keep riding, but assistance stays at the last level you chose. If the code persists, contact support.\",\"citations\":[\"ebike-error-codes#4\",\"ebike-error-codes#5\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1631,
+      "output_tokens": 97
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "E42 means a display communication error. Check the display cable at the handlebar. You can keep riding, but assistance stays at the last level you chose. If the code persists, contact support.",
+    "citations": [
+      "ebike-error-codes#4",
+      "ebike-error-codes#5"
+    ]
+  }
+}

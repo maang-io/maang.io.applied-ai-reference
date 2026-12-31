@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.7822775840759277,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"Helmets bought as gifts between 1 November 2026 and 24 December 2026 can be returned until 15 January 2027, so your 3 December 2026 purchase can be returned until 15 January 2027. The other returns policy conditions still apply.\", \"citations\": [\"holiday-returns-2026#1\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1261,
+      "output_tokens": 309
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Helmets bought as gifts between 1 November 2026 and 24 December 2026 can be returned until 15 January 2027, so your 3 December 2026 purchase can be returned until 15 January 2027. The other returns policy conditions still apply.",
+    "citations": [
+      "holiday-returns-2026#1"
+    ]
+  }
+}

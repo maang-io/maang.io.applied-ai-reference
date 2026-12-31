@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 2.521739499643445,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"The help centre doesn't say which chain the Metro takes, so please check the chain size against the bike's specifications or contact our support team. For wear, the guidance is to replace the chain at 0.75% wear. A worn chain left on the bike can damage the cassette and chainrings, which cost more than a chain. Check wear with a chain checker, starting at 500 km.\",\"citations\":[\"chain-care#3\",\"maintenance-schedule#4\"],\"abstain\":true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1097,
+      "output_tokens": 452
+    }
+  },
+  "parsed": {
+    "abstain": true,
+    "answer": "The help centre doesn't say which chain the Metro takes, so please check the chain size against the bike's specifications or contact our support team. For wear, the guidance is to replace the chain at 0.75% wear. A worn chain left on the bike can damage the cassette and chainrings, which cost more than a chain. Check wear with a chain checker, starting at 500 km.",
+    "citations": [
+      "chain-care#3",
+      "maintenance-schedule#4"
+    ]
+  }
+}

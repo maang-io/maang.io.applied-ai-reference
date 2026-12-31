@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9553171675652266,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states that e-bike batteries must never go in household rubbish or recycling, which the passage says. It states that recycling at any Kestrel store is free, which the passage supports. It says support can provide a free recycling kit with a prepaid label; the passage says the kit is free for Kestrel batteries and includes a prepaid ground label, and the answer omits the qualifier that the kit is free only for Kestrel batteries, but it does not add an unsupported claim. All statements are supported by the passage.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1012,
+      "output_tokens": 176
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states that e-bike batteries must never go in household rubbish or recycling, which the passage says. It states that recycling at any Kestrel store is free, which the passage supports. It says support can provide a free recycling kit with a prepaid label; the passage says the kit is free for Kestrel batteries and includes a prepaid ground label, and the answer omits the qualifier that the kit is free only for Kestrel batteries, but it does not add an unsupported claim. All statements are supported by the passage."
+  }
+}

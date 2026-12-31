@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6870969999581575,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The 30-minute expiry is directly supported by the passage. However, the answer states that customers can call and reset the password over the phone after two security questions, which appears nowhere in the cited passage. That claim is unsupported, so the answer fails.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1008,
+      "output_tokens": 92
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The 30-minute expiry is directly supported by the passage. However, the answer states that customers can call and reset the password over the phone after two security questions, which appears nowhere in the cited passage. That claim is unsupported, so the answer fails."
+  }
+}

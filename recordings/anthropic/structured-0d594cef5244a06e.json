@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8055379167199135,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states you can cancel within 30 days of joining for a full refund if no tune-up has been used, and that the plan renews yearly until cancelled. Both statements match the passage's 'Cancel within 30 days for a full refund if you have not used a tune-up' and 'The plan renews each year until you cancel.' Every statement is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 921,
+      "output_tokens": 126
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states you can cancel within 30 days of joining for a full refund if no tune-up has been used, and that the plan renews yearly until cancelled. Both statements match the passage's 'Cancel within 30 days for a full refund if you have not used a tune-up' and 'The plan renews each year until you cancel.' Every statement is supported."
+  }
+}

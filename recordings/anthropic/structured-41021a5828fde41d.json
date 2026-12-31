@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 2.203249417245388,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"Kestrel Care costs $99 per year for a bike. These terms apply from 1 September 2026 and replace the earlier $89 price.\", \"citations\": [\"kestrel-care-2026#1\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1415,
+      "output_tokens": 347
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Kestrel Care costs $99 per year for a bike. These terms apply from 1 September 2026 and replace the earlier $89 price.",
+    "citations": [
+      "kestrel-care-2026#1"
+    ]
+  }
+}

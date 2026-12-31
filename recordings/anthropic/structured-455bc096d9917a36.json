@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.511883000843227,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Every statement in the answer is supported by the single cited passage: batteries must never go in household rubbish or recycling due to crush fire risk, bring to any Kestrel store, recycling is free regardless of purchase source, and support sends a free kit if no nearby store. The passage says the kit is free for Kestrel batteries, and the answer says free kit without qualifying it for non-Kestrel batteries, which is a minor overgeneralisation but the passage's kit-free statement is specifically for Kestrel batteries and the customer's battery is not specified as Kestrel. That makes the 'free kit' claim unsupported for a battery not from Kestrel.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1046,
+      "output_tokens": 228
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "Every statement in the answer is supported by the single cited passage: batteries must never go in household rubbish or recycling due to crush fire risk, bring to any Kestrel store, recycling is free regardless of purchase source, and support sends a free kit if no nearby store. The passage says the kit is free for Kestrel batteries, and the answer says free kit without qualifying it for non-Kestrel batteries, which is a minor overgeneralisation but the passage's kit-free statement is specifically for Kestrel batteries and the customer's battery is not specified as Kestrel. That makes the 'free kit' claim unsupported for a battery not from Kestrel."
+  }
+}

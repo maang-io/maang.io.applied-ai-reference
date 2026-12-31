@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6611623344942927,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states the BT-630 is 630 Wh, fits the Kestrel Volt Trail, has a replacement price of $679, ships by ground only, and asks for the bike's serial number at checkout. All of these appear directly in the cited passage's table and text. Every statement is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1064,
+      "output_tokens": 109
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states the BT-630 is 630 Wh, fits the Kestrel Volt Trail, has a replacement price of $679, ships by ground only, and asks for the bike's serial number at checkout. All of these appear directly in the cited passage's table and text. Every statement is supported."
+  }
+}

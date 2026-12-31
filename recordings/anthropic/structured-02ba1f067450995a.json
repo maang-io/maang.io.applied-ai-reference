@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.7661490831524134,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage states the BT-630 replacement price is $679, not $549. The answer's claim that the BT-630 costs $549 is contradicted by the passage (which lists $549 as the BT-504 price). The claim that it fits the Kestrel Volt Trail is supported. Because the price statement is unsupported and contradicted, the answer fails.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1026,
+      "output_tokens": 128
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The passage states the BT-630 replacement price is $679, not $549. The answer's claim that the BT-630 costs $549 is contradicted by the passage (which lists $549 as the BT-504 price). The claim that it fits the Kestrel Volt Trail is supported. Because the price statement is unsupported and contradicted, the answer fails."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "completion": {
+    "latency_s": 4.414993334561586,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"For the Ridge, the size guide says that if your height falls between two sizes, most riders are happier on the larger frame, so the large would be the usual choice. The larger frame gives more stability on descents, and the smaller one is easier to move around. The guide says to choose by height first (M is 167 to 177 cm, L is 177 to 187 cm), then check your inseam.\",\"citations\":[\"sizing-mountain#1\",\"sizing-mountain#2\",\"sizing-mountain#3\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1330,
+      "output_tokens": 930
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "For the Ridge, the size guide says that if your height falls between two sizes, most riders are happier on the larger frame, so the large would be the usual choice. The larger frame gives more stability on descents, and the smaller one is easier to move around. The guide says to choose by height first (M is 167 to 177 cm, L is 177 to 187 cm), then check your inseam.",
+    "citations": [
+      "sizing-mountain#1",
+      "sizing-mountain#2",
+      "sizing-mountain#3"
+    ]
+  }
+}

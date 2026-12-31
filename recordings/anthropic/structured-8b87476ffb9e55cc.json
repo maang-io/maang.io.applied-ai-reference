@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.08815904147923,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Part BP-1160, the metallic disc brake pads, fits the Ridge, Volt and Volt Trail.\",\"citations\":[\"spare-parts#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1896,
+      "output_tokens": 144
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Part BP-1160, the metallic disc brake pads, fits the Ridge, Volt and Volt Trail.",
+    "citations": [
+      "spare-parts#2"
+    ]
+  }
+}

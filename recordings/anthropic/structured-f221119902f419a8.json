@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 1.6676870426163077,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"I'm sorry, the help centre doesn't say whether Kestrel stores offer bike rentals for a weekend. What it does cover is free test rides at our stores, lasting up to 30 minutes, and you'll need photo ID and a payment card. For rental questions, please contact the store you plan to visit directly.\", \"citations\": [\"store-austin#3\", \"store-portland#2\"], \"abstain\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1002,
+      "output_tokens": 245
+    }
+  },
+  "parsed": {
+    "abstain": true,
+    "answer": "I'm sorry, the help centre doesn't say whether Kestrel stores offer bike rentals for a weekend. What it does cover is free test rides at our stores, lasting up to 30 minutes, and you'll need photo ID and a payment card. For rental questions, please contact the store you plan to visit directly.",
+    "citations": [
+      "store-austin#3",
+      "store-portland#2"
+    ]
+  }
+}

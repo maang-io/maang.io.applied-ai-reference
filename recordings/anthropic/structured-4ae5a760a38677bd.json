@@ -1,0 +1,24 @@
+{
+  "completion": {
+    "latency_s": 0.9762505842372775,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"You need to report the damage within 7 days of delivery. You can do this from the order page in your account or by contacting support. Before you do, take photos of the crushed box and the bent fork, and keep the box and all packaging until the claim is closed. We reply to damage reports within 2 business days.\", \"citations\": [\"shipping-damage#1\", \"shipping-damage#2\", \"shipping-damage#3\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 934,
+      "output_tokens": 141
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "You need to report the damage within 7 days of delivery. You can do this from the order page in your account or by contacting support. Before you do, take photos of the crushed box and the bent fork, and keep the box and all packaging until the claim is closed. We reply to damage reports within 2 business days.",
+    "citations": [
+      "shipping-damage#1",
+      "shipping-damage#2",
+      "shipping-damage#3"
+    ]
+  }
+}

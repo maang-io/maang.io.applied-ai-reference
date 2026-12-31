@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 0.7211237493902445,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Yes. The Denver store is open on Sundays from 11 am to 5 pm.\",\"citations\":[\"store-denver#1\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1612,
+      "output_tokens": 56
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Yes. The Denver store is open on Sundays from 11 am to 5 pm.",
+    "citations": [
+      "store-denver#1"
+    ]
+  }
+}

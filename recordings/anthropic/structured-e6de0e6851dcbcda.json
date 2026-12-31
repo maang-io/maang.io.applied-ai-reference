@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.3359685000032187,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"Rear rack RK-2210 fits the Kestrel Swift and the Kestrel Ridge. The Metro and the Volt already come with a rear rack.\", \"citations\": [\"accessories-compatibility\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22572,
+      "output_tokens": 153
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Rear rack RK-2210 fits the Kestrel Swift and the Kestrel Ridge. The Metro and the Volt already come with a rear rack.",
+    "citations": [
+      "accessories-compatibility"
+    ]
+  }
+}

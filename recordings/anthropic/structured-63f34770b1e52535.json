@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 1.0819665417075157,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"The help centre passages I have don't mention a student discount, so I can't confirm one exists. Promo codes are entered in the basket before payment, and one code can be used per order. Our newsletter sign-up gives new subscribers $20 off a first order of $200 or more. For student pricing, please contact support directly.\", \"citations\": [\"promo-codes#1\", \"promo-codes#3\"], \"abstain\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1000,
+      "output_tokens": 137
+    }
+  },
+  "parsed": {
+    "abstain": true,
+    "answer": "The help centre passages I have don't mention a student discount, so I can't confirm one exists. Promo codes are entered in the basket before payment, and one code can be used per order. Our newsletter sign-up gives new subscribers $20 off a first order of $200 or more. For student pricing, please contact support directly.",
+    "citations": [
+      "promo-codes#1",
+      "promo-codes#3"
+    ]
+  }
+}

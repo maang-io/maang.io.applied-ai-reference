@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 3.435657124966383,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Your Volt takes the BT-504 battery (504 Wh, $549). We cannot ship a spare e-bike battery to Canada on its own, so I can't send one to Vancouver. A battery fitted to a complete electric bike can be shipped to Canada.\",\"citations\":[\"battery-models\",\"shipping-canada\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22592,
+      "output_tokens": 542
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Your Volt takes the BT-504 battery (504 Wh, $549). We cannot ship a spare e-bike battery to Canada on its own, so I can't send one to Vancouver. A battery fitted to a complete electric bike can be shipped to Canada.",
+    "citations": [
+      "battery-models",
+      "shipping-canada"
+    ]
+  }
+}

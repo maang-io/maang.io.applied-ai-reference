@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8322012089192867,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements that Austin has no electric bikes for test rides yet, that test rides are free and last up to 30 minutes, and that photo ID and a payment card are needed are all stated in store-austin#3. The claim that Portland and Denver allow adults aged 18 or over to test ride electric bikes is stated in the Portland and Denver passages. Every statement is supported, so the answer is faithful.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1173,
+      "output_tokens": 147
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements that Austin has no electric bikes for test rides yet, that test rides are free and last up to 30 minutes, and that photo ID and a payment card are needed are all stated in store-austin#3. The claim that Portland and Denver allow adults aged 18 or over to test ride electric bikes is stated in the Portland and Denver passages. Every statement is supported, so the answer is faithful."
+  }
+}

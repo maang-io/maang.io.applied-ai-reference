@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 2.453762791119516,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Yes, your Fledge 20 (serial KS24071234) is covered by safety recall R-2025-11 for the handlebar stem. The stem bolt can loosen, so please stop using the bike until it is fixed. The fix is free: bring it to any Kestrel store, where the bolt is replaced while you wait, or ask support for a free repair kit, which takes about 10 minutes to fit.\",\"citations\":[\"recall-fledge-2025#1\",\"recall-fledge-2025#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1791,
+      "output_tokens": 519
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Yes, your Fledge 20 (serial KS24071234) is covered by safety recall R-2025-11 for the handlebar stem. The stem bolt can loosen, so please stop using the bike until it is fixed. The fix is free: bring it to any Kestrel store, where the bolt is replaced while you wait, or ask support for a free repair kit, which takes about 10 minutes to fit.",
+    "citations": [
+      "recall-fledge-2025#1",
+      "recall-fledge-2025#2"
+    ]
+  }
+}

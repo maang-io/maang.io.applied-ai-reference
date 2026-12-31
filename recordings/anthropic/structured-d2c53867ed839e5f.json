@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8133531669154763,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states the full overhaul costs $189, which matches the table row. It also says the overhaul includes everything in the basic tune-up plus new cables, wheel truing and a deep clean of the drivetrain, which matches the 'What it includes' column exactly. All statements are supported by the cited passage.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1073,
+      "output_tokens": 113
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states the full overhaul costs $189, which matches the table row. It also says the overhaul includes everything in the basic tune-up plus new cables, wheel truing and a deep clean of the drivetrain, which matches the 'What it includes' column exactly. All statements are supported by the cited passage."
+  }
+}

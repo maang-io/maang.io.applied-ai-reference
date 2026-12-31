@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 0.8372381664812565,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"A full overhaul at the Kestrel workshop costs $189. It includes everything in the basic tune-up, plus new cables, wheel truing and a deep clean of the drivetrain.\",\"citations\":[\"workshop-services#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1307,
+      "output_tokens": 89
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "A full overhaul at the Kestrel workshop costs $189. It includes everything in the basic tune-up, plus new cables, wheel truing and a deep clean of the drivetrain.",
+    "citations": [
+      "workshop-services#2"
+    ]
+  }
+}

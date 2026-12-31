@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9064388331025839,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Every statement is supported: the $79 basic tune-up price, the free first service being a basic tune-up with the listed contents, the 30-90 day booking window, Denver/Portland location, the up-to-$50 refund for local shops with a receipt, and parts being charged. The answer does not state anything the passages contradict or omit from them, so it is faithful.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1615,
+      "output_tokens": 130
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "Every statement is supported: the $79 basic tune-up price, the free first service being a basic tune-up with the listed contents, the 30-90 day booking window, Denver/Portland location, the up-to-$50 refund for local shops with a receipt, and parts being charged. The answer does not state anything the passages contradict or omit from them, so it is faithful."
+  }
+}

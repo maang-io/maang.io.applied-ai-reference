@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.7387602496892214,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage lists BP-1160 as disc brake pads, metallic, fitting Ridge, Volt, Volt Trail. The answer states exactly this, with the correct product type and model list. Every statement is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1129,
+      "output_tokens": 86
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage lists BP-1160 as disc brake pads, metallic, fitting Ridge, Volt, Volt Trail. The answer states exactly this, with the correct product type and model list. Every statement is supported."
+  }
+}

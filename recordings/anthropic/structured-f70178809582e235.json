@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6770459171384573,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Every statement in the answer is supported by the workshop-services passage: the full overhaul costs $189, parts are charged separately, a full overhaul takes up to 5 business days, and the Denver and Portland stores have workshops. No unsupported statements were found.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1251,
+      "output_tokens": 99
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "Every statement in the answer is supported by the workshop-services passage: the full overhaul costs $189, parts are charged separately, a full overhaul takes up to 5 business days, and the Denver and Portland stores have workshops. No unsupported statements were found."
+  }
+}

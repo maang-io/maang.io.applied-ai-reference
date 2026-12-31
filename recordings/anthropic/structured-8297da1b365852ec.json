@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6909808330237865,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's steps (quiet flat road, fast walking pace, brake firmly until almost stopped without locking the wheel, 20 times for each brake) all match the cited passage. Every statement is supported, so the answer is faithful.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1084,
+      "output_tokens": 91
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's steps (quiet flat road, fast walking pace, brake firmly until almost stopped without locking the wheel, 20 times for each brake) all match the cited passage. Every statement is supported, so the answer is faithful."
+  }
+}

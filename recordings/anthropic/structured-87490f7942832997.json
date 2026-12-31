@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0918497908860445,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements about the recall, affected serial range, loosening stem bolt, stop-riding advice, free fix via store or repair kit are all supported by the passages. The claim that the bolt is replaced 'while you wait' is supported by passage 3. The answer does not claim to know where the serial number is printed, and saying it cannot tell and is escalating needs no support. All statements are supported, so the answer is faithful.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1345,
+      "output_tokens": 151
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements about the recall, affected serial range, loosening stem bolt, stop-riding advice, free fix via store or repair kit are all supported by the passages. The claim that the bolt is replaced 'while you wait' is supported by passage 3. The answer does not claim to know where the serial number is printed, and saying it cannot tell and is escalating needs no support. All statements are supported, so the answer is faithful."
+  }
+}

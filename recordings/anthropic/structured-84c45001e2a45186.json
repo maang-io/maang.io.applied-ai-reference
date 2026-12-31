@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8237080406397581,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states the serial number is stamped under the bottom bracket where the cranks pass through, that you turn the bike upside down to read it, and that it is KS followed by eight digits. All three statements are directly supported by the passage. No unsupported claims are made.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1045,
+      "output_tokens": 98
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states the serial number is stamped under the bottom bracket where the cranks pass through, that you turn the bike upside down to read it, and that it is KS followed by eight digits. All three statements are directly supported by the passage. No unsupported claims are made."
+  }
+}

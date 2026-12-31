@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.939295000396669,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"I don't have information on whether Kestrel Bikes sells theft insurance, so I can't confirm that. Please contact our support team to ask. If you insure your bike, give your insurer and the police the bike's serial number, as it helps with any stolen-bike report. We can't track a stolen bike ourselves, but we flag the serial number so that warranty claims on it are questioned.\",\"citations\":[\"serial-number#4\"],\"abstain\":true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 998,
+      "output_tokens": 322
+    }
+  },
+  "parsed": {
+    "abstain": true,
+    "answer": "I don't have information on whether Kestrel Bikes sells theft insurance, so I can't confirm that. Please contact our support team to ask. If you insure your bike, give your insurer and the police the bike's serial number, as it helps with any stolen-bike report. We can't track a stolen bike ourselves, but we flag the serial number so that warranty claims on it are questioned.",
+    "citations": [
+      "serial-number#4"
+    ]
+  }
+}

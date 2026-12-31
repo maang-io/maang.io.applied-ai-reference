@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9091255832463503,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage table row reads 'pads, metallic | BP-1160 | Ridge, Volt, Volt Trail', so BP-1160 is metallic pads fitting Ridge, Volt, and Volt Trail. The answer's statements about the part type and the three models are all supported by the passage.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 989,
+      "output_tokens": 112
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage table row reads 'pads, metallic | BP-1160 | Ridge, Volt, Volt Trail', so BP-1160 is metallic pads fitting Ridge, Volt, and Volt Trail. The answer's statements about the part type and the three models are all supported by the passage."
+  }
+}

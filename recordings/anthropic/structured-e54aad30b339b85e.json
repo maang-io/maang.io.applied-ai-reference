@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 1.3203893331810832,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"The BT-630 battery (630 Wh, for the Kestrel Volt Trail) has a replacement price of $679. You can buy a spare if you own the matching bike, and we'll ask for the bike's serial number at checkout.\", \"citations\": [\"battery-models#1\", \"battery-models#2\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1101,
+      "output_tokens": 212
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "The BT-630 battery (630 Wh, for the Kestrel Volt Trail) has a replacement price of $679. You can buy a spare if you own the matching bike, and we'll ask for the bike's serial number at checkout.",
+    "citations": [
+      "battery-models#1",
+      "battery-models#2"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.9350956669077277,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Kestrel Care members get 15% off spare parts and accessories. This is in the current terms, which apply from 1 September 2026 and replace the earlier ones.\",\"citations\":[\"kestrel-care-2026#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1348,
+      "output_tokens": 326
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Kestrel Care members get 15% off spare parts and accessories. This is in the current terms, which apply from 1 September 2026 and replace the earlier ones.",
+    "citations": [
+      "kestrel-care-2026#2"
+    ]
+  }
+}

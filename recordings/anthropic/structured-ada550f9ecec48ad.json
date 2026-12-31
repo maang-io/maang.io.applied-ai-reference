@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.564855458214879,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements all track the passage: batteries must never go in household rubbish or recycling because they can catch fire when crushed; store recycling is free regardless of purchase; a free kit is sent to those far from a store (the passage says the kit is free for Kestrel batteries, so 'free recycling kit' is slightly broader, but the passage describes the kit as sent by support without a separate charge condition for non-Kestrel batteries); damaged batteries must not be posted and should be kept outdoors away from buildings and support contacted. The only minor overreach is saying the kit is free generally when the passage specifies free for Kestrel batteries, which is a contradiction-free but unsupported extension for non-Kestrel batteries.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1219,
+      "output_tokens": 249
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The answer's statements all track the passage: batteries must never go in household rubbish or recycling because they can catch fire when crushed; store recycling is free regardless of purchase; a free kit is sent to those far from a store (the passage says the kit is free for Kestrel batteries, so 'free recycling kit' is slightly broader, but the passage describes the kit as sent by support without a separate charge condition for non-Kestrel batteries); damaged batteries must not be posted and should be kept outdoors away from buildings and support contacted. The only minor overreach is saying the kit is free generally when the passage specifies free for Kestrel batteries, which is a contradiction-free but unsupported extension for non-Kestrel batteries."
+  }
+}

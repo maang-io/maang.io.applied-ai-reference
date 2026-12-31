@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 0.8088937494903803,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"A password reset link works once and expires after 30 minutes. If it doesn't arrive, check your spam folder, then request a new one, since asking again cancels the earlier link.\", \"citations\": [\"account-sign-in#2\", \"account-sign-in#3\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1018,
+      "output_tokens": 96
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "A password reset link works once and expires after 30 minutes. If it doesn't arrive, check your spam folder, then request a new one, since asking again cancels the earlier link.",
+    "citations": [
+      "account-sign-in#2",
+      "account-sign-in#3"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.4374166671186686,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"Rear rack RK-2210 fits the Swift and the Ridge. The help centre excerpt cuts off before it finishes the list for the Metro and the Volt, so please check the part number on the product page against the full compatibility list before you order.\", \"citations\": [\"accessories-compatibility#1\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1038,
+      "output_tokens": 231
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Rear rack RK-2210 fits the Swift and the Ridge. The help centre excerpt cuts off before it finishes the list for the Metro and the Volt, so please check the part number on the product page against the full compatibility list before you order.",
+    "citations": [
+      "accessories-compatibility#1"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 0.7123230006545782,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Rack RK-2210 fits the Swift and the Ridge. The Metro and the Volt already have a rack.\",\"citations\":[\"accessories-compatibility#1\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1699,
+      "output_tokens": 69
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Rack RK-2210 fits the Swift and the Ridge. The Metro and the Volt already have a rack.",
+    "citations": [
+      "accessories-compatibility#1"
+    ]
+  }
+}

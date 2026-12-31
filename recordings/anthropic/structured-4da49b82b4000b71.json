@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8114195829257369,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's battery identification (BT-504, 504 Wh, $549, fits Kestrel Volt) is directly supported by the battery-models passage. The statement that spare e-bike batteries cannot be shipped to Canada on their own, and that a battery fitted to a complete bike can, is supported by the shipping-canada passage. All statements are grounded in the passages, so the answer is faithful.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1145,
+      "output_tokens": 145
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's battery identification (BT-504, 504 Wh, $549, fits Kestrel Volt) is directly supported by the battery-models passage. The statement that spare e-bike batteries cannot be shipped to Canada on their own, and that a battery fitted to a complete bike can, is supported by the shipping-canada passage. All statements are grounded in the passages, so the answer is faithful."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.7412607911974192,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage states the Denver store's Sunday hours are 11 am to 5 pm and gives the address as 1840 Blake Street, Denver. The answer's claims that the store is open Sundays, at that address, from 11 am to 5 pm are all directly supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 954,
+      "output_tokens": 102
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage states the Denver store's Sunday hours are 11 am to 5 pm and gives the address as 1840 Blake Street, Denver. The answer's claims that the store is open Sundays, at that address, from 11 am to 5 pm are all directly supported."
+  }
+}

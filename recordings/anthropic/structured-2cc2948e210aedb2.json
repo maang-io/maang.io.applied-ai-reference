@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.5805440414696932,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Find a quiet, flat road. Ride at a fast walking pace and brake firmly until you are almost stopped, without locking the wheel. Repeat this 20 times for each brake. New pads do not grip fully until they are bedded in.\",\"citations\":[\"brake-pads\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22571,
+      "output_tokens": 206
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Find a quiet, flat road. Ride at a fast walking pace and brake firmly until you are almost stopped, without locking the wheel. Repeat this 20 times for each brake. New pads do not grip fully until they are bedded in.",
+    "citations": [
+      "brake-pads"
+    ]
+  }
+}

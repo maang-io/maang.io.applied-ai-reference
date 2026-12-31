@@ -7,9 +7,9 @@ Through the course you build **DeskMate**, a support assistant for a fictional o
 shop called Kestrel Bikes. Each lab adds one piece: an eval harness, retrieval, tools,
 structured extraction, a cost budget. This repo grows the same way, one lab at a time.
 
-> **Status:** early. It has the provider adapter, the model catalogue, sample data and seven
+> **Status:** early. It has the provider adapter, the model catalogue, sample data and eight
 > labs (setup, the token and cost meter, the provider adapter, prompts as files, the eval
-> harness, semantic search, evals in depth). More labs are added as the course lessons are
+> harness, semantic search, evals in depth, retrieval). More labs are added as the course lessons are
 > written.
 
 > **How to use it:** do each lab yourself first, then compare with the code here. The
@@ -322,6 +322,114 @@ DESKMATE_REPLAY=replay uv run python -m deskmate.evals.calibrate --judge judge/v
 DESKMATE_REPLAY=replay uv run python -m deskmate.evals.pairwise
 ```
 
+## Building RAG: retrieval for DeskMate, measured one stage at a time
+
+DeskMate v0 puts every help article in the prompt. That stops working as the help centre
+grows, so this lab adds retrieval: split the articles into chunks, find the chunks for a
+question, and answer from those only. Each stage has its own number, so a wrong answer can be
+traced to the search or to the model.
+
+**A larger help centre.** [data/helpdocs-v2/](data/helpdocs-v2/README.md) has 67 short
+articles (fiction, written for the course): the six of `data/helpdocs/` word for word, plus
+near-duplicate store pages, an old article and the one that replaced it, tables, part numbers
+and error codes.
+
+```bash
+uv run python -m deskmate.rag corpus --list      # the articles
+uv run python -m deskmate.rag corpus --tokens    # the whole corpus in tokens (needs a provider)
+```
+
+**Chunking, and re-indexing.** `--chunking` takes a strategy and a size in words:
+`fixed-50`, `fixed-100-o20` (20 words of overlap), `sections-100` (cut at headings and
+paragraphs), `titled-100` (the same, and each chunk keeps its article title, section and date).
+
+```bash
+uv run python -m deskmate.rag chunks --chunking fixed-50 --doc store-portland     # see the chunks
+EMBED_PROVIDER=fake uv run python -m deskmate.rag index --chunking titled-100     # writes rag-fake.sqlite
+EMBED_PROVIDER=fake uv run python -m deskmate.rag index --chunking titled-100     # again: nothing is embedded
+```
+
+`index` keeps a hash of every article. Run it again after editing one article and only that
+article's chunks are embedded.
+
+**Retrieval, measured.** [data/rag/questions.jsonl](data/rag/README.md) has 48 questions with
+the text that answers each (reference labels, written for the course), split into 35 `dev`
+and 13 `heldout`. The embedder is the one named in `EMBED_PROVIDER`. With `local`, the
+vectors and reranker scores saved in `data/rag/cache-local.sqlite` are used, so these run
+without the optional install:
+
+```bash
+EMBED_PROVIDER=local uv run python -m deskmate.rag grid                  # recall for 12 chunkings
+EMBED_PROVIDER=local uv run python -m deskmate.rag stages --kinds        # keyword, vector, hybrid, reranked
+EMBED_PROVIDER=local uv run python -m deskmate.rag search "Which pedal has a reverse thread?" --method vector
+EMBED_PROVIDER=local uv run python -m deskmate.rag retrieval --chunking fixed-50 --method vector --misses
+EMBED_PROVIDER=fake  uv run python -m deskmate.rag stages                # no model at all: the word-hashing baseline
+```
+
+The hybrid is reciprocal rank fusion of BM25 and the vector ranking. The reranker is a small
+local cross-encoder (`rerankers.local` in `models.yml`), through the same optional library as
+the local embedder; `--rerank llm` and `stages --llm-rerank` use the chat model instead, one
+call per question. `--no-saved` ignores the saved file and runs the models, which is how to
+time them. A question that is not in the saved file needs the model (`uv sync --group local-embed`).
+
+**DeskMate v2: answers with citations.** Retrieve five chunks, answer from them only, cite
+them, and decline when they do not hold the answer.
+
+```bash
+EMBED_PROVIDER=fake LLM_PROVIDER=fake uv run python -m deskmate.rag lab --config start   # free: checks the plumbing
+EMBED_PROVIDER=local uv run python -m deskmate.rag ask "How much is Kestrel Care per year for a normal bike?"
+EMBED_PROVIDER=local uv run python -m deskmate.rag lab --config start --runs 3 --save start
+EMBED_PROVIDER=local uv run python -m deskmate.rag lab --config final --failures
+uv run python -m deskmate.rag lab --config stuffed          # no retrieval: all 67 articles in the prompt
+```
+
+`lab` prints recall@5 (retrieval), the citation check (code), faithfulness (a judge reads the
+answer against the passages it cites), whether the answer is correct, and how often DeskMate
+declined when it should and when it should not. The configurations are in
+`deskmate.rag.lab.CONFIGS`: `start` (50-word fixed chunks, vectors only, a prompt with no
+rules), `chunks` and `grounded` (one change each), `final`, and `stuffed`. Any option can be
+laid over a configuration: `--chunking`, `--method`, `--rerank`, `--prompt rag/mine`, `--k`.
+
+**The faithfulness judge is measured first.**
+[data/rag/faithfulness-calibration.jsonl](data/rag/README.md) holds 32 answers with a
+reference label each, 15 of them unfaithful on purpose. The reference labels were written for
+the course by its authors with an AI assistant; they are not labels from independent human
+annotators.
+
+```bash
+uv run python -m deskmate.rag calibrate --baseline pass                          # no key
+uv run python -m deskmate.rag calibrate --judge judge/faithful-v1 --runs 3
+```
+
+**Saved runs.** Three runs of each configuration are in `data/rag/runs/`, so these need no key:
+
+```bash
+uv run python -m deskmate.rag summary data/rag/runs/final-dev-[1-3].jsonl
+uv run python -m deskmate.rag summary data/rag/runs/start-heldout-[1-3].jsonl --blame   # search or model?
+uv run python -m deskmate.rag compare --metric recall@5 --a data/rag/runs/retrieval-start-dev.jsonl \
+                                                        --b data/rag/runs/retrieval-chunks-dev.jsonl
+uv run python -m deskmate.rag compare --metric faithful --a data/rag/runs/start-dev-[1-3].jsonl \
+                                                        --b data/rag/runs/grounded-dev-[1-3].jsonl
+uv run python -m deskmate.rag compare --metric correct  --a data/rag/runs/final-dev-[1-3].jsonl \
+                                                        --b data/rag/runs/stuffed-dev-[1-3].jsonl
+```
+
+`compare` uses `deskmate.evals.stats.paired` and prints each version's rate in every run, so
+you can see whether a difference is larger than the gap between two runs of the same version.
+
+No key? Replay the recorded runs (one real run of each, made on 2026-12-30 with the default
+Claude model in `models.yml`). The retrieval half comes from the saved vectors, so no model
+is needed either:
+
+```bash
+EMBED_PROVIDER=local DESKMATE_REPLAY=replay uv run python -m deskmate.rag lab --config start
+EMBED_PROVIDER=local DESKMATE_REPLAY=replay uv run python -m deskmate.rag lab --config final --failures
+DESKMATE_REPLAY=replay uv run python -m deskmate.rag lab --config stuffed
+DESKMATE_REPLAY=replay uv run python -m deskmate.rag calibrate --judge judge/faithful-v1
+```
+
+The calibration was recorded with `--runs 3`, so its replay shows the third run.
+
 ## Labs
 
 | Tag | Lesson | Adds |
@@ -333,6 +441,7 @@ DESKMATE_REPLAY=replay uv run python -m deskmate.evals.pairwise
 | `lab-101-040` | Your First Eval | `deskmate.assistant` (DeskMate v0), `deskmate.evals`, the 20-case dataset, one recorded run |
 | `lab-101-050` | Just Enough ML | `deskmate.search` (passages, vectors in SQLite, cosine ranking, a BM25 baseline, ten test questions), `LocalEmbedder` (`EMBED_PROVIDER=local`, optional), `examples/just_enough_ml/` (gradient descent, overfitting, similarity, precision and recall), a saved index for replay |
 | `lab-201-010` | Evals in Depth | `data/evals/support-v1.jsonl` (70 cases, `source` and `split`), `deskmate.evals.stats` (spread, interval, paired comparison), `.synth` (synthetic cases, near-duplicates), `.scrub`, `.review` (error analysis), `.calibrate` and `.pairwise` (judge calibration), `--split`, `--prompt`, `--judge-prompt`, `--judge-extra`, `--check`, judge prompt files, 30 labelled answers, saved runs, recorded judge runs |
+| `lab-201-020` | Building RAG | `data/helpdocs-v2/` (67 articles), `deskmate.rag` (three chunkers, an index that re-embeds only what changed, keyword, vector and hybrid search, a reranker, recall@k and MRR, DeskMate v2 with citations and abstention, a citation check, a faithfulness judge and its calibration, the lab configurations), `LocalReranker` (`RERANK_PROVIDER`, optional), 48 retrieval questions with a held-out split, 32 labelled answers, saved vectors and scores, saved runs, recorded runs |
 
 ## Choosing a provider
 
@@ -400,6 +509,10 @@ Embeddings are a separate interface (`get_embedder()`), because not every model 
 has an embeddings API. Set `EMBED_PROVIDER` to `openai`, `local` or `fake`. `local` runs a
 small model on your CPU with no key; it needs `uv sync --group local-embed`.
 
+Rerankers are a third interface (`deskmate.llm.rerank.get_reranker()`): a model that reads
+a question and a passage together and returns one relevance score. Set `RERANK_PROVIDER` to
+`local` (a small cross-encoder, through the same optional library) or `fake`.
+
 ## Models and prices
 
 Model names, prices and context sizes change often, so they live in one file:
@@ -448,6 +561,15 @@ src/deskmate/
   trial_sets.py   the inputs and the check for each one
   assistant.py    DeskMate v0: answers from the help centre articles
   search.py       semantic search: passages, vectors in SQLite, cosine ranking, BM25 baseline
+  rag/            retrieval for DeskMate (python -m deskmate.rag)
+    corpus.py     the larger help centre, and its size in tokens
+    chunking.py   three ways to split an article: fixed, sections, titled
+    index.py      embed the chunks, store them in SQLite, re-embed only what changed
+    retrieve.py   keyword, vector and hybrid search, and reranking
+    questions.py  the retrieval questions, recall@k and MRR
+    answer.py     DeskMate v2: answer from the retrieved passages, cite them, or decline
+    grounding.py  the citation check, the faithfulness judge and its calibration
+    lab.py        the eval of the whole pipeline, and the lab's configurations
   evals/          dataset loader, graders, runner
     stats.py      spread of repeated runs, an interval for a pass rate, a paired comparison
     synth.py      synthetic cases from the help articles, and near-duplicate removal
@@ -457,7 +579,8 @@ src/deskmate/
     pairwise.py   show a judge two answers, in both orders
 prompts/          prompt files: prompts/<name>/<version>.md
   deskmate/       DeskMate's system prompt as a file: v0 (as in the code) and v1
-  judge/          judge prompts: v1, v2, v3, starter, focus, pairwise
+  judge/          judge prompts: v1, v2, v3, starter, focus, pairwise, faithful-v1
+  rag/            DeskMate v2's prompts: loose (where the lab starts) and v1
 examples/
   raw_sdk/        the Claude and OpenAI SDKs side by side, with no adapter
   how_llms_behave/   scripts behind the How LLMs Behave lessons
@@ -466,6 +589,8 @@ labs/
   provider_adapter/   starter classes for writing the adapter yourself
 data/
   helpdocs/       Kestrel Bikes help centre articles
+  helpdocs-v2/    the larger help centre for the retrieval labs: 67 articles (see its README)
+  rag/            retrieval questions, labelled answers, saved vectors, saved runs (see its README)
   evals/          eval datasets, saved runs, the labelled answers for judges (see its README)
   search/         ten test questions, and a saved index of the local model's vectors
   just_enough_ml/ saved triage labels for the precision and recall script

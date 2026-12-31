@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 4.652255250141025,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"The passages don't say which chain the Metro takes. The Metro entry only lists eight gears, mudguards and a rear rack as standard. One passage mentions a chain at 0.75% wear and warns that a worn chain damages the cassette and chainrings, but the excerpt is cut off, so I can't confirm that 0.75% is the replacement point. I'll connect you with a person to confirm both.\",\"citations\":[\"models-overview#4\",\"chain-care#3\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1345,
+      "output_tokens": 936
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "The passages don't say which chain the Metro takes. The Metro entry only lists eight gears, mudguards and a rear rack as standard. One passage mentions a chain at 0.75% wear and warns that a worn chain damages the cassette and chainrings, but the excerpt is cut off, so I can't confirm that 0.75% is the replacement point. I'll connect you with a person to confirm both.",
+    "citations": [
+      "models-overview#4",
+      "chain-care#3"
+    ]
+  }
+}

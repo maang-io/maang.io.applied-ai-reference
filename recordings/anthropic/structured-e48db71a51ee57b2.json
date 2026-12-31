@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 3.790813624858856,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Based on our checkout information, a failed payment creates no order and nothing is charged. A pending charge after a failed payment is a hold, not a completed charge, so it should not be a payment. I cannot tell you when the hold will be released, because our information does not cover that. If the amount still shows after your bank's usual processing time, please contact a person for help.\",\"citations\":[\"checkout-error-codes#1\",\"checkout-error-codes#4\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1300,
+      "output_tokens": 640
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Based on our checkout information, a failed payment creates no order and nothing is charged. A pending charge after a failed payment is a hold, not a completed charge, so it should not be a payment. I cannot tell you when the hold will be released, because our information does not cover that. If the amount still shows after your bank's usual processing time, please contact a person for help.",
+    "citations": [
+      "checkout-error-codes#1",
+      "checkout-error-codes#4"
+    ]
+  }
+}

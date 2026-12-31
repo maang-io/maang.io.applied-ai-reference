@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 2.299859874881804,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"No, you can't do either. Financing through Tandem Credit is not available on orders shipped to Canada, so you can't pay monthly for a Toronto order. Also, a gift card cannot be used as the down payment on a financed order.\",\"citations\":[\"financing\",\"gift-cards\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22587,
+      "output_tokens": 388
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "No, you can't do either. Financing through Tandem Credit is not available on orders shipped to Canada, so you can't pay monthly for a Toronto order. Also, a gift card cannot be used as the down payment on a financed order.",
+    "citations": [
+      "financing",
+      "gift-cards"
+    ]
+  }
+}

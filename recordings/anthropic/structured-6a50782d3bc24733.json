@@ -1,0 +1,24 @@
+{
+  "completion": {
+    "latency_s": 2.5018771244212985,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Yes, this is a known problem. Safety recall R-2025-11 covers the handlebar stem bolt on Fledge 20 bikes with serial numbers from KS24070001 to KS24079500. The Fledge 16 and Fledge 24 are not affected. Please stop riding the bike until it is fixed. You can take it to any Kestrel store for a free bolt replacement while you wait, or ask support for a free repair kit. Our help material does not say where the serial number is printed, so please contact support to confirm it.\",\"citations\":[\"recall-fledge-2025#1\",\"recall-fledge-2025#2\",\"recall-fledge-2025#3\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1071,
+      "output_tokens": 442
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Yes, this is a known problem. Safety recall R-2025-11 covers the handlebar stem bolt on Fledge 20 bikes with serial numbers from KS24070001 to KS24079500. The Fledge 16 and Fledge 24 are not affected. Please stop riding the bike until it is fixed. You can take it to any Kestrel store for a free bolt replacement while you wait, or ask support for a free repair kit. Our help material does not say where the serial number is printed, so please contact support to confirm it.",
+    "citations": [
+      "recall-fledge-2025#1",
+      "recall-fledge-2025#2",
+      "recall-fledge-2025#3"
+    ]
+  }
+}

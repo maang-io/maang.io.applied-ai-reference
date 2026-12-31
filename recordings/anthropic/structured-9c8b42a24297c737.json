@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 4.060691375285387,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Yes. Your serial number KS24071234 falls within the range affected by safety recall R-2025-11, which covers the handlebar stem on Kestrel Fledge 20 bikes. The recall notice I found is cut off, so I can't confirm the repair steps from the information I have.\",\"citations\":[\"recall-fledge-2025#1\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1375,
+      "output_tokens": 776
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Yes. Your serial number KS24071234 falls within the range affected by safety recall R-2025-11, which covers the handlebar stem on Kestrel Fledge 20 bikes. The recall notice I found is cut off, so I can't confirm the repair steps from the information I have.",
+    "citations": [
+      "recall-fledge-2025#1"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 2.392817542888224,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Based on our checkout information, a failed payment means nothing was charged and no order was created. What you're seeing is most likely a pending charge: a hold, not a payment. Your bank usually removes it within 3 to 5 business days. If it is still there after that, please contact your bank. I can't see your bank account, so I can't confirm the details of your specific transaction.\",\"citations\":[\"checkout-error-codes#1\",\"checkout-error-codes#3\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1465,
+      "output_tokens": 399
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Based on our checkout information, a failed payment means nothing was charged and no order was created. What you're seeing is most likely a pending charge: a hold, not a payment. Your bank usually removes it within 3 to 5 business days. If it is still there after that, please contact your bank. I can't see your bank account, so I can't confirm the details of your specific transaction.",
+    "citations": [
+      "checkout-error-codes#1",
+      "checkout-error-codes#3"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9244097080081701,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The table row split across passages gives BT-630, 630 Wh, Kestrel Volt Trail, 3.6 kg, $679. Every statement in the answer ($679 price, fits Volt Trail, 630 Wh capacity, 3.6 kg weight) is directly supported by the passages. No unsupported statements were found.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1082,
+      "output_tokens": 124
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The table row split across passages gives BT-630, 630 Wh, Kestrel Volt Trail, 3.6 kg, $679. Every statement in the answer ($679 price, fits Volt Trail, 630 Wh capacity, 3.6 kg weight) is directly supported by the passages. No unsupported statements were found."
+  }
+}

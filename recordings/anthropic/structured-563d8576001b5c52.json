@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6874034581705928,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states the Denver workshop takes bookings up to 14 days ahead. The cited passage explicitly says 'The Denver workshop takes bookings up to 14 days ahead.' This is directly supported with no added claims, so the answer is faithful.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 927,
+      "output_tokens": 99
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states the Denver workshop takes bookings up to 14 days ahead. The cited passage explicitly says 'The Denver workshop takes bookings up to 14 days ahead.' This is directly supported with no added claims, so the answer is faithful."
+  }
+}

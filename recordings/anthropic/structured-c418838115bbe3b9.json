@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6630078749731183,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states that cancellation within 30 days gives a full refund provided no tune-up has been used, and that the plan renews each year until cancelled. Both statements appear directly in the cited passage ('Cancel within 30 days for a full refund if you have not used a tune-up. The plan renews each year until you cancel.'). Every statement is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 931,
+      "output_tokens": 127
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states that cancellation within 30 days gives a full refund provided no tune-up has been used, and that the plan renews each year until cancelled. Both statements appear directly in the cited passage ('Cancel within 30 days for a full refund if you have not used a tune-up. The plan renews each year until you cancel.'). Every statement is supported."
+  }
+}

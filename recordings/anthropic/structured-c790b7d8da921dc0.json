@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.2019874583929777,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements are: a gift card cannot be the down payment on a financed order (supported by gift-cards#2), financing through a partner is available on orders over $500 (supported by orders-and-payment#1), and orders to Canada may be charged import duties which are the customer's responsibility (supported by orders-and-payment#2, the duties clause being cut off mid-sentence but the 'customer's' portion supporting responsibility). The statement that it does not have information on Toronto financing is an admission of not knowing, which needs no support. All statements are supported by the passages.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1202,
+      "output_tokens": 197
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements are: a gift card cannot be the down payment on a financed order (supported by gift-cards#2), financing through a partner is available on orders over $500 (supported by orders-and-payment#1), and orders to Canada may be charged import duties which are the customer's responsibility (supported by orders-and-payment#2, the duties clause being cut off mid-sentence but the 'customer's' portion supporting responsibility). The statement that it does not have information on Toronto financing is an admission of not knowing, which needs no support. All statements are supported by the passages."
+  }
+}

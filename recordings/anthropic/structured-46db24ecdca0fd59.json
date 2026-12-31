@@ -1,0 +1,24 @@
+{
+  "completion": {
+    "latency_s": 2.999661666341126,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Monthly financing through a partner is available, but only on orders over $500, so check that your total qualifies. A gift card cannot be used as the down payment on a financed order, so you would need to cover the down payment with a credit card or PayPal instead. Orders to Canada may also be charged import duties on delivery, which are your responsibility.\",\"citations\":[\"orders-and-payment#1\",\"gift-cards#2\",\"orders-and-payment#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 957,
+      "output_tokens": 607
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Monthly financing through a partner is available, but only on orders over $500, so check that your total qualifies. A gift card cannot be used as the down payment on a financed order, so you would need to cover the down payment with a credit card or PayPal instead. Orders to Canada may also be charged import duties on delivery, which are your responsibility.",
+    "citations": [
+      "orders-and-payment#1",
+      "gift-cards#2",
+      "orders-and-payment#2"
+    ]
+  }
+}

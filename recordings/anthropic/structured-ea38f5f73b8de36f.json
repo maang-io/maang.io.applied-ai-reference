@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 3.2348458748310804,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Yes, this is a known issue. Safety recall R-2025-11 covers Fledge 20 bikes with serial numbers KS24070001 to KS24079500. Please stop your daughter riding it until it is fixed. The free fix is a new stem bolt, done while you wait at any Kestrel store, or a free repair kit from support. The recall applies even if the bike was bought second-hand. I am escalating this to a person. I cannot tell you where the serial number is printed, so please ask them.\",\"citations\":[\"recall-fledge-2025#1\",\"recall-fledge-2025#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1721,
+      "output_tokens": 606
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Yes, this is a known issue. Safety recall R-2025-11 covers Fledge 20 bikes with serial numbers KS24070001 to KS24079500. Please stop your daughter riding it until it is fixed. The free fix is a new stem bolt, done while you wait at any Kestrel store, or a free repair kit from support. The recall applies even if the bike was bought second-hand. I am escalating this to a person. I cannot tell you where the serial number is printed, so please ask them.",
+    "citations": [
+      "recall-fledge-2025#1",
+      "recall-fledge-2025#2"
+    ]
+  }
+}

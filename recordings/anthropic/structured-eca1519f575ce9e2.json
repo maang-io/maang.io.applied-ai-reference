@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6788970837369561,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's steps match the passages: quiet flat road, fast walking pace, brake firmly until almost stopped without locking the wheel, repeated 20 times per brake, and the statement that pads don't grip fully until bedded in. Every statement is supported by the cited passages.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1086,
+      "output_tokens": 105
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's steps match the passages: quiet flat road, fast walking pace, brake firmly until almost stopped without locking the wheel, repeated 20 times per brake, and the statement that pads don't grip fully until bedded in. Every statement is supported by the cited passages."
+  }
+}

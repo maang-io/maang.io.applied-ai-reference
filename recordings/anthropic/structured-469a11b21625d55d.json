@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9821301652118564,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The pressure claim (22 to 35 psi) is directly supported by the table row for the Kestrel Ridge. However, the answer's statement that the Ridge's maximum total weight is 135 kg (298 lb) does not appear in the only cited passage, which contains only tyre pressure data. That weight limit is therefore unsupported, so the answer fails.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1076,
+      "output_tokens": 132
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The pressure claim (22 to 35 psi) is directly supported by the table row for the Kestrel Ridge. However, the answer's statement that the Ridge's maximum total weight is 135 kg (298 lb) does not appear in the only cited passage, which contains only tyre pressure data. That weight limit is therefore unsupported, so the answer fails."
+  }
+}

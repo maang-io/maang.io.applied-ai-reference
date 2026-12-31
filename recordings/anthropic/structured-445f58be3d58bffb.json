@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0507788332179189,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage says the battery is covered for 2 years or 500 cycles, whichever comes first, and that it is covered if capacity falls below 70% of original within the warranty period. The answer correctly states these conditions. At 65% health after 14 months, the capacity is below 70% and within 2 years, so the conclusion 'should be covered' follows, provided cycles are under 500, which the answer acknowledges it cannot check. Offering to connect with a person requires no support. All statements are supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1059,
+      "output_tokens": 173
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage says the battery is covered for 2 years or 500 cycles, whichever comes first, and that it is covered if capacity falls below 70% of original within the warranty period. The answer correctly states these conditions. At 65% health after 14 months, the capacity is below 70% and within 2 years, so the conclusion 'should be covered' follows, provided cycles are under 500, which the answer acknowledges it cannot check. Offering to connect with a person requires no support. All statements are supported."
+  }
+}

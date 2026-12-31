@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.5027332920581102,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passages support that most riders between sizes are happier on the larger frame, that the larger frame aids stability on descents, and the smaller is easier to move around, and that bikes can be exchanged for another size. However, the answer's advice to 'choose by height first, then check that your inseam fits the size you pick' is not in the passages; no inseam check or height-first procedure appears in the cited text. The answer also names the 'Ridge' model, which the passages never mention, though this is minor relative to the inseam claim. The inseam statement is an unsupported process claim.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1087,
+      "output_tokens": 193
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The passages support that most riders between sizes are happier on the larger frame, that the larger frame aids stability on descents, and the smaller is easier to move around, and that bikes can be exchanged for another size. However, the answer's advice to 'choose by height first, then check that your inseam fits the size you pick' is not in the passages; no inseam check or height-first procedure appears in the cited text. The answer also names the 'Ridge' model, which the passages never mention, though this is minor relative to the inseam claim. The inseam statement is an unsupported process claim."
+  }
+}

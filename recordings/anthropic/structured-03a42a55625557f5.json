@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 3.2229666663333774,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"You have 7 days from delivery to report the damage, either from the order page in your account or by contacting support. Please take photos of the crushed box and the bent fork, and keep the box and all packaging until the claim is closed. Because the fork is bent, please stop riding the bike. I am escalating this to a person.\",\"citations\":[\"shipping-damage#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1182,
+      "output_tokens": 626
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "You have 7 days from delivery to report the damage, either from the order page in your account or by contacting support. Please take photos of the crushed box and the bent fork, and keep the box and all packaging until the claim is closed. Because the fork is bent, please stop riding the bike. I am escalating this to a person.",
+    "citations": [
+      "shipping-damage#2"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 2.144941166974604,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"The maximum total weight for the Kestrel Volt is 150 kg (331 lb). This total includes the rider plus everything carried, such as bags or a child seat.\",\"citations\":[\"weight-limits#1\",\"weight-limits#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1418,
+      "output_tokens": 348
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "The maximum total weight for the Kestrel Volt is 150 kg (331 lb). This total includes the rider plus everything carried, such as bags or a child seat.",
+    "citations": [
+      "weight-limits#1",
+      "weight-limits#2"
+    ]
+  }
+}

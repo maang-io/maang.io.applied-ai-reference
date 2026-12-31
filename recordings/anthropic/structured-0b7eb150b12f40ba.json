@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8619580417871475,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states the Ridge tyre pressure range as 22 to 35 psi, which matches the tyre-pressure passage row for Kestrel Ridge (29 x 2.4 inch). It also states the maximum total weight is 135 kg (298 lb) including rider and everything carried, which matches the weight-limits passage row and its description of total weight. Every statement is supported by the passages.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1325,
+      "output_tokens": 143
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states the Ridge tyre pressure range as 22 to 35 psi, which matches the tyre-pressure passage row for Kestrel Ridge (29 x 2.4 inch). It also states the maximum total weight is 135 kg (298 lb) including rider and everything carried, which matches the weight-limits passage row and its description of total weight. Every statement is supported by the passages."
+  }
+}

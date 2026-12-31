@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8443332090973854,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements all come from the cited passages: finding a quiet flat road, riding at a fast walking pace, braking firmly without locking the wheel, and doing this 20 times for each brake. The closing remark that the passages cut off is an admission of uncertainty, which needs no support. Every product or process claim is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1090,
+      "output_tokens": 119
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements all come from the cited passages: finding a quiet flat road, riding at a fast walking pace, braking firmly without locking the wheel, and doing this 20 times for each brake. The closing remark that the passages cut off is an admission of uncertainty, which needs no support. Every product or process claim is supported."
+  }
+}

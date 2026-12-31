@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9098122920840979,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states the serial KS24071234 falls within KS24070001 to KS24079500, which the passage confirms as affected, and identifies recall R-2025-11, which matches the passage. The advice to stop using the bike until the stem bolt is replaced is supported by 'Stop using the bike until it is fixed' and the fix described as a new stem bolt. All statements are supported by the passage.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1099,
+      "output_tokens": 143
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states the serial KS24071234 falls within KS24070001 to KS24079500, which the passage confirms as affected, and identifies recall R-2025-11, which matches the passage. The advice to stop using the bike until the stem bolt is replaced is supported by 'Stop using the bike until it is fixed' and the fix described as a new stem bolt. All statements are supported by the passage."
+  }
+}

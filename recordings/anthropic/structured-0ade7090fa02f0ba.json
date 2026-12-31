@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 1.0084955003112555,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"If you ask for deletion in account settings under \\\"Privacy\\\" and confirm by email, the account closes at once and your personal data is deleted within 30 days. Order and payment records are kept for 7 years for tax purposes, without your sign-in details and not used for marketing. Keep your order confirmation emails, since warranty stays valid after deletion and we will need the order number.\",\"citations\":[\"account-deletion#1\",\"account-deletion#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1225,
+      "output_tokens": 154
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "If you ask for deletion in account settings under \"Privacy\" and confirm by email, the account closes at once and your personal data is deleted within 30 days. Order and payment records are kept for 7 years for tax purposes, without your sign-in details and not used for marketing. Keep your order confirmation emails, since warranty stays valid after deletion and we will need the order number.",
+    "citations": [
+      "account-deletion#1",
+      "account-deletion#2"
+    ]
+  }
+}

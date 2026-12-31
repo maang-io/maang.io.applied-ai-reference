@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0141177084296942,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements that a failed payment charges nothing, creates no order, that the bank charge is likely a pending hold rather than a payment, and that the bank usually removes it within 3 to 5 business days are all directly supported by passages checkout-error-codes#1 and #3. The advice to contact the bank if it remains and the statement that it cannot see the bank account are non-factual or permitted statements. No unsupported product, policy, or timing claims appear.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1203,
+      "output_tokens": 162
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements that a failed payment charges nothing, creates no order, that the bank charge is likely a pending hold rather than a payment, and that the bank usually removes it within 3 to 5 business days are all directly supported by passages checkout-error-codes#1 and #3. The advice to contact the bank if it remains and the statement that it cannot see the bank account are non-factual or permitted statements. No unsupported product, policy, or timing claims appear."
+  }
+}

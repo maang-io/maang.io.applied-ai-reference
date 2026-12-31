@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 3.0299639580771327,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"You can return the helmet until 15 January 2027. The 2026 holiday extension covers website purchases made between 1 November and 24 December 2026. The helmet must be unused and in its original packaging, and the other returns conditions apply.\",\"citations\":[\"holiday-returns-2026\",\"returns\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22591,
+      "output_tokens": 505
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "You can return the helmet until 15 January 2027. The 2026 holiday extension covers website purchases made between 1 November and 24 December 2026. The helmet must be unused and in its original packaging, and the other returns conditions apply.",
+    "citations": [
+      "holiday-returns-2026",
+      "returns"
+    ]
+  }
+}

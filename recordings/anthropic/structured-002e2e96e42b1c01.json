@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.759527999907732,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage states the Portland store holds a collected order for 10 days after the ready email, then cancels and refunds it. The answer says 7 days, which contradicts the stated 10-day period. The cancellation and refund part is supported, but the duration figure is unsupported.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1021,
+      "output_tokens": 101
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The passage states the Portland store holds a collected order for 10 days after the ready email, then cancels and refunds it. The answer says 7 days, which contradicts the stated 10-day period. The cancellation and refund part is supported, but the duration figure is unsupported."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.7272452497854829,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Every statement in the answer matches the passage: find a quiet flat road, ride at a fast walking pace, brake firmly until almost stopped without locking the wheel, repeat 20 times for each brake, and new pads do not grip fully until bedded in. All are directly supported by the 'Bedding in new pads' section.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1246,
+      "output_tokens": 119
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "Every statement in the answer matches the passage: find a quiet flat road, ride at a fast walking pace, brake firmly until almost stopped without locking the wheel, repeat 20 times for each brake, and new pads do not grip fully until bedded in. All are directly supported by the 'Bedding in new pads' section."
+  }
+}

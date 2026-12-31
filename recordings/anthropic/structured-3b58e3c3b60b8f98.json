@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.788939249701798,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states the Volt takes the BT-504 battery (504 Wh, $549), which matches the battery table for the Kestrel Volt. It also says spare e-bike batteries cannot be shipped to Canada on their own and that a battery fitted to a complete bike can be shipped, which matches the Canada shipping passage. Every statement is supported by the passages.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1256,
+      "output_tokens": 134
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states the Volt takes the BT-504 battery (504 Wh, $549), which matches the battery table for the Kestrel Volt. It also says spare e-bike batteries cannot be shipped to Canada on their own and that a battery fitted to a complete bike can be shipped, which matches the Canada shipping passage. Every statement is supported by the passages."
+  }
+}

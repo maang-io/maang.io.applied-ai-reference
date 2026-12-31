@@ -1,0 +1,24 @@
+{
+  "completion": {
+    "latency_s": 1.6487263338640332,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"No, not at the moment. The Austin store has no electric bikes for test rides yet. Test rides there are free and last up to 30 minutes, and you'll need photo ID and a payment card. Denver and Portland both offer electric bike test rides to adults aged 18 or over.\", \"citations\": [\"store-austin\", \"store-denver\", \"store-portland\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22575,
+      "output_tokens": 201
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "No, not at the moment. The Austin store has no electric bikes for test rides yet. Test rides there are free and last up to 30 minutes, and you'll need photo ID and a payment card. Denver and Portland both offer electric bike test rides to adults aged 18 or over.",
+    "citations": [
+      "store-austin",
+      "store-denver",
+      "store-portland"
+    ]
+  }
+}

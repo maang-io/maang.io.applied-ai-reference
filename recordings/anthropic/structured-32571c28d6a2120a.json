@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.2688772082328796,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"A full overhaul at the workshop costs $189. Parts are charged separately. It takes up to 5 business days. Denver and Portland have workshops.\",\"citations\":[\"workshop-services\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22574,
+      "output_tokens": 75
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "A full overhaul at the workshop costs $189. Parts are charged separately. It takes up to 5 business days. Denver and Portland have workshops.",
+    "citations": [
+      "workshop-services"
+    ]
+  }
+}

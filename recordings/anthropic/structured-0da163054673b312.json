@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.933661125600338,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states the return deadline is 15 January 2027 for items bought 1 November to 24 December 2026, which the holiday-returns passage supports, and that the helmet must be unused and in original packaging, supported by the parts and accessories rule in the returns passage. It also says final-sale items cannot be returned and to check the product page for a final-sale marking, which is supported by the returns passage. All statements are grounded in the passages.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1256,
+      "output_tokens": 153
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states the return deadline is 15 January 2027 for items bought 1 November to 24 December 2026, which the holiday-returns passage supports, and that the helmet must be unused and in original packaging, supported by the parts and accessories rule in the returns passage. It also says final-sale items cannot be returned and to check the product page for a final-sale marking, which is supported by the returns passage. All statements are grounded in the passages."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8778871251270175,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage table row reads 'pads, metallic | BP-1160 | Ridge, Volt, Volt Trail', so BP-1160 metallic pads fit Ridge, Volt, and Volt Trail as stated. The answer's suggestion to check the part number on the product page is advice rather than a product claim about Kestrel, so it needs no support. All statements are supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1000,
+      "output_tokens": 138
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage table row reads 'pads, metallic | BP-1160 | Ridge, Volt, Volt Trail', so BP-1160 metallic pads fit Ridge, Volt, and Volt Trail as stated. The answer's suggestion to check the part number on the product page is advice rather than a product claim about Kestrel, so it needs no support. All statements are supported."
+  }
+}

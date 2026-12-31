@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6751224994659424,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states that one promo code can be used per order, which the passage directly says. It also states the code must be entered in the basket before paying and cannot be added after the order is placed, which the passage also says. Every statement is supported by the cited passage.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1041,
+      "output_tokens": 90
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states that one promo code can be used per order, which the passage directly says. It also states the code must be entered in the basket before paying and cannot be added after the order is placed, which the passage also says. Every statement is supported by the cited passage."
+  }
+}

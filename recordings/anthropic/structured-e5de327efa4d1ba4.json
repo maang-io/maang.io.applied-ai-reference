@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8648098753765225,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage states that if the desired size is not in stock, the exchange can be held for up to 14 days, after which the order is refunded. The answer's first two sentences restate this faithfully. The final sentence offers to check on the bigger size via chat, which is an offer to connect/escalate and needs no support, so it does not count as an unsupported statement.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 904,
+      "output_tokens": 125
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage states that if the desired size is not in stock, the exchange can be held for up to 14 days, after which the order is refunded. The answer's first two sentences restate this faithfully. The final sentence offers to check on the bigger size via chat, which is an offer to connect/escalate and needs no support, so it does not count as an unsupported statement."
+  }
+}

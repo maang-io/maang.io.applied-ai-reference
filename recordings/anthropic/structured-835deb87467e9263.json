@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 2.9751462498679757,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Based on our help centre, a failed payment creates no order and nothing is charged. The money your bank shows is most likely a pending charge, which is a hold rather than a completed payment. Our guide on this point is cut off in the copy I can see, so if the hold doesn't clear, please contact your bank or our support team with the details of your attempted order.\",\"citations\":[\"checkout-error-codes#1\",\"checkout-error-codes#4\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1052,
+      "output_tokens": 543
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Based on our help centre, a failed payment creates no order and nothing is charged. The money your bank shows is most likely a pending charge, which is a hold rather than a completed payment. Our guide on this point is cut off in the copy I can see, so if the hold doesn't clear, please contact your bank or our support team with the details of your attempted order.",
+    "citations": [
+      "checkout-error-codes#1",
+      "checkout-error-codes#4"
+    ]
+  }
+}

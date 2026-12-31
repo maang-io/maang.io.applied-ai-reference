@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8745394991710782,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage supports riding at a fast walking pace, braking firmly until almost stopped, and doing this 20 times for each brake. The answer's claims to sand the pads lightly with fine sandpaper first and to avoid hard braking for the first 50 km are not in the cited passage, so they are unsupported.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1097,
+      "output_tokens": 115
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The passage supports riding at a fast walking pace, braking firmly until almost stopped, and doing this 20 times for each brake. The answer's claims to sand the pads lightly with fine sandpaper first and to avoid hard braking for the first 50 km are not in the cited passage, so they are unsupported."
+  }
+}

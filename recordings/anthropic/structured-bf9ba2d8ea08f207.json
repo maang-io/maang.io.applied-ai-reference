@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6569790411740541,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Every statement in the answer maps to the single cited passage: batteries must never go in household rubbish or recycling, they can catch fire when crushed, bring to any Kestrel store, and recycling is free regardless of purchase source. No unsupported claims appear.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 962,
+      "output_tokens": 99
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "Every statement in the answer maps to the single cited passage: batteries must never go in household rubbish or recycling, they can catch fire when crushed, bring to any Kestrel store, and recycling is free regardless of purchase source. No unsupported claims appear."
+  }
+}

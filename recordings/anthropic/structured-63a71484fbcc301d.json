@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.007783125154674,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's main claim, 15% off spare parts and accessories, is directly supported by the passage. However, the second statement, that the current terms apply from 1 September 2026 and replace the earlier ones, is not stated in the passage. The passage only says members who joined before 1 September 2026 keep their old price until renewal, which does not establish that the terms replace earlier ones from that date. That unsupported statement makes the answer fail.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 950,
+      "output_tokens": 153
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The answer's main claim, 15% off spare parts and accessories, is directly supported by the passage. However, the second statement, that the current terms apply from 1 September 2026 and replace the earlier ones, is not stated in the passage. The passage only says members who joined before 1 September 2026 keep their old price until renewal, which does not establish that the terms replace earlier ones from that date. That unsupported statement makes the answer fail."
+  }
+}

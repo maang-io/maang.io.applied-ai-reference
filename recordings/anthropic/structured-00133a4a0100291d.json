@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 1.4513946250081062,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"The Kestrel Metro takes an 8-speed chain, part number CH-1008. Replace an 8-speed chain when it reaches 0.75% wear, measured with a chain checker.\",\"citations\":[\"spare-parts\",\"chain-care\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22579,
+      "output_tokens": 187
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "The Kestrel Metro takes an 8-speed chain, part number CH-1008. Replace an 8-speed chain when it reaches 0.75% wear, measured with a chain checker.",
+    "citations": [
+      "spare-parts",
+      "chain-care"
+    ]
+  }
+}

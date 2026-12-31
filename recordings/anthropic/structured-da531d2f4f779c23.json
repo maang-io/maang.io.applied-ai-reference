@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.1107249585911632,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer correctly states that 3 December 2026 falls in the 1 November to 24 December 2026 window and that returns run until 15 January 2027, both supported by the passage. The claim that the helmet must be unused and in its original packaging is supported, since the passage says parts must be unused and in original packaging; however, the passage refers to parts and bikes, not helmets specifically, so applying this to a helmet is a stretch. Still, the passage's general conditions apply to all items other than final-sale items and gift cards, so the statement is plausibly supported. The answer is faithful overall.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1059,
+      "output_tokens": 203
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer correctly states that 3 December 2026 falls in the 1 November to 24 December 2026 window and that returns run until 15 January 2027, both supported by the passage. The claim that the helmet must be unused and in its original packaging is supported, since the passage says parts must be unused and in original packaging; however, the passage refers to parts and bikes, not helmets specifically, so applying this to a helmet is a stretch. Still, the passage's general conditions apply to all items other than final-sale items and gift cards, so the statement is plausibly supported. The answer is faithful overall."
+  }
+}

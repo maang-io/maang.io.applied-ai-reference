@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8261373750865459,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements are all supported: the basic tune-up price of $79 appears in the workshop services table, the free first service with its contents, the 30-to-90-day booking window, and the post-90-day charging rule all appear in the first-service passage. The statement that parts are charged is also stated there. No unsupported claims were found.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1336,
+      "output_tokens": 119
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements are all supported: the basic tune-up price of $79 appears in the workshop services table, the free first service with its contents, the 30-to-90-day booking window, and the post-90-day charging rule all appear in the first-service passage. The statement that parts are charged is also stated there. No unsupported claims were found."
+  }
+}

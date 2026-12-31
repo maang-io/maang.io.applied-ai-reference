@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9802824156358838,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements about the recall, the serial number range, stopping use, the free fix options (store replacement or repair kit), and second-hand applicability are all supported by the passages. The statement 'I cannot tell you where the serial number is printed' is an admission of not knowing, and escalation needs no support, so these are permitted. All product and policy claims trace to the cited passages.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1393,
+      "output_tokens": 135
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements about the recall, the serial number range, stopping use, the free fix options (store replacement or repair kit), and second-hand applicability are all supported by the passages. The statement 'I cannot tell you where the serial number is printed' is an admission of not knowing, and escalation needs no support, so these are permitted. All product and policy claims trace to the cited passages."
+  }
+}

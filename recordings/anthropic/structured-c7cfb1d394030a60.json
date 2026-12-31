@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 1.3079429166391492,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"The BT-630 battery costs $679. It fits the Kestrel Volt Trail, has a 630 Wh capacity, and weighs 3.6 kg.\", \"citations\": [\"battery-models#1\", \"battery-models#2\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1349,
+      "output_tokens": 236
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "The BT-630 battery costs $679. It fits the Kestrel Volt Trail, has a 630 Wh capacity, and weighs 3.6 kg.",
+    "citations": [
+      "battery-models#1",
+      "battery-models#2"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8163275001570582,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Every statement in the answer is supported by the passages: personal data deleted within 30 days, account closes at once, order and payment records kept 7 years for tax without sign-in details and not used for marketing, and deletion requested under Privacy in account settings with email confirmation. The answer says 'within 30 days of confirming' which matches the email confirmation step described. No unsupported claims found.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1096,
+      "output_tokens": 138
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "Every statement in the answer is supported by the passages: personal data deleted within 30 days, account closes at once, order and payment records kept 7 years for tax without sign-in details and not used for marketing, and deletion requested under Privacy in account settings with email confirmation. The answer says 'within 30 days of confirming' which matches the email confirmation step described. No unsupported claims found."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 0.9972385000437498,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"No, e-bike batteries must never go in household rubbish or household recycling, because they can catch fire when crushed. Bring it to any Kestrel store instead. Recycling is free, whether or not you bought the battery from us.\", \"citations\": [\"battery-recycling#1\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 991,
+      "output_tokens": 103
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "No, e-bike batteries must never go in household rubbish or household recycling, because they can catch fire when crushed. Bring it to any Kestrel store instead. Recycling is free, whether or not you bought the battery from us.",
+    "citations": [
+      "battery-recycling#1"
+    ]
+  }
+}

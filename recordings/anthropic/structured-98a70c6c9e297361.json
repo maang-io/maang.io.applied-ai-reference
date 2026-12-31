@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.7348850406706333,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage supports that the first size exchange on a bike is free and that a second exchange on the same order is charged the normal return label fee. However, the answer states the fee is $35 for a bike, which does not appear anywhere in the cited passage. That specific price is unsupported.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1025,
+      "output_tokens": 101
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The passage supports that the first size exchange on a bike is free and that a second exchange on the same order is charged the normal return label fee. However, the answer states the fee is $35 for a bike, which does not appear anywhere in the cited passage. That specific price is unsupported."
+  }
+}

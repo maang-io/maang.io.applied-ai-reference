@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8267231667414308,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states Kestrel Care costs $99 per year for a standard bike from 1 September 2026, which passage kestrel-care-2026#1 supports. It says the earlier price was $89 per year, which passage kestrel-care-2025#1 supports. It also says members who joined before 1 September 2026 keep their old price until renewal, which passage kestrel-care-2026#2 supports. Every statement is backed by the passages.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1233,
+      "output_tokens": 156
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states Kestrel Care costs $99 per year for a standard bike from 1 September 2026, which passage kestrel-care-2026#1 supports. It says the earlier price was $89 per year, which passage kestrel-care-2025#1 supports. It also says members who joined before 1 September 2026 keep their old price until renewal, which passage kestrel-care-2026#2 supports. Every statement is backed by the passages."
+  }
+}

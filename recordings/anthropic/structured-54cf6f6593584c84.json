@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.7066221665591002,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage table lists the BT-630 with a replacement price of $679 and states it fits the Kestrel Volt Trail. Every statement in the answer (model, fit, price) is directly supported by the cited passage.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1108,
+      "output_tokens": 85
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage table lists the BT-630 with a replacement price of $679 and states it fits the Kestrel Volt Trail. Every statement in the answer (model, fit, price) is directly supported by the cited passage."
+  }
+}

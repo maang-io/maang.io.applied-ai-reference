@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9629460405558348,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's claims that the helmet can be returned until 15 January 2027, that the holiday extension covers website purchases between 1 November and 24 December 2026, and that the helmet must be unused and in original packaging are all stated in the holiday-returns-2026 passage (which also says the extension applies to website orders and the other policy conditions apply). Every statement is supported by the cited passages, so the answer is faithful.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1349,
+      "output_tokens": 149
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's claims that the helmet can be returned until 15 January 2027, that the holiday extension covers website purchases between 1 November and 24 December 2026, and that the helmet must be unused and in original packaging are all stated in the holiday-returns-2026 passage (which also says the extension applies to website orders and the other policy conditions apply). Every statement is supported by the cited passages, so the answer is faithful."
+  }
+}

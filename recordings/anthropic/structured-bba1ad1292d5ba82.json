@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 0.7955399584025145,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"PAY-117 means the billing address does not match your card. Enter the billing address exactly as it appears on your card statement, then try again.\",\"citations\":[\"checkout-error-codes#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1681,
+      "output_tokens": 73
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "PAY-117 means the billing address does not match your card. Enter the billing address exactly as it appears on your card statement, then try again.",
+    "citations": [
+      "checkout-error-codes#2"
+    ]
+  }
+}

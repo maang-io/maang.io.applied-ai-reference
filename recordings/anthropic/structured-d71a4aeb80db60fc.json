@@ -1,0 +1,24 @@
+{
+  "completion": {
+    "latency_s": 2.3142904164269567,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"A basic tune-up costs $79 at our workshop. It covers gear and brake adjustment, chain lubrication, tyre pressure and a bolt check. Yes, every new Kestrel bike comes with one free first service, which is a basic tune-up. Book it between 30 and 90 days after delivery. Any parts needed are charged separately.\",\"citations\":[\"workshop-services#2\",\"first-service#1\",\"first-service#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1095,
+      "output_tokens": 456
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "A basic tune-up costs $79 at our workshop. It covers gear and brake adjustment, chain lubrication, tyre pressure and a bolt check. Yes, every new Kestrel bike comes with one free first service, which is a basic tune-up. Book it between 30 and 90 days after delivery. Any parts needed are charged separately.",
+    "citations": [
+      "workshop-services#2",
+      "first-service#1",
+      "first-service#2"
+    ]
+  }
+}

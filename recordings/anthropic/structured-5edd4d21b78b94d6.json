@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 1.0614381665363908,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"Find a quiet, flat road. Ride at a fast walking pace and brake firmly until you are almost stopped, without locking the wheel. Repeat this 20 times for each brake. If a brake lever comes back to the handlebar or the bike does not slow down, do not ride and contact support, as brake failures are urgent.\", \"citations\": [\"brake-pads#1\", \"brake-pads#2\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1821,
+      "output_tokens": 143
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Find a quiet, flat road. Ride at a fast walking pace and brake firmly until you are almost stopped, without locking the wheel. Repeat this 20 times for each brake. If a brake lever comes back to the handlebar or the bike does not slow down, do not ride and contact support, as brake failures are urgent.",
+    "citations": [
+      "brake-pads#1",
+      "brake-pads#2"
+    ]
+  }
+}

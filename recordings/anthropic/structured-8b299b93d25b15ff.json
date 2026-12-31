@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8164419578388333,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states tyres and tubes are wear items and not covered by the wheel warranty, which the passage's 'Not covered' section directly supports. It also states that a tyre with a manufacturing fault found within 30 days of delivery is replaced as a damaged item rather than as a warranty claim, which matches the passage nearly word for word. Every statement is supported by the cited passage.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 995,
+      "output_tokens": 138
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states tyres and tubes are wear items and not covered by the wheel warranty, which the passage's 'Not covered' section directly supports. It also states that a tyre with a manufacturing fault found within 30 days of delivery is replaced as a damaged item rather than as a warranty claim, which matches the passage nearly word for word. Every statement is supported by the cited passage."
+  }
+}

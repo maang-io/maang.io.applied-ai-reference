@@ -75,7 +75,7 @@ def test_the_repo_prompts_all_load():
     for name in names():
         for version in versions(name):
             prompt = load_prompt(name, version)
-            assert prompt.text and set(prompt.fields) <= {"articles", "input"}
+            assert prompt.text and set(prompt.fields) <= {"articles", "input", "passages"}
     assert load_prompt("answer").version == "v3"
     assert PROMPTS_DIR.name == "prompts"
 

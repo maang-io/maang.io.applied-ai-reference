@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.9135714583098888,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Kestrel Care costs $99 per year for a normal (non-electric) bike. Members who joined before 1 September 2026 keep their old price of $89 until their next renewal.\",\"citations\":[\"kestrel-care-2026\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22576,
+      "output_tokens": 257
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Kestrel Care costs $99 per year for a normal (non-electric) bike. Members who joined before 1 September 2026 keep their old price of $89 until their next renewal.",
+    "citations": [
+      "kestrel-care-2026"
+    ]
+  }
+}

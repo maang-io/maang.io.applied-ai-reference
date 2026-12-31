@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.2737060422077775,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"The Denver workshop takes bookings up to 14 days ahead.\", \"citations\": [\"store-denver\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22574,
+      "output_tokens": 127
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "The Denver workshop takes bookings up to 14 days ahead.",
+    "citations": [
+      "store-denver"
+    ]
+  }
+}

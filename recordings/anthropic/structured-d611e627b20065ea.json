@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.921271207742393,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statement that financing is not available on orders shipped to Canada is directly supported by the passage. The statement 'I don't have information on which payment methods are best for Canadian orders' is an admission of not knowing, which requires no support. Every factual claim is supported, so the answer is faithful.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1025,
+      "output_tokens": 110
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statement that financing is not available on orders shipped to Canada is directly supported by the passage. The statement 'I don't have information on which payment methods are best for Canadian orders' is an admission of not knowing, which requires no support. Every factual claim is supported, so the answer is faithful."
+  }
+}

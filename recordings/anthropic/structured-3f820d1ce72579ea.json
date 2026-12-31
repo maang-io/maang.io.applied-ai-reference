@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8846070831641555,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage gives replacement thresholds of 0.5% for 11-speed chains and 0.75% for 8-speed chains, and says to measure with a chain checker. However, nothing in the passages states that the Metro has an 8-speed chain. The answer's claim that the Metro uses an 8-speed chain is unsupported, so the answer fails.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1009,
+      "output_tokens": 129
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The passage gives replacement thresholds of 0.5% for 11-speed chains and 0.75% for 8-speed chains, and says to measure with a chain checker. However, nothing in the passages states that the Metro has an 8-speed chain. The answer's claim that the Metro uses an 8-speed chain is unsupported, so the answer fails."
+  }
+}

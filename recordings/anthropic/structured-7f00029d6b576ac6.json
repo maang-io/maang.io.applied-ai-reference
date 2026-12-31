@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9028262915089726,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states that rear rack RK-2210 fits the Swift and the Ridge, which is directly supported by the passage. It also says the excerpt cuts off before finishing the Metro and Volt entries, which accurately describes the truncated passage and makes no unsupported product claim. The advice to check the product page is a process recommendation drawn from the passage's own instruction.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 963,
+      "output_tokens": 135
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states that rear rack RK-2210 fits the Swift and the Ridge, which is directly supported by the passage. It also says the excerpt cuts off before finishing the Metro and Volt entries, which accurately describes the truncated passage and makes no unsupported product claim. The advice to check the product page is a process recommendation drawn from the passage's own instruction."
+  }
+}

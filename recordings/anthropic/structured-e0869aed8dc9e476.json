@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8243606248870492,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states Kestrel Care costs $99 per year for a bike, which the passage supports. It also says the terms apply from 1 September 2026 and replace the earlier $89 price. The passage confirms the 1 September 2026 date and that the terms replace the earlier ones, but it never mentions an $89 earlier price. That $89 figure is unsupported.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 947,
+      "output_tokens": 133
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The answer states Kestrel Care costs $99 per year for a bike, which the passage supports. It also says the terms apply from 1 September 2026 and replace the earlier $89 price. The passage confirms the 1 September 2026 date and that the terms replace the earlier ones, but it never mentions an $89 earlier price. That $89 figure is unsupported."
+  }
+}

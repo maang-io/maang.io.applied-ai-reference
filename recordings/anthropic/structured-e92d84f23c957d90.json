@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 0.7581833330914378,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"You can cancel within 30 days of joining Kestrel Care for a full refund, as long as you have not used a tune-up. After that, the plan renews each year until you cancel.\",\"citations\":[\"kestrel-care-2026#3\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1037,
+      "output_tokens": 88
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "You can cancel within 30 days of joining Kestrel Care for a full refund, as long as you have not used a tune-up. After that, the plan renews each year until you cancel.",
+    "citations": [
+      "kestrel-care-2026#3"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0937498332932591,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage states that rear rack RK-2210 fits the Swift and the Ridge, which the answer repeats. It also says the Metro and the Volt already have a rack, which the answer states. The answer says the Metro and Volt 'already come with a rear rack' while the passage says they 'already have a rack'; 'rear' and 'come with' are a minor rewording that follows from the rear-rack context of the list. All statements are supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1229,
+      "output_tokens": 155
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage states that rear rack RK-2210 fits the Swift and the Ridge, which the answer repeats. It also says the Metro and the Volt already have a rack, which the answer states. The answer says the Metro and Volt 'already come with a rear rack' while the passage says they 'already have a rack'; 'rear' and 'come with' are a minor rewording that follows from the rear-rack context of the list. All statements are supported."
+  }
+}

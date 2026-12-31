@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.046494166366756,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage states the recall R-2025-11 covers Fledge 20 bikes with serial numbers KS24070001 to KS24079500. KS24071234 lies within that range, and the answer's claims about the recall and range are supported. The instruction to stop riding and contact support requires no support, and the answer's mention of arranging repair is an offer to connect with support, which is also exempt. No unsupported statements were found.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1040,
+      "output_tokens": 149
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage states the recall R-2025-11 covers Fledge 20 bikes with serial numbers KS24070001 to KS24079500. KS24071234 lies within that range, and the answer's claims about the recall and range are supported. The instruction to stop riding and contact support requires no support, and the answer's mention of arranging repair is an offer to connect with support, which is also exempt. No unsupported statements were found."
+  }
+}

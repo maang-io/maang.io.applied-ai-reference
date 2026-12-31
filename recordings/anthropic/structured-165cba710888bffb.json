@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.7753339176997542,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage states items bought between 1 November and 24 December 2026 can be returned until 15 January 2027. The answer says 31 January 2027, which contradicts the passage's stated date. The unused and original packaging condition is supported, but the return deadline is not.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1044,
+      "output_tokens": 99
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The passage states items bought between 1 November and 24 December 2026 can be returned until 15 January 2027. The answer says 31 January 2027, which contradicts the passage's stated date. The unused and original packaging condition is supported, but the return deadline is not."
+  }
+}

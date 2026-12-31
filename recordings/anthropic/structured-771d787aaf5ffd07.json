@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9620949998497963,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's bedding-in steps (quiet flat road, fast walking pace, brake firmly until almost stopped without locking the wheel, 20 times per brake) all match passage brake-pads#1. The advice not to ride if the lever comes back to the bar or the bike does not slow, and to contact support as brake failures are urgent, matches passage brake-pads#2. Every statement is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1315,
+      "output_tokens": 144
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's bedding-in steps (quiet flat road, fast walking pace, brake firmly until almost stopped without locking the wheel, 20 times per brake) all match passage brake-pads#1. The advice not to ride if the lever comes back to the bar or the bike does not slow, and to contact support as brake failures are urgent, matches passage brake-pads#2. Every statement is supported."
+  }
+}

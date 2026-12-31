@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 1.0391635838896036,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"A full overhaul at the Kestrel workshop costs $189. It includes everything in the basic tune-up, plus new cables, wheel truing and a deep clean of the drivetrain. Most jobs are finished within 2 business days, but a full overhaul takes up to 5 business days.\",\"citations\":[\"workshop-services#2\",\"workshop-services#3\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1727,
+      "output_tokens": 129
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "A full overhaul at the Kestrel workshop costs $189. It includes everything in the basic tune-up, plus new cables, wheel truing and a deep clean of the drivetrain. Most jobs are finished within 2 business days, but a full overhaul takes up to 5 business days.",
+    "citations": [
+      "workshop-services#2",
+      "workshop-services#3"
+    ]
+  }
+}

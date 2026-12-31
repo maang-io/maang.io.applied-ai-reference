@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8738694991916418,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage's table lists the Kestrel Volt at 150 kg (331 lb) as its maximum total weight, matching the answer's figure. The statement that the total includes the rider plus bags, a child seat and the child is directly stated in the passage. All statements are supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1067,
+      "output_tokens": 103
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage's table lists the Kestrel Volt at 150 kg (331 lb) as its maximum total weight, matching the answer's figure. The statement that the total includes the rider plus bags, a child seat and the child is directly stated in the passage. All statements are supported."
+  }
+}

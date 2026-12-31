@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 2.7203968334943056,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Find a quiet, flat road. Ride at a fast walking pace and brake firmly until you are almost stopped, without locking the wheel. Do this 20 times for each brake. The passages cut off partway through these steps, so I can't confirm any further steps.\",\"citations\":[\"brake-pads#1\",\"brake-pads#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1357,
+      "output_tokens": 518
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Find a quiet, flat road. Ride at a fast walking pace and brake firmly until you are almost stopped, without locking the wheel. Do this 20 times for each brake. The passages cut off partway through these steps, so I can't confirm any further steps.",
+    "citations": [
+      "brake-pads#1",
+      "brake-pads#2"
+    ]
+  }
+}

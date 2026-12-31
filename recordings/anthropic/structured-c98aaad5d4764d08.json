@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 2.0717990417033434,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"The BT-630 battery, which fits the Kestrel Volt Trail, has a replacement price of $679.\",\"citations\":[\"battery-models\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22569,
+      "output_tokens": 166
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "The BT-630 battery, which fits the Kestrel Volt Trail, has a replacement price of $679.",
+    "citations": [
+      "battery-models"
+    ]
+  }
+}

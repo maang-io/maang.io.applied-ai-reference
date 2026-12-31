@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 2.1826411252841353,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"Rack RK-2210 fits the Swift and the Ridge. The passage I have cuts off before the rest of the list, so I can't confirm compatibility with the Metro or the Volt. Please check the part number on the product page against the compatibility list before you order.\", \"citations\": [\"accessories-compatibility#1\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1286,
+      "output_tokens": 383
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Rack RK-2210 fits the Swift and the Ridge. The passage I have cuts off before the rest of the list, so I can't confirm compatibility with the Metro or the Volt. Please check the part number on the product page against the compatibility list before you order.",
+    "citations": [
+      "accessories-compatibility#1"
+    ]
+  }
+}

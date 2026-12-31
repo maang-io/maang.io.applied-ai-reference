@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.068709958344698,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements about Austin (no electric bikes for test rides yet, free test rides up to 30 minutes, photo ID and payment card required) are all in the Austin passage. The statement that Denver and Portland offer electric bike test rides to adults aged 18 or over is directly supported by both their passages. The answer's 'No, not at the moment' follows from the Austin passage. Every statement is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1834,
+      "output_tokens": 147
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements about Austin (no electric bikes for test rides yet, free test rides up to 30 minutes, photo ID and payment card required) are all in the Austin passage. The statement that Denver and Portland offer electric bike test rides to adults aged 18 or over is directly supported by both their passages. The answer's 'No, not at the moment' follows from the Austin passage. Every statement is supported."
+  }
+}

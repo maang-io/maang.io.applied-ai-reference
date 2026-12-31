@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 0.896456834860146,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"No. The Austin store has no electric bikes for test rides yet. Test rides there are free, last up to 30 minutes, and require photo ID and a payment card.\",\"citations\":[\"store-austin#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1597,
+      "output_tokens": 79
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "No. The Austin store has no electric bikes for test rides yet. Test rides there are free, last up to 30 minutes, and require photo ID and a payment card.",
+    "citations": [
+      "store-austin#2"
+    ]
+  }
+}

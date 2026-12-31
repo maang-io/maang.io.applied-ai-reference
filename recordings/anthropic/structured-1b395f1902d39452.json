@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6886499170213938,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage states that the Denver store is open on Sunday from 11 am to 5 pm. The answer says it is open Sundays 11 am to 5 pm, which matches the cited passage exactly. Every statement is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1117,
+      "output_tokens": 88
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The passage states that the Denver store is open on Sunday from 11 am to 5 pm. The answer says it is open Sundays 11 am to 5 pm, which matches the cited passage exactly. Every statement is supported."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.7414909172803164,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states that the exchange can be held for up to 14 days when the size is out of stock and that the order is refunded afterward. Both statements match passage exchanges#4 directly, with no added or contradicting details.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 872,
+      "output_tokens": 83
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states that the exchange can be held for up to 14 days when the size is out of stock and that the order is refunded afterward. Both statements match passage exchanges#4 directly, with no added or contradicting details."
+  }
+}

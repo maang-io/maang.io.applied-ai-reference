@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 2.04653587564826,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"If the size you want is out of stock, we can hold your exchange for up to 14 days. After that, we refund the order. If you'd like to check on yours, contact support with your order number.\",\"citations\":[\"exchanges\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22590,
+      "output_tokens": 301
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "If the size you want is out of stock, we can hold your exchange for up to 14 days. After that, we refund the order. If you'd like to check on yours, contact support with your order number.",
+    "citations": [
+      "exchanges"
+    ]
+  }
+}

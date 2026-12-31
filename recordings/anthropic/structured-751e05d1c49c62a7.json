@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 1.3732525827363133,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"Part BP-1160 (metallic disc brake pads) fits the Kestrel Ridge, Volt and Volt Trail.\", \"citations\": [\"spare-parts\", \"brake-pads\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22573,
+      "output_tokens": 163
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Part BP-1160 (metallic disc brake pads) fits the Kestrel Ridge, Volt and Volt Trail.",
+    "citations": [
+      "spare-parts",
+      "brake-pads"
+    ]
+  }
+}

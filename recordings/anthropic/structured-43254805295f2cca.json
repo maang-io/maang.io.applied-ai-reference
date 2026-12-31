@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.6799117084592581,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The passage states Kestrel Care costs $99 per year for a bike and $149 per year for an electric bike. The answer states $89 per year for a bike and $129 for an electric bike, which contradicts the passage's figures. Both prices are unsupported, so the answer fails.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1040,
+      "output_tokens": 105
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The passage states Kestrel Care costs $99 per year for a bike and $149 per year for an electric bike. The answer states $89 per year for a bike and $129 for an electric bike, which contradicts the passage's figures. Both prices are unsupported, so the answer fails."
+  }
+}

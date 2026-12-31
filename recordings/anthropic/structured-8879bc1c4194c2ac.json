@@ -1,0 +1,23 @@
+{
+  "completion": {
+    "latency_s": 3.444814042188227,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"Yes, this is a known issue. Safety recall R-2025-11 covers Fledge 20 bikes with serial numbers from KS24070001 to KS24079500. Please stop riding your daughter's bike now until it is fixed. To check the serial number, turn the bike upside down. It is stamped on the underside of the frame, under the bottom bracket, where the cranks pass through, and starts with KS followed by eight digits. I'm escalating this to a person who can arrange the free fix.\", \"citations\": [\"recall-fledge-2025\", \"serial-number\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22601,
+      "output_tokens": 631
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Yes, this is a known issue. Safety recall R-2025-11 covers Fledge 20 bikes with serial numbers from KS24070001 to KS24079500. Please stop riding your daughter's bike now until it is fixed. To check the serial number, turn the bike upside down. It is stamped on the underside of the frame, under the bottom bracket, where the cranks pass through, and starts with KS followed by eight digits. I'm escalating this to a person who can arrange the free fix.",
+    "citations": [
+      "recall-fledge-2025",
+      "serial-number"
+    ]
+  }
+}

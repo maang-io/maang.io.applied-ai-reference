@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0433883322402835,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements about the 7-day reporting window, reporting via account order page or support, photographing the box including the shipping label and the damage, keeping packaging until the claim closes, and the 2 business day reply time are all supported by the passages. The advice not to ride a bent-fork bike and the escalation to a person need no support. Every factual statement is supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1236,
+      "output_tokens": 129
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements about the 7-day reporting window, reporting via account order page or support, photographing the box including the shipping label and the damage, keeping packaging until the claim closes, and the 2 business day reply time are all supported by the passages. The advice not to ride a bent-fork bike and the escalation to a person need no support. Every factual statement is supported."
+  }
+}

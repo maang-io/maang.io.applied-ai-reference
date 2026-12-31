@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 2.5126848751679063,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"You can cancel Kestrel Care within 30 days for a full refund, as long as you have not used a tune-up. Those are the current terms, which replace the earlier 14-day window.\",\"citations\":[\"kestrel-care-2026\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22580,
+      "output_tokens": 427
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "You can cancel Kestrel Care within 30 days for a full refund, as long as you have not used a tune-up. Those are the current terms, which replace the earlier 14-day window.",
+    "citations": [
+      "kestrel-care-2026"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.1162223750725389,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements about the $79 price, the coverage (gear and brake adjustment, chain lubrication, tyre pressure, bolt check), the free first service with new bikes, the 30\u201390 day booking window, and parts being charged are all supported by the passages. The only point to check is 'at our workshop': the passages say the first service is done 'at our' (cut off), and the price table is from workshop-services, so this is a reasonable reading but the 'Where' section is truncated; the claim is not clearly contradicted. Overall every substantive claim is traceable to the passages.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1240,
+      "output_tokens": 199
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements about the $79 price, the coverage (gear and brake adjustment, chain lubrication, tyre pressure, bolt check), the free first service with new bikes, the 30\u201390 day booking window, and parts being charged are all supported by the passages. The only point to check is 'at our workshop': the passages say the first service is done 'at our' (cut off), and the price table is from workshop-services, so this is a reasonable reading but the 'Where' section is truncated; the claim is not clearly contradicted. Overall every substantive claim is traceable to the passages."
+  }
+}

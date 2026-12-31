@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.0951154995709658,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"The left pedal has a reverse thread. To tighten it, turn it anticlockwise.\",\"citations\":[\"assembly#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1172,
+      "output_tokens": 148
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "The left pedal has a reverse thread. To tighten it, turn it anticlockwise.",
+    "citations": [
+      "assembly#2"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8276085006073117,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The 15% discount on spare parts and accessories is supported by the passage. However, the claim that the earlier plan terms gave 10% off is not in the passage, which only says the 2026 terms replace the earlier ones without stating any earlier discount. That statement is unsupported, so the answer fails.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1136,
+      "output_tokens": 111
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The 15% discount on spare parts and accessories is supported by the passage. However, the claim that the earlier plan terms gave 10% off is not in the passage, which only says the 2026 terms replace the earlier ones without stating any earlier discount. That statement is unsupported, so the answer fails."
+  }
+}

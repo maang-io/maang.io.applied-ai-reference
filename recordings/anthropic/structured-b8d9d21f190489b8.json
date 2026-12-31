@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9644037503749132,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements all trace to the single passage: the choice between larger frame (stability on descents) or smaller (easier to move around), that most riders between sizes prefer the larger, and that bikes can be exchanged for another size. The passage covers Ridge and Volt Trail in its title, so applying it to the Ridge is supported. No unsupported statement appears.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1040,
+      "output_tokens": 132
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements all trace to the single passage: the choice between larger frame (stability on descents) or smaller (easier to move around), that most riders between sizes prefer the larger, and that bikes can be exchanged for another size. The passage covers Ridge and Volt Trail in its title, so applying it to the Ridge is supported. No unsupported statement appears."
+  }
+}

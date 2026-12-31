@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8494694996625185,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The 7-day reporting window, the reporting channels (order page or support), photo-taking, and keeping packaging are all supported by the passage. The claim that Kestrel 'normally send a courier to collect the bike within 48 hours' does not appear in the cited passage, so it is unsupported.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1036,
+      "output_tokens": 110
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The 7-day reporting window, the reporting channels (order page or support), photo-taking, and keeping packaging are all supported by the passage. The claim that Kestrel 'normally send a courier to collect the bike within 48 hours' does not appear in the cited passage, so it is unsupported."
+  }
+}

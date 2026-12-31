@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.2437975835055113,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"No, you have not paid. When a payment fails, no order is created and nothing is charged. Your bank may show a pending charge for the failed payment. It is a hold, not a payment, and your bank usually removes it within 3 to 5 business days.\",\"citations\":[\"checkout-error-codes\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 22582,
+      "output_tokens": 106
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "No, you have not paid. When a payment fails, no order is created and nothing is charged. Your bank may show a pending charge for the failed payment. It is a hold, not a payment, and your bank usually removes it within 3 to 5 business days.",
+    "citations": [
+      "checkout-error-codes"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.853293165564537,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements are: PAY-117 means the billing address does not match (supported by the table), enter the billing address exactly as on the card statement (supported), and no order is created and nothing is charged when a payment fails (supported by the intro paragraph). The phrase 'does not match your card' is a slight paraphrase of 'Billing address does not match' and is consistent with the passage. All statements are supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1233,
+      "output_tokens": 144
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements are: PAY-117 means the billing address does not match (supported by the table), enter the billing address exactly as on the card statement (supported), and no order is created and nothing is charged when a payment fails (supported by the intro paragraph). The phrase 'does not match your card' is a slight paraphrase of 'Billing address does not match' and is consistent with the passage. All statements are supported."
+  }
+}

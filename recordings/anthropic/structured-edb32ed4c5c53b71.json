@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9865821246057749,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states the Metro takes an 8-speed chain with part number CH-1008; the spare parts table lists CH-1008 as fitting Metro, so this is supported. It says to replace an 8-speed chain at 0.75% wear measured with a chain checker, which the chain-care passage states. It also says a worn chain can wear out the cassette and chainrings, which cost far more than a chain, as stated in the passage. All statements are supported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1387,
+      "output_tokens": 159
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states the Metro takes an 8-speed chain with part number CH-1008; the spare parts table lists CH-1008 as fitting Metro, so this is supported. It says to replace an 8-speed chain at 0.75% wear measured with a chain checker, which the chain-care passage states. It also says a worn chain can wear out the cassette and chainrings, which cost far more than a chain, as stated in the passage. All statements are supported."
+  }
+}

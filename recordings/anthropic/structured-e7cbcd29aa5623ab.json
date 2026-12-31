@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8486367082223296,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer's statements about the recall (R-2025-11, Fledge 20 serial range KS24070001\u2013KS24079500, Fledge 16 and 24 not affected, free store replacement or repair kit) are all supported by the passages. Telling the customer to stop riding and saying the serial location is not in the material are permitted. No unsupported product, policy, or process statement appears.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1348,
+      "output_tokens": 137
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer's statements about the recall (R-2025-11, Fledge 20 serial range KS24070001\u2013KS24079500, Fledge 16 and 24 not affected, free store replacement or repair kit) are all supported by the passages. Telling the customer to stop riding and saying the serial location is not in the material are permitted. No unsupported product, policy, or process statement appears."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0546152908354998,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states that PAY-117 means the billing address does not match the card, which the passage supports. It also says to enter the billing address exactly as it appears on the card statement and try again; the passage gives the first instruction, and 'then try again' is a minor process addition not explicitly stated, though it follows reasonably from the 'what to do' column. Every substantive statement about the code's meaning and fix is supported, so the answer is faithful.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1004,
+      "output_tokens": 153
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states that PAY-117 means the billing address does not match the card, which the passage supports. It also says to enter the billing address exactly as it appears on the card statement and try again; the passage gives the first instruction, and 'then try again' is a minor process addition not explicitly stated, though it follows reasonably from the 'what to do' column. Every substantive statement about the code's meaning and fix is supported, so the answer is faithful."
+  }
+}

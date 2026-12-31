@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 1.8602463752031326,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\": \"Your helmet was bought on 3 December 2026, which falls within the holiday gift period (1 November to 24 December 2026). Gift purchases from that period can be returned until 15 January 2027. The other returns policy conditions still apply, so please check the item is in its original condition before sending it back.\", \"citations\": [\"holiday-returns-2026#1\"], \"abstain\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1013,
+      "output_tokens": 311
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Your helmet was bought on 3 December 2026, which falls within the holiday gift period (1 November to 24 December 2026). Gift purchases from that period can be returned until 15 January 2027. The other returns policy conditions still apply, so please check the item is in its original condition before sending it back.",
+    "citations": [
+      "holiday-returns-2026#1"
+    ]
+  }
+}

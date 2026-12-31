@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0005326252430677,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The first claim (cancel within 30 days for a full refund if no tune-up used) is supported by the passage. The answer's additional claim that these terms replace an earlier 14-day window is not in the passage; the passage only says the terms replace the earlier ones, with no mention of 14 days. That statement is unsupported, so the answer fails.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1141,
+      "output_tokens": 124
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The first claim (cancel within 30 days for a full refund if no tune-up used) is supported by the passage. The answer's additional claim that these terms replace an earlier 14-day window is not in the passage; the passage only says the terms replace the earlier ones, with no mention of 14 days. That statement is unsupported, so the answer fails."
+  }
+}

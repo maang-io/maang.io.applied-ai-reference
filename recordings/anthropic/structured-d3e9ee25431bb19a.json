@@ -1,0 +1,22 @@
+{
+  "completion": {
+    "latency_s": 2.1547259157523513,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"answer\":\"Part BP-1160 (metallic brake pads, per the spare parts list) fits the Ridge, Volt, and Volt Trail.\",\"citations\":[\"spare-parts#2\"],\"abstain\":false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1367,
+      "output_tokens": 412
+    }
+  },
+  "parsed": {
+    "abstain": false,
+    "answer": "Part BP-1160 (metallic brake pads, per the spare parts list) fits the Ridge, Volt, and Volt Trail.",
+    "citations": [
+      "spare-parts#2"
+    ]
+  }
+}

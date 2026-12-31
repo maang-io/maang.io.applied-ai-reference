@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.7434547916054726,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Every factual statement is supported: the recall covers Fledge 20 serial numbers KS24070001 to KS24079500, the serial number is stamped under the bottom bracket and starts with KS followed by eight digits, and the stem loosening is a known issue. The instruction to stop riding and the escalation offer are permitted without support.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1675,
+      "output_tokens": 302
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "Every factual statement is supported: the recall covers Fledge 20 serial numbers KS24070001 to KS24079500, the serial number is stamped under the bottom bracket and starts with KS followed by eight digits, and the stem loosening is a known issue. The instruction to stop riding and the escalation offer are permitted without support."
+  }
+}
