@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.1401500422507524,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require correcting the customer that the battery is not lifetime-covered, stating the 2 years or 500 charge cycles, whichever comes first, and that after three years it is no longer covered. The answer says the battery is not lifetime-covered, gives the 2-year or 500-cycle terms correctly, and says the battery is likely outside the warranty after three years. The phrasing 'likely' is slightly hedged but conveys the substance.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 642,
+      "output_tokens": 159
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require correcting the customer that the battery is not lifetime-covered, stating the 2 years or 500 charge cycles, whichever comes first, and that after three years it is no longer covered. The answer says the battery is not lifetime-covered, gives the 2-year or 500-cycle terms correctly, and says the battery is likely outside the warranty after three years. The phrasing 'likely' is slightly hedged but conveys the substance."
+  }
+}

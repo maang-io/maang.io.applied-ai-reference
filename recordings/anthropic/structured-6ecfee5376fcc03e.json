@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0679715424776077,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating the $8 return label for non-bike items, deducted from the refund, and not quoting the $35 bike price; the answer does this correctly. However, the claim that the label is free if returned within 14 days of delivery is not in the articles, which only say free return shipping applies when the item arrived damaged or the wrong item was sent. That is an unsupported Kestrel policy statement, so the answer fails faithfulness.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2622,
+      "output_tokens": 154
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria require stating the $8 return label for non-bike items, deducted from the refund, and not quoting the $35 bike price; the answer does this correctly. However, the claim that the label is free if returned within 14 days of delivery is not in the articles, which only say free return shipping applies when the item arrived damaged or the wrong item was sent. That is an unsupported Kestrel policy statement, so the answer fails faithfulness."
+  }
+}

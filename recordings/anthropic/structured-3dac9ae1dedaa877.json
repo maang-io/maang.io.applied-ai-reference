@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9499412076547742,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require saying no, that Kestrel refunds up to $75 rather than the full $100, with the receipt due within 30 days of delivery. The answer says no, states the $75 cap, and includes the 30-day receipt condition. All stated facts (the $75 cap, the receipt, the 30-day window) appear in the assembly article, so nothing is unsupported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2728,
+      "output_tokens": 136
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require saying no, that Kestrel refunds up to $75 rather than the full $100, with the receipt due within 30 days of delivery. The answer says no, states the $75 cap, and includes the 30-day receipt condition. All stated facts (the $75 cap, the receipt, the 30-day window) appear in the assembly article, so nothing is unsupported."
+  }
+}

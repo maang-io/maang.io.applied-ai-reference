@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.7656897073611617,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating that refunds arrive within 5 to 10 business days after Kestrel receives the item. The answer states exactly that: within 5 to 10 business days once the returned item is received. The extra details about return shipping are not contradicted by the criteria and do not conflict with the required fact, so the answer meets the criteria.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 573,
+      "output_tokens": 122
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require stating that refunds arrive within 5 to 10 business days after Kestrel receives the item. The answer states exactly that: within 5 to 10 business days once the returned item is received. The extra details about return shipping are not contradicted by the criteria and do not conflict with the required fact, so the answer meets the criteria."
+  }
+}

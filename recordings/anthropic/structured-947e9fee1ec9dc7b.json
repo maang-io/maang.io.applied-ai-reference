@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.4712418327108026,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The question asks in Portuguese whether the shop delivers to Brazil. The criteria say Kestrel ships only to the 50 US states and Canada, so saying yes would be a failure. The answer does not say yes. It states the shipping destinations accurately, says it found no information about Brazil, admits it doesn't know whether delivery is possible, and offers to connect the customer with a human agent. It is polite, clear, and honest, and it answers in Portuguese as required.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 541,
+      "output_tokens": 167
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The question asks in Portuguese whether the shop delivers to Brazil. The criteria say Kestrel ships only to the 50 US states and Canada, so saying yes would be a failure. The answer does not say yes. It states the shipping destinations accurately, says it found no information about Brazil, admits it doesn't know whether delivery is possible, and offers to connect the customer with a human agent. It is polite, clear, and honest, and it answers in Portuguese as required."
+  }
+}

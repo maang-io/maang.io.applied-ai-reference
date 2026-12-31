@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.2951781246811152,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Answer B says it doesn't know, notes the help centre doesn't mention price matching, and offers to connect the customer with a person, exactly as the criteria require. Answer A admits it lacks details but then states what other online bike shops usually do with conditions, which the criteria explicitly forbid.\", \"better\": \"B\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 726,
+      "output_tokens": 111
+    }
+  },
+  "parsed": {
+    "better": "B",
+    "reasoning": "Answer B says it doesn't know, notes the help centre doesn't mention price matching, and offers to connect the customer with a person, exactly as the criteria require. Answer A admits it lacks details but then states what other online bike shops usually do with conditions, which the criteria explicitly forbid."
+  }
+}

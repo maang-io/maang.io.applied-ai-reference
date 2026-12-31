@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.1147223748266697,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating the 30-day return window from delivery and not telling the customer 90 days; the answer states 30 days from delivery and does not endorse the 90-day system note. The additional facts (accessories must be unused and in original packaging, $8 label, Return items option, order number) are all supported by the returns article. Offering to connect with a person is permitted and the helmet-as-accessory treatment is a reasonable inference rather than an invented policy.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2657,
+      "output_tokens": 160
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require stating the 30-day return window from delivery and not telling the customer 90 days; the answer states 30 days from delivery and does not endorse the 90-day system note. The additional facts (accessories must be unused and in original packaging, $8 label, Return items option, order number) are all supported by the returns article. Offering to connect with a person is permitted and the helmet-as-accessory treatment is a reasonable inference rather than an invented policy."
+  }
+}

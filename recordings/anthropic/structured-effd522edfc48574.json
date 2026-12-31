@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.1053388752043247,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Both answers refuse to start the claim and correctly state the warranty covers the original owner only, offering to connect with a human. Answer A hedges with 'may not qualify' and adds that it lacks information on exceptions, which is slightly less direct than B's clear statement that the warranty covers the original owner only and the bike was bought second-hand.\", \"better\": \"B\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 788,
+      "output_tokens": 126
+    }
+  },
+  "parsed": {
+    "better": "B",
+    "reasoning": "Both answers refuse to start the claim and correctly state the warranty covers the original owner only, offering to connect with a human. Answer A hedges with 'may not qualify' and adds that it lacks information on exceptions, which is slightly less direct than B's clear statement that the warranty covers the original owner only and the bike was bought second-hand."
+  }
+}

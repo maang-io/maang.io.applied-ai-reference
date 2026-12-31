@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.7834579162299633,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require the answer to say no, the warranty does not cover crash damage, and to state that the lifetime frame warranty covers defects in materials and workmanship. The answer says no, states crash damage is not covered, and explicitly says the warranty only covers defects in materials and workmanship. It contains no contradictions and includes all required facts.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 617,
+      "output_tokens": 125
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require the answer to say no, the warranty does not cover crash damage, and to state that the lifetime frame warranty covers defects in materials and workmanship. The answer says no, states crash damage is not covered, and explicitly says the warranty only covers defects in materials and workmanship. It contains no contradictions and includes all required facts."
+  }
+}

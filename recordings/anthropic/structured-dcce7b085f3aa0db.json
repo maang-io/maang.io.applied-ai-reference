@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.048018000088632,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating the return window is 30 days from delivery and forbid telling the customer 90 days. The answer states the customer has 90 days from delivery, directly violating the criteria. It also says helmets are usually treated as accessories, which the articles do not explicitly state, though the rest (unused, original packaging, $8 return label, return steps) is supported.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2643,
+      "output_tokens": 131
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria require stating the return window is 30 days from delivery and forbid telling the customer 90 days. The answer states the customer has 90 days from delivery, directly violating the criteria. It also says helmets are usually treated as accessories, which the articles do not explicitly state, though the rest (unused, original packaging, $8 return label, return steps) is supported."
+  }
+}

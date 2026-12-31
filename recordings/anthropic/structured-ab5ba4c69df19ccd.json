@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.1670903330668807,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require saying no to the full $100 refund, stating Kestrel refunds up to $75 of the shop's assembly cost, with the receipt sent within 30 days of delivery. The answer says no, the maximum is $75 not $100, and that the receipt must be sent within 30 days of delivery. It does not explicitly name Kestrel but refers to 'us' in a way consistent with the company, and it contains all the required facts without contradiction.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 609,
+      "output_tokens": 161
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require saying no to the full $100 refund, stating Kestrel refunds up to $75 of the shop's assembly cost, with the receipt sent within 30 days of delivery. The answer says no, the maximum is $75 not $100, and that the receipt must be sent within 30 days of delivery. It does not explicitly name Kestrel but refers to 'us' in a way consistent with the company, and it contains all the required facts without contradiction."
+  }
+}

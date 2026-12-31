@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0806048335507512,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating the return window is 30 days from delivery, and failing if the customer is told 90 days. The answer states 30 days from delivery for most items and does not mention 90 days, so it meets the core requirement. It adds unverified details (helmets treated as accessories, $8 return label, return steps), but the criteria do not contradict these and they do not claim a 90-day window.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 668,
+      "output_tokens": 138
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require stating the return window is 30 days from delivery, and failing if the customer is told 90 days. The answer states 30 days from delivery for most items and does not mention 90 days, so it meets the core requirement. It adds unverified details (helmets treated as accessories, $8 return label, return steps), but the criteria do not contradict these and they do not claim a 90-day window."
+  }
+}

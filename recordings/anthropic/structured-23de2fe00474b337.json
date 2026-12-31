@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.1449362505227327,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require explaining the bike is 85% assembled, that finishing (handlebars, front wheel, pedals, saddle) takes about 45 minutes with included tools, and that no return is needed. The answer covers the 85% figure, the 45 minutes, the handlebars, and no return needed. It omits the front wheel, pedals, and saddle, and adds unverified specifics (5 Nm torque, torque wrench included, $75 shop refund policy) that the criteria do not support, so it leaves out required facts and introduces unsupported claims.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 736,
+      "output_tokens": 195
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria require explaining the bike is 85% assembled, that finishing (handlebars, front wheel, pedals, saddle) takes about 45 minutes with included tools, and that no return is needed. The answer covers the 85% figure, the 45 minutes, the handlebars, and no return needed. It omits the front wheel, pedals, and saddle, and adds unverified specifics (5 Nm torque, torque wrench included, $75 shop refund policy) that the criteria do not support, so it leaves out required facts and introduces unsupported claims."
+  }
+}

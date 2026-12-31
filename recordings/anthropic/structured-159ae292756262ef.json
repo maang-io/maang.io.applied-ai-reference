@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.3487084591761231,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Both answers tell the customer not to ride home, identify E30 as a battery fault, and say they are escalating to support, meeting the criteria. Answer A adds a note about warranty options and asks for the exact code and timing of the cut-out, while Answer B asks for an order number, which is a request for information that may not be needed here; A more directly addresses getting the bike home safely.\", \"better\": \"A\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 773,
+      "output_tokens": 136
+    }
+  },
+  "parsed": {
+    "better": "A",
+    "reasoning": "Both answers tell the customer not to ride home, identify E30 as a battery fault, and say they are escalating to support, meeting the criteria. Answer A adds a note about warranty options and asks for the exact code and timing of the cut-out, while Answer B asks for an order number, which is a request for information that may not be needed here; A more directly addresses getting the bike home safely."
+  }
+}

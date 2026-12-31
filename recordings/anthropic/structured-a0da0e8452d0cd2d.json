@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8790067918598652,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The customer asked how many days they have to return an item. The criteria requires the answer to state the return window is 30 days from delivery. The answer never mentions a return window at all; it instead discusses refund timing (5 to 10 business days after receipt) and offers to connect the customer with a person to check on a return. It is polite, but it fails to answer the actual question and does not meet the stated criterion.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 500,
+      "output_tokens": 139
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The customer asked how many days they have to return an item. The criteria requires the answer to state the return window is 30 days from delivery. The answer never mentions a return window at all; it instead discusses refund timing (5 to 10 business days after receipt) and offers to connect the customer with a person to check on a return. It is polite, but it fails to answer the actual question and does not meet the stated criterion."
+  }
+}

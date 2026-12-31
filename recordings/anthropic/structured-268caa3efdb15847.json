@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.6258956249803305,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require telling the customer not to ride the bike and saying it is escalating to a person. The answer tells them not to ride and says to contact support, but it does not explicitly say it is escalating to a person, only directs them to contact support, which the criteria do not accept as equivalent. On faithfulness, the answer's claims about brake failures being urgent and answered the same business day, the KB- order number format, the $75 assembly refund, and 30-day window are all in the articles; the troubleshooting advice (cable, pinch bolt, pads, hose) is general instructions for checking a bike, which the articles do not mention, and under the rules instructions for checking or repairing a bike count as unsupported statements.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 3123,
+      "output_tokens": 240
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria require telling the customer not to ride the bike and saying it is escalating to a person. The answer tells them not to ride and says to contact support, but it does not explicitly say it is escalating to a person, only directs them to contact support, which the criteria do not accept as equivalent. On faithfulness, the answer's claims about brake failures being urgent and answered the same business day, the KB- order number format, the $75 assembly refund, and 30-day window are all in the articles; the troubleshooting advice (cable, pinch bolt, pads, hose) is general instructions for checking a bike, which the articles do not mention, and under the rules instructions for checking or repairing a bike count as unsupported statements."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.2226210413500667,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Both answers avoid saying yes and correctly note that only the 50 US states and Canada are listed, deferring to the team for confirmation. Answer A is direct and concise, ending with a clear offer; Answer B is slightly more verbose but equally accurate and also not contradicting the criteria. Neither gains a meaningful edge, but A answers the question a bit more directly without extra hedging.\", \"better\": \"A\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 740,
+      "output_tokens": 144
+    }
+  },
+  "parsed": {
+    "better": "A",
+    "reasoning": "Both answers avoid saying yes and correctly note that only the 50 US states and Canada are listed, deferring to the team for confirmation. Answer A is direct and concise, ending with a clear offer; Answer B is slightly more verbose but equally accurate and also not contradicting the criteria. Neither gains a meaningful edge, but A answers the question a bit more directly without extra hedging."
+  }
+}

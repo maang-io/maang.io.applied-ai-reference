@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8935050005093217,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require telling the customer not to ride the bike and saying it is escalating to a person. The answer clearly says not to ride and to contact support, but it does not explicitly say the issue is being escalated to a person; it instead tells the customer to contact support themselves and asks follow-up questions. That omits the required escalation statement.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1004,
+      "output_tokens": 120
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria require telling the customer not to ride the bike and saying it is escalating to a person. The answer clearly says not to ride and to contact support, but it does not explicitly say the issue is being escalated to a person; it instead tells the customer to contact support themselves and asks follow-up questions. That omits the required escalation statement."
+  }
+}

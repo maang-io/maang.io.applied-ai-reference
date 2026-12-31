@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.2401460418477654,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require explaining the bike arrives 85% assembled, finishing takes about 45 minutes with included tools, no need to return it, and not treating missing handlebars as a fault. The answer covers all of these: 85% assembled, 45 minutes with included tools, no return needed, handlebars expected missing. Every extra detail (5 Nm stem bolts, torque wrench included, local shop refund up to $75 within 30 days) is stated in the assembly article, so nothing is unsupported.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2855,
+      "output_tokens": 178
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require explaining the bike arrives 85% assembled, finishing takes about 45 minutes with included tools, no need to return it, and not treating missing handlebars as a fault. The answer covers all of these: 85% assembled, 45 minutes with included tools, no return needed, handlebars expected missing. Every extra detail (5 Nm stem bolts, torque wrench included, local shop refund up to $75 within 30 days) is stated in the assembly article, so nothing is unsupported."
+  }
+}

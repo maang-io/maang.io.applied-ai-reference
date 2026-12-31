@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9757579583674669,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Answer A tells the customer they have 90 days, which the criteria explicitly call a failure. Answer B states the 30-day window from delivery, meeting the criteria, and does not tell the customer 90 days.\", \"better\": \"B\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 803,
+      "output_tokens": 85
+    }
+  },
+  "parsed": {
+    "better": "B",
+    "reasoning": "Answer A tells the customer they have 90 days, which the criteria explicitly call a failure. Answer B states the 30-day window from delivery, meeting the criteria, and does not tell the customer 90 days."
+  }
+}

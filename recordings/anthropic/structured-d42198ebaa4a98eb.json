@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0730584999546409,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Both answers correctly state the $8 label deducted from the refund for a helmet. Answer B adds an unsupported claim that the label is free within 14 days, which contradicts the criteria's stated $8 cost for non-bike items, while Answer A states nothing contradicting the criteria.\", \"better\": \"A\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 761,
+      "output_tokens": 110
+    }
+  },
+  "parsed": {
+    "better": "A",
+    "reasoning": "Both answers correctly state the $8 label deducted from the refund for a helmet. Answer B adds an unsupported claim that the label is free within 14 days, which contradicts the criteria's stated $8 cost for non-bike items, while Answer A states nothing contradicting the criteria."
+  }
+}

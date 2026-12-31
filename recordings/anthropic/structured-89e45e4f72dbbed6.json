@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.118642333894968,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating the e-bike battery is covered for 2 years or 500 charge cycles, whichever comes first. The answer instead claims the help centre has no information on e-bike battery coverage, which is false since the warranty article states this exactly. It fails the correctness criterion and is not relevant to what the articles provide, even though offering to connect to a person is permitted.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2552,
+      "output_tokens": 135
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria require stating the e-bike battery is covered for 2 years or 500 charge cycles, whichever comes first. The answer instead claims the help centre has no information on e-bike battery coverage, which is false since the warranty article states this exactly. It fails the correctness criterion and is not relevant to what the articles provide, even though offering to connect to a person is permitted."
+  }
+}

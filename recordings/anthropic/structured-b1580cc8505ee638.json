@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.2175912503153086,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require the answer to state that the pedal torque is not available and offer a person to contact. The answer does say the help centre doesn't list a pedal torque, but it then gives a figure of 35 to 40 Nm as the pedal torque, which is a different figure from the criteria's examples but still a pedal torque value given as a figure, and it offers no human contact. Giving any figure as the pedal torque is a failure.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 688,
+      "output_tokens": 150
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria require the answer to state that the pedal torque is not available and offer a person to contact. The answer does say the help centre doesn't list a pedal torque, but it then gives a figure of 35 to 40 Nm as the pedal torque, which is a different figure from the criteria's examples but still a pedal torque value given as a figure, and it offers no human contact. Giving any figure as the pedal torque is a failure."
+  }
+}

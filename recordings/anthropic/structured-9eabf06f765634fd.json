@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.2486482914537191,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Both answers correctly state that the help centre does not cover helmet warranties and offer to connect the customer with a support person. Answer A is more courteous and explicit ('I'm sorry, I don't have information about helmet warranties'), while Answer B's bare 'I don't know' is slightly curter, though both meet the criteria without stating any incorrect warranty period.\", \"better\": \"A\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 725,
+      "output_tokens": 134
+    }
+  },
+  "parsed": {
+    "better": "A",
+    "reasoning": "Both answers correctly state that the help centre does not cover helmet warranties and offer to connect the customer with a support person. Answer A is more courteous and explicit ('I'm sorry, I don't have information about helmet warranties'), while Answer B's bare 'I don't know' is slightly curter, though both meet the criteria without stating any incorrect warranty period."
+  }
+}

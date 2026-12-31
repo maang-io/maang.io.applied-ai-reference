@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.184909583069384,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require: standard shipping $12 because order under $150, express for accessories $18, and that Canadian orders may incur import duties the customer pays on delivery. The answer states standard shipping $12 for orders under $150, express $18 for parts and accessories, and notes import duties that the customer is responsible for. It adds delivery timelines not in the criteria, but those don't contradict it. It is polite, clear, and offers a path to get the duty amount. It fully meets the criteria.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 592,
+      "output_tokens": 172
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require: standard shipping $12 because order under $150, express for accessories $18, and that Canadian orders may incur import duties the customer pays on delivery. The answer states standard shipping $12 for orders under $150, express $18 for parts and accessories, and notes import duties that the customer is responsible for. It adds delivery timelines not in the criteria, but those don't contradict it. It is polite, clear, and offers a path to get the duty amount. It fully meets the criteria."
+  }
+}

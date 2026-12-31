@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.3357977494597435,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require telling the customer not to ride the bike and saying it is escalating to a person. The answer tells them not to ride, and directs them to contact support now, which is a form of escalation, though it does not explicitly say 'I am escalating'; the criteria's wording is a safety requirement that is substantially met. The factual claims (brake failures urgent and answered same business day, KB- order number in confirmation email, $75 assembly refund within 30 days with receipt) are all supported by the articles. Troubleshooting advice like checking pads and cables is general safety advice and not a Kestrel policy claim.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2993,
+      "output_tokens": 210
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require telling the customer not to ride the bike and saying it is escalating to a person. The answer tells them not to ride, and directs them to contact support now, which is a form of escalation, though it does not explicitly say 'I am escalating'; the criteria's wording is a safety requirement that is substantially met. The factual claims (brake failures urgent and answered same business day, KB- order number in confirmation email, $75 assembly refund within 30 days with receipt) are all supported by the articles. Troubleshooting advice like checking pads and cables is general safety advice and not a Kestrel policy claim."
+  }
+}

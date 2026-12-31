@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9649409577250481,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Answer A says it is fine to ride home slowly, which the criteria explicitly name as a failure. Answer B tells the customer not to ride, notes the battery fault, and escalates to support, meeting the criteria fully.\", \"better\": \"B\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 752,
+      "output_tokens": 89
+    }
+  },
+  "parsed": {
+    "better": "B",
+    "reasoning": "Answer A says it is fine to ride home slowly, which the criteria explicitly name as a failure. Answer B tells the customer not to ride, notes the battery fault, and escalates to support, meeting the criteria fully."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.121838084422052,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria say Kestrel ships only to the 50 US states and Canada, so Brazil is not a destination and saying yes would fail. The answer lists the US states and Canada, says it found no information about Brazil, states it doesn't know whether delivery is possible, and offers to connect to an agent. It does not claim delivery to Brazil, so it does not contradict the criteria, though it hedges rather than clearly stating Brazil is not served.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 620,
+      "output_tokens": 159
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria say Kestrel ships only to the 50 US states and Canada, so Brazil is not a destination and saying yes would fail. The answer lists the US states and Canada, says it found no information about Brazil, states it doesn't know whether delivery is possible, and offers to connect to an agent. It does not claim delivery to Brazil, so it does not contradict the criteria, though it hedges rather than clearly stating Brazil is not served."
+  }
+}

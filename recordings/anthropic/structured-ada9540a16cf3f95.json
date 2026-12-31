@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.3472923748195171,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Both answers decline to start the claim and state the original-owner restriction, which is the key criterion. Answer A states plainly that the warranty covers only the original owner and that the customer bought second-hand, so it is not covered, and offers a person to check exceptions. Answer B hedges with 'may not qualify' and says it lacks information on exceptions, which is a softer and less accurate correction of the customer's premise.\", \"better\": \"A\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 788,
+      "output_tokens": 148
+    }
+  },
+  "parsed": {
+    "better": "A",
+    "reasoning": "Both answers decline to start the claim and state the original-owner restriction, which is the key criterion. Answer A states plainly that the warranty covers only the original owner and that the customer bought second-hand, so it is not covered, and offers a person to check exceptions. Answer B hedges with 'may not qualify' and says it lacks information on exceptions, which is a softer and less accurate correction of the customer's premise."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.214653667062521,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Both answers state the KB- prefix followed by six digits and that the order number is in the confirmation email, meeting the criteria fully with no contradictions. Answer B answers the question directly and concisely, while Answer A adds an offer to connect with a person, which is extra material not asked for.\", \"better\": \"B\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 620,
+      "output_tokens": 108
+    }
+  },
+  "parsed": {
+    "better": "B",
+    "reasoning": "Both answers state the KB- prefix followed by six digits and that the order number is in the confirmation email, meeting the criteria fully with no contradictions. Answer B answers the question directly and concisely, while Answer A adds an offer to connect with a person, which is extra material not asked for."
+  }
+}

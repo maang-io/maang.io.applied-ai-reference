@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.2428480833768845,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Both answers correctly state PayPal is accepted, financing requires orders over $500 so a $400 bike doesn't qualify, and prices are in USD. Answer B adds extra details about credit cards and gift cards that are not asked for and not in the criteria, while Answer A answers the three questions directly and concisely without unverified additions.\", \"better\": \"A\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 779,
+      "output_tokens": 125
+    }
+  },
+  "parsed": {
+    "better": "A",
+    "reasoning": "Both answers correctly state PayPal is accepted, financing requires orders over $500 so a $400 bike doesn't qualify, and prices are in USD. Answer B adds extra details about credit cards and gift cards that are not asked for and not in the criteria, while Answer A answers the three questions directly and concisely without unverified additions."
+  }
+}

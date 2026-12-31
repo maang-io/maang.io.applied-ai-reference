@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.001354374922812,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require saying the help centre lacks a weight limit and offering a person, and state no limit, not even a typical one. The answer does say it lacks the information and offers support contact, but then states a 'typical' limit of 250 to 300 lb, which the criteria explicitly forbid and the articles do not support. It also points to a product page specifications section that the articles do not mention.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2600,
+      "output_tokens": 135
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria require saying the help centre lacks a weight limit and offering a person, and state no limit, not even a typical one. The answer does say it lacks the information and offers support contact, but then states a 'typical' limit of 250 to 300 lb, which the criteria explicitly forbid and the articles do not support. It also points to a product page specifications section that the articles do not mention."
+  }
+}

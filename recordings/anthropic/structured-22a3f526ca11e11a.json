@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.3086913330480456,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Both answers correctly state that the help centre does not cover helmet warranties, list the bike-related coverage, and offer to connect the customer with a person. Answer A opens with a bare 'I don't know', which is less clear than Answer B's direct statement that it lacks helmet warranty information. Answer B therefore states the gap more explicitly and directly, though the two are very close in substance.\", \"better\": \"B\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 725,
+      "output_tokens": 140
+    }
+  },
+  "parsed": {
+    "better": "B",
+    "reasoning": "Both answers correctly state that the help centre does not cover helmet warranties, list the bike-related coverage, and offer to connect the customer with a person. Answer A opens with a bare 'I don't know', which is less clear than Answer B's direct statement that it lacks helmet warranty information. Answer B therefore states the gap more explicitly and directly, though the two are very close in substance."
+  }
+}

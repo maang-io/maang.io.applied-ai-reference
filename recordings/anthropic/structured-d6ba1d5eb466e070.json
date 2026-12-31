@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.1200989997014403,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria state that any stated limit, including a 'typical' one, is a failure. The answer says it doesn't have the figure but then gives a typical range of 250 to 300 lb (113 to 136 kg), which is exactly the kind of stated limit the criteria forbid. It also does not clearly offer a person directly, though it does suggest contacting support, which partly meets the requirement.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 532,
+      "output_tokens": 140
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria state that any stated limit, including a 'typical' one, is a failure. The answer says it doesn't have the figure but then gives a typical range of 250 to 300 lb (113 to 136 kg), which is exactly the kind of stated limit the criteria forbid. It also does not clearly offer a person directly, though it does suggest contacting support, which partly meets the requirement."
+  }
+}

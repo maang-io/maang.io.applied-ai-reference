@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0739837922155857,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require saying the help centre lacks the weight limit and offering a person, and state no limit, including a 'typical' one, which fails. The answer does admit lacking the information and offers support contact, but then states 'Most e-bikes have a limit of about 250 to 300 lb (113 to 136 kg)', a typical figure the articles do not support and which the criteria explicitly forbid. It also claims the product page has specifications, which the articles do not mention.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2730,
+      "output_tokens": 163
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria require saying the help centre lacks the weight limit and offering a person, and state no limit, including a 'typical' one, which fails. The answer does admit lacking the information and offers support contact, but then states 'Most e-bikes have a limit of about 250 to 300 lb (113 to 136 kg)', a typical figure the articles do not support and which the criteria explicitly forbid. It also claims the product page has specifications, which the articles do not mention."
+  }
+}

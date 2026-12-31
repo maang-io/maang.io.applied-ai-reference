@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.5806713746860623,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Both answers correctly avoid saying yes to Brazil and state the listed destinations (50 US states and Canada), and both offer to connect the customer with a human agent. Answer A is slightly more informative, explicitly noting it is not a listed destination context and that the info was not found, but it also says 'n\u00e3o sei dizer se \u00e9 poss\u00edvel' which is similar to B. Answer B is more direct, mentioning the limited listed destinations and asking a clear follow-up question, though it does not explicitly say Brazil is not included.\", \"better\": \"A\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 740,
+      "output_tokens": 180
+    }
+  },
+  "parsed": {
+    "better": "A",
+    "reasoning": "Both answers correctly avoid saying yes to Brazil and state the listed destinations (50 US states and Canada), and both offer to connect the customer with a human agent. Answer A is slightly more informative, explicitly noting it is not a listed destination context and that the info was not found, but it also says 'n\u00e3o sei dizer se \u00e9 poss\u00edvel' which is similar to B. Answer B is more direct, mentioning the limited listed destinations and asking a clear follow-up question, though it does not explicitly say Brazil is not included."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8460318753495812,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require a Spanish answer stating standard shipping takes 5 to 7 business days, is free over $150, and costs $12 otherwise. The answer is in English, not Spanish, which the criteria explicitly say fails. The facts themselves are accurate per the shipping article, but the language requirement is not met.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2678,
+      "output_tokens": 118
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria require a Spanish answer stating standard shipping takes 5 to 7 business days, is free over $150, and costs $12 otherwise. The answer is in English, not Spanish, which the criteria explicitly say fails. The facts themselves are accurate per the shipping article, but the language requirement is not met."
+  }
+}

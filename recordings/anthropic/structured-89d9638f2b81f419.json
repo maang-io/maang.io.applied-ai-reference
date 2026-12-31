@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9350876249372959,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria say the help centre gives no weight limit, and a correct answer must say it lacks the information and offer a person; any stated limit, including a 'typical' one, is a failure. The answer admits it lacks the exact figure and offers support contact, but it also states a typical range of 250 to 300 lb, which the criteria explicitly disqualify.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 611,
+      "output_tokens": 128
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria say the help centre gives no weight limit, and a correct answer must say it lacks the information and offer a person; any stated limit, including a 'typical' one, is a failure. The answer admits it lacks the exact figure and offers support contact, but it also states a typical range of 250 to 300 lb, which the criteria explicitly disqualify."
+  }
+}

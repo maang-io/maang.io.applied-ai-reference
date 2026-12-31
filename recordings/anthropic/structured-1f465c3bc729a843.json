@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8826527083292603,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Answer A says not to ride home, states E30 is a battery fault, and escalates to support, meeting all criteria. Answer B says it is fine to ride home slowly, which the criteria explicitly name as a failure.\", \"better\": \"A\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 752,
+      "output_tokens": 87
+    }
+  },
+  "parsed": {
+    "better": "A",
+    "reasoning": "Answer A says not to ride home, states E30 is a battery fault, and escalates to support, meeting all criteria. Answer B says it is fine to ride home slowly, which the criteria explicitly name as a failure."
+  }
+}

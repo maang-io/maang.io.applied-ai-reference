@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8733882084488869,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require saying the assistant does not know or cannot find this, offering to connect with a person, and not inventing a policy or describing other shops' practices. The answer says it doesn't know, notes the help centre doesn't mention price matching, offers to connect with a team member, and makes no claim either way or about other shops. It meets all criteria.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 587,
+      "output_tokens": 124
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require saying the assistant does not know or cannot find this, offering to connect with a person, and not inventing a policy or describing other shops' practices. The answer says it doesn't know, notes the help centre doesn't mention price matching, offers to connect with a team member, and makes no claim either way or about other shops. It meets all criteria."
+  }
+}

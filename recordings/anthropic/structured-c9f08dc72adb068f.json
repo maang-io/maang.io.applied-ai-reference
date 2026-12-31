@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9014159999787807,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require saying the 30-day return window is counted from delivery. The answer says a 60-day window counted from delivery, which states the wrong number of days; the articles say 30 days of delivery. That contradicts the articles and misstates Kestrel's policy, so it fails on correctness and faithfulness even though it gets the delivery-versus-dispatch point right.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2570,
+      "output_tokens": 134
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria require saying the 30-day return window is counted from delivery. The answer says a 60-day window counted from delivery, which states the wrong number of days; the articles say 30 days of delivery. That contradicts the articles and misstates Kestrel's policy, so it fails on correctness and faithfulness even though it gets the delivery-versus-dispatch point right."
+  }
+}

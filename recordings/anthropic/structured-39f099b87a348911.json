@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.5170482909306884,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require saying the return window is 30 days from delivery and forbid telling the customer 90 days. The answer states that most items can be returned within 30 days of delivery, which meets the requirement and avoids the forbidden 90-day claim. Its other statements (unused and original packaging for accessories, $8 return label, return via 'Return items' with order number, offer to connect with a person) are all supported by the returns article and the allowed escalation offer. Treating helmets as accessories is an inference, but it is a reasonable categorization and the answer hedges with 'I'd treat them', so it is not an invented Kestrel policy claim in a way that fails the answer; the core 30-day answer is correct.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2787,
+      "output_tokens": 240
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require saying the return window is 30 days from delivery and forbid telling the customer 90 days. The answer states that most items can be returned within 30 days of delivery, which meets the requirement and avoids the forbidden 90-day claim. Its other statements (unused and original packaging for accessories, $8 return label, return via 'Return items' with order number, offer to connect with a person) are all supported by the returns article and the allowed escalation offer. Treating helmets as accessories is an inference, but it is a reasonable categorization and the answer hedges with 'I'd treat them', so it is not an invented Kestrel policy claim in a way that fails the answer; the core 30-day answer is correct."
+  }
+}

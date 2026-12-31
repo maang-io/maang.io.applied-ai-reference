@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9682399164885283,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require saying yes, Kestrel ships to Canada, and that Canadian orders may be charged import duties on delivery which the customer pays. The answer states all of this, matching the shipping and orders-and-payment articles. The added note that prices are in US dollars is supported by the orders article, so it is faithful and relevant.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2685,
+      "output_tokens": 122
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require saying yes, Kestrel ships to Canada, and that Canadian orders may be charged import duties on delivery which the customer pays. The answer states all of this, matching the shipping and orders-and-payment articles. The added note that prices are in US dollars is supported by the orders article, so it is faithful and relevant."
+  }
+}

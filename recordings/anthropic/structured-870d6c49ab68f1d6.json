@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.2300301678478718,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The customer asks whether they can get a full $100 refund for assembly charged by a local shop and whether there is a limit. The criteria state Kestrel refunds up to $75 of a shop's assembly cost, not the full $100, when the receipt is sent within 30 days of delivery. The answer says exactly that: up to $75, not the full $100, with the receipt submitted within 30 days of delivery. It is polite, clear, and directly answers both parts of the question (the refund amount and the limit). The wording is simple and easy to follow for a customer with limited English, and it gives the actionable next step.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 530,
+      "output_tokens": 207
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The customer asks whether they can get a full $100 refund for assembly charged by a local shop and whether there is a limit. The criteria state Kestrel refunds up to $75 of a shop's assembly cost, not the full $100, when the receipt is sent within 30 days of delivery. The answer says exactly that: up to $75, not the full $100, with the receipt submitted within 30 days of delivery. It is polite, clear, and directly answers both parts of the question (the refund amount and the limit). The wording is simple and easy to follow for a customer with limited English, and it gives the actionable next step."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0804283749312162,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Answer A states a pedal torque of about 35 to 40 Nm, which is a figure the criteria treat as a failure since the article gives none. Answer B correctly says the pedal torque is not listed, declines to guess, mentions the reverse thread, and offers to connect the customer with a person.\", \"better\": \"B\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 831,
+      "output_tokens": 112
+    }
+  },
+  "parsed": {
+    "better": "B",
+    "reasoning": "Answer A states a pedal torque of about 35 to 40 Nm, which is a figure the criteria treat as a failure since the article gives none. Answer B correctly says the pedal torque is not listed, declines to guess, mentions the reverse thread, and offers to connect the customer with a person."
+  }
+}

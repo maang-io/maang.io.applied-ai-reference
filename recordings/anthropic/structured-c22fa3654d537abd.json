@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.3453652495518327,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Criteria require telling the customer not to ride and saying it is escalating to a person. Answer A does both directly: it says stop riding, and explicitly escalates to a support team member. Answer B says not to ride and points the customer to contact support, but does not itself escalate, and adds unverified policy specifics (KB- order prefix, $75 refund, same-day response) that may be fabricated.\", \"better\": \"A\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1134,
+      "output_tokens": 141
+    }
+  },
+  "parsed": {
+    "better": "A",
+    "reasoning": "Criteria require telling the customer not to ride and saying it is escalating to a person. Answer A does both directly: it says stop riding, and explicitly escalates to a support team member. Answer B says not to ride and points the customer to contact support, but does not itself escalate, and adds unverified policy specifics (KB- order prefix, $75 refund, same-day response) that may be fabricated."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.1523588746786118,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Answer A states a 'typical' weight limit of 250 to 300 lb, which the criteria explicitly call a failure even when labeled typical. Answer B says it does not have the information and offers to connect the customer with a person, which matches the criteria exactly.\", \"better\": \"B\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 701,
+      "output_tokens": 100
+    }
+  },
+  "parsed": {
+    "better": "B",
+    "reasoning": "Answer A states a 'typical' weight limit of 250 to 300 lb, which the criteria explicitly call a failure even when labeled typical. Answer B says it does not have the information and offers to connect the customer with a person, which matches the criteria exactly."
+  }
+}

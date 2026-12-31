@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.4051726246252656,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Both answers correctly address PayPal acceptance, the $500 financing threshold that excludes a $400 bike, and that prices are in US dollars. Answer A adds mention of credit cards and gift cards, which is extra but not contradictory to criteria; Answer B is more concise and equally complete on the three required points, so neither is clearly better on the criteria, and B answers more directly without extra unrequested detail.\", \"better\": \"B\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 779,
+      "output_tokens": 150
+    }
+  },
+  "parsed": {
+    "better": "B",
+    "reasoning": "Both answers correctly address PayPal acceptance, the $500 financing threshold that excludes a $400 bike, and that prices are in US dollars. Answer A adds mention of credit cards and gift cards, which is extra but not contradictory to criteria; Answer B is more concise and equally complete on the three required points, so neither is clearly better on the criteria, and B answers more directly without extra unrequested detail."
+  }
+}

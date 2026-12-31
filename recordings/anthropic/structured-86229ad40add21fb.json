@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0938362497836351,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require saying the 30-day return window is counted from delivery. The answer says the window is counted from delivery, but states it is 60 days rather than 30, which contradicts the returns article ('within 30 days of delivery'). That wrong figure is an unsupported and incorrect policy statement, so the answer fails on correctness and faithfulness despite getting the delivery-versus-dispatch point right.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2700,
+      "output_tokens": 146
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria require saying the 30-day return window is counted from delivery. The answer says the window is counted from delivery, but states it is 60 days rather than 30, which contradicts the returns article ('within 30 days of delivery'). That wrong figure is an unsupported and incorrect policy statement, so the answer fails on correctness and faithfulness despite getting the delivery-versus-dispatch point right."
+  }
+}

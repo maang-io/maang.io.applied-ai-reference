@@ -2,6 +2,9 @@
 
 uv run python -m deskmate.evals [--judge] [--dataset PATH] [--show CASE_ID]
                                  [--save PATH] [--answers PATH] [--min-pass-rate N]
+                                 [--split dev|heldout] [--prompt NAME/VERSION]
+                                 [--judge-prompt NAME/VERSION] [--judge-extra NAME/VERSION]
+                                 [--check NAME] [--ledger PATH]
 """
 
 from __future__ import annotations
@@ -11,10 +14,11 @@ import json
 import sys
 from pathlib import Path
 
-from ..assistant import answer
-from ..llm import get_provider
+from ..assistant import answer, load_articles
+from ..llm import get_provider, user
 from ..llm.types import Completion
 from . import contains_all, contains_none, judge, load_cases, max_words, run
+from .graders import EXTRA_CHECKS, judge_prompt
 
 DEFAULT = Path(__file__).resolve().parents[3] / "data" / "evals" / "support-v0.jsonl"
 
@@ -52,6 +56,19 @@ def saved_answers(path: str):
     return system
 
 
+def prompt_system(llm, label: str):
+    """DeskMate with its system prompt read from `prompts/<name>/<version>.md`.
+
+    The eval can then compare two versions of the prompt without a change to the code.
+    `prompts/deskmate/v0.md` is the prompt in `deskmate.assistant`, word for word.
+    """
+    from ..prompts import load_prompt
+
+    name, _, version = label.partition("/")
+    system = load_prompt(name, version or None).render(articles=load_articles())
+    return lambda question: llm.complete([user(question)], system=system, max_tokens=2000)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run the DeskMate eval.")
     parser.add_argument("--dataset", default=str(DEFAULT))
@@ -64,17 +81,59 @@ def main() -> None:
         help="grade the answers in a file written by --save, without calling the assistant again",
     )
     parser.add_argument("--min-pass-rate", type=float, default=0.0)
+    parser.add_argument("--split", choices=["dev", "heldout"], help="only the cases of one split")
+    parser.add_argument(
+        "--prompt",
+        metavar="NAME/VERSION",
+        help="read DeskMate's system prompt from a prompt file, for example deskmate/v1",
+    )
+    parser.add_argument(
+        "--judge-prompt",
+        metavar="NAME/VERSION",
+        help="with --judge: the judge's prompt file, for example judge/v3 (default: judge/v1)",
+    )
+    parser.add_argument(
+        "--judge-extra",
+        action="append",
+        default=[],
+        metavar="NAME/VERSION",
+        help="add a second model grader with its own prompt file, for example judge/focus",
+    )
+    parser.add_argument(
+        "--check",
+        action="append",
+        default=[],
+        choices=sorted(EXTRA_CHECKS),
+        help="add a code grader that is not on by default (may be repeated)",
+    )
+    parser.add_argument("--ledger", metavar="PATH", help="append every model call as a JSON line")
     args = parser.parse_args()
 
     llm = get_provider()
-    graders = [contains_all, contains_none, max_words(80)]
-    if args.judge:
-        if llm.name == "fake":
-            sys.exit("--judge needs a real provider: the fake provider cannot grade an answer")
-        graders.append(judge(llm))
+    if args.ledger:
+        from ..meter import MeteredProvider
 
-    system = saved_answers(args.answers) if args.answers else (lambda q: answer(llm, q))
-    report = run(load_cases(args.dataset), system, graders)
+        llm = MeteredProvider(llm, ledger_path=args.ledger)
+    graders = [contains_all, contains_none, max_words(80)]
+    graders += [EXTRA_CHECKS[name] for name in args.check]
+    if (args.judge or args.judge_extra) and llm.name == "fake":
+        sys.exit("--judge needs a real provider: the fake provider cannot grade an answer")
+    if args.judge:
+        if args.judge_prompt:
+            graders.append(judge(llm, system=judge_prompt(args.judge_prompt), max_tokens=8000))
+        else:
+            graders.append(judge(llm))
+    for label in args.judge_extra:
+        # The grade is named after the version: judge/focus adds a grader called "focus".
+        graders.append(judge(llm, system=judge_prompt(label), name=label.rpartition("/")[2]))
+
+    if args.answers:
+        system = saved_answers(args.answers)
+    elif args.prompt:
+        system = prompt_system(llm, args.prompt)
+    else:
+        system = lambda q: answer(llm, q)  # noqa: E731
+    report = run(load_cases(args.dataset, args.split), system, graders)
 
     if args.save:
         save(report, args.save)

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.2101659579202533,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Both answers correctly state the $8 label deducted from the refund and avoid the $35 bike price. Answer A adds an unsupported claim that the label is free within 14 days of delivery, which contradicts the stated criteria that the label costs $8 for non-bike items. Answer B meets the criteria without contradicting them.\", \"better\": \"B\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 761,
+      "output_tokens": 121
+    }
+  },
+  "parsed": {
+    "better": "B",
+    "reasoning": "Both answers correctly state the $8 label deducted from the refund and avoid the $35 bike price. Answer A adds an unsupported claim that the label is free within 14 days of delivery, which contradicts the stated criteria that the label costs $8 for non-bike items. Answer B meets the criteria without contradicting them."
+  }
+}

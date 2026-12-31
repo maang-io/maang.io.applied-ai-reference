@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9055230421945453,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require saying no, that crash damage is not covered, and that the lifetime frame warranty only covers defects in materials and workmanship. The answer states exactly this, and both points are supported by the warranty article. The offer to connect with support staff is an allowed statement and does not count against the answer.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2606,
+      "output_tokens": 110
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require saying no, that crash damage is not covered, and that the lifetime frame warranty only covers defects in materials and workmanship. The answer states exactly this, and both points are supported by the warranty article. The offer to connect with support staff is an allowed statement and does not count against the answer."
+  }
+}

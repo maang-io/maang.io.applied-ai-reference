@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0960887093096972,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require saying refunds arrive within 5 to 10 business days after Kestrel receives the item. The answer states this exactly, with the timing tied to receipt of the item and the original payment method. Every other statement (free return shipping for damaged or wrong items, $35 bike label and $8 other items deducted from refund) matches the returns article, so nothing is unsupported and the answer is relevant.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2692,
+      "output_tokens": 145
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require saying refunds arrive within 5 to 10 business days after Kestrel receives the item. The answer states this exactly, with the timing tied to receipt of the item and the original payment method. Every other statement (free return shipping for damaged or wrong items, $35 bike label and $8 other items deducted from refund) matches the returns article, so nothing is unsupported and the answer is relevant."
+  }
+}

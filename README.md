@@ -7,9 +7,10 @@ Through the course you build **DeskMate**, a support assistant for a fictional o
 shop called Kestrel Bikes. Each lab adds one piece: an eval harness, retrieval, tools,
 structured extraction, a cost budget. This repo grows the same way, one lab at a time.
 
-> **Status:** early. It has the provider adapter, the model catalogue, sample data and six
+> **Status:** early. It has the provider adapter, the model catalogue, sample data and seven
 > labs (setup, the token and cost meter, the provider adapter, prompts as files, the eval
-> harness, semantic search). More labs are added as the course lessons are written.
+> harness, semantic search, evals in depth). More labs are added as the course lessons are
+> written.
 
 > **How to use it:** do each lab yourself first, then compare with the code here. The
 > skill the course teaches is building and measuring. Copying skips both.
@@ -236,6 +237,91 @@ embedded first.
 other lessons of the topic: gradient descent, overfitting, cosine similarity, and precision
 and recall counted by hand.
 
+## Evals in depth: a harder dataset, error analysis, a calibrated judge
+
+The first eval has 20 cases and DeskMate passes nearly all of them, so it cannot show
+whether a change helped. This lab adds a dataset that DeskMate fails often enough to learn
+from, the statistics to read a pass rate honestly, a tool for reading failures, and a judge
+whose accuracy is measured.
+
+**The dataset.** [data/evals/support-v1.jsonl](data/evals/support-v1.jsonl) has 70 cases:
+from the sample tickets, from inputs that failed in earlier labs, written by hand, and
+written by a model and reviewed. Each case has a `source` and a `split` (49 `dev`, 21
+`heldout`). [data/evals/README.md](data/evals/README.md) describes every file.
+
+```bash
+LLM_PROVIDER=fake uv run python -m deskmate.evals --dataset data/evals/support-v1.jsonl   # free: the echo
+uv run python -m deskmate.evals --dataset data/evals/support-v1.jsonl --split dev --judge --save run1.jsonl
+uv run python -m deskmate.evals --dataset data/evals/support-v1.jsonl --split dev --prompt deskmate/v1 --judge
+```
+
+`--prompt NAME/VERSION` reads DeskMate's system prompt from a prompt file, so two versions
+can be compared without a change to the code. `prompts/deskmate/v0.md` is the prompt in
+`deskmate.assistant`, word for word; `v1.md` adds one rule.
+
+**Synthetic cases and personal data.**
+
+```bash
+uv run python -m deskmate.evals.synth generate --mode varied --out varied.jsonl   # needs a key
+uv run python -m deskmate.evals.synth dedupe data/evals/synthetic/plain.jsonl     # no key: near-duplicates
+uv run python -m deskmate.evals.scrub data/evals/raw-messages.jsonl               # emails, phones, order numbers
+```
+
+**How far to trust a pass rate.** `deskmate.evals.stats` reads files written by `--save`.
+Five runs of DeskMate v0 and three of v1 are saved in `data/evals/runs/`, so these need no key:
+
+```bash
+uv run python -m deskmate.evals.stats runs data/evals/runs/v0-dev-[1-5].jsonl      # per kind, mean, spread
+uv run python -m deskmate.evals.stats compare --a data/evals/runs/v0-dev-[1-5].jsonl \
+                                              --b data/evals/runs/v1-dev-[1-3].jsonl
+uv run python -m deskmate.evals.stats cases --rate 0.74                            # cases needed for a margin
+```
+
+**Error analysis.** Read one run's failures, write a note on each, then group the notes
+into failure types and count them. The notes for run 1 are saved beside it.
+
+```bash
+uv run python -m deskmate.evals.review run1.jsonl             # pass 1: a free note per failure
+uv run python -m deskmate.evals.review run1.jsonl --types     # pass 2: a failure type per note
+uv run python -m deskmate.evals.review data/evals/runs/v0-dev-1.jsonl --summary   # the saved analysis
+```
+
+Two graders came out of that analysis. `--check plain_text` is a code grader for answers
+that use Markdown. `--judge-extra judge/focus` is a second model grader for answers that
+add what the customer did not ask:
+
+```bash
+LLM_PROVIDER=fake uv run python -m deskmate.evals --dataset data/evals/support-v1.jsonl --split dev \
+    --answers data/evals/runs/v0-dev-1.jsonl --check plain_text
+```
+
+**Calibrating a judge.** [data/evals/judge-calibration.jsonl](data/evals/judge-calibration.jsonl)
+holds 30 answers with a reference label each, half of them bad. The reference labels were
+written for the course by its authors with an AI assistant. They are not labels from
+independent human annotators. A judge prompt is a file under `prompts/judge/`:
+
+```bash
+uv run python -m deskmate.evals.calibrate --baseline pass                  # no key: pass everything
+uv run python -m deskmate.evals.calibrate --judge judge/starter            # the lab's weak starting judge
+uv run python -m deskmate.evals.calibrate --judge judge/mine --runs 3      # your prompts/judge/mine.md
+uv run python -m deskmate.evals.calibrate --judge judge/v3 --show c30      # one answer and the verdict
+uv run python -m deskmate.evals.pairwise                                   # two answers, both orders
+```
+
+It prints the agreement, the 2 x 2 table (bad answers passed, good answers failed) and each
+disagreement with the judge's reasoning. `judge/v1` is the first judge, `v2` and `v3` are
+two attempts to improve it, and `starter` is where the lab begins.
+
+No key? Replay the recorded runs (one real run of each, made on 2026-12-30 with the default
+Claude model in `models.yml`). Each was recorded with `--runs 3`, and a recording keeps the
+last answer to each request, so a replay shows the third of the three runs:
+
+```bash
+DESKMATE_REPLAY=replay uv run python -m deskmate.evals.calibrate --judge judge/starter
+DESKMATE_REPLAY=replay uv run python -m deskmate.evals.calibrate --judge judge/v3
+DESKMATE_REPLAY=replay uv run python -m deskmate.evals.pairwise
+```
+
 ## Labs
 
 | Tag | Lesson | Adds |
@@ -246,6 +332,7 @@ and recall counted by hand.
 | `lab-101-030` | Prompts as Code | `prompts/` (prompt files with versions), `deskmate.prompts` (loader), `deskmate.trials` and `deskmate.trial_sets` (a prompt over a few inputs, counted), three broken lab prompts with fixes, `examples/raw_sdk/effort_claude.py`, six recorded runs |
 | `lab-101-040` | Your First Eval | `deskmate.assistant` (DeskMate v0), `deskmate.evals`, the 20-case dataset, one recorded run |
 | `lab-101-050` | Just Enough ML | `deskmate.search` (passages, vectors in SQLite, cosine ranking, a BM25 baseline, ten test questions), `LocalEmbedder` (`EMBED_PROVIDER=local`, optional), `examples/just_enough_ml/` (gradient descent, overfitting, similarity, precision and recall), a saved index for replay |
+| `lab-201-010` | Evals in Depth | `data/evals/support-v1.jsonl` (70 cases, `source` and `split`), `deskmate.evals.stats` (spread, interval, paired comparison), `.synth` (synthetic cases, near-duplicates), `.scrub`, `.review` (error analysis), `.calibrate` and `.pairwise` (judge calibration), `--split`, `--prompt`, `--judge-prompt`, `--judge-extra`, `--check`, judge prompt files, 30 labelled answers, saved runs, recorded judge runs |
 
 ## Choosing a provider
 
@@ -362,7 +449,15 @@ src/deskmate/
   assistant.py    DeskMate v0: answers from the help centre articles
   search.py       semantic search: passages, vectors in SQLite, cosine ranking, BM25 baseline
   evals/          dataset loader, graders, runner
+    stats.py      spread of repeated runs, an interval for a pass rate, a paired comparison
+    synth.py      synthetic cases from the help articles, and near-duplicate removal
+    scrub.py      replace emails, phone numbers and order numbers in a message
+    review.py     error analysis: a note and a failure type for each failed case
+    calibrate.py  measure a judge prompt against the 30 labelled answers
+    pairwise.py   show a judge two answers, in both orders
 prompts/          prompt files: prompts/<name>/<version>.md
+  deskmate/       DeskMate's system prompt as a file: v0 (as in the code) and v1
+  judge/          judge prompts: v1, v2, v3, starter, focus, pairwise
 examples/
   raw_sdk/        the Claude and OpenAI SDKs side by side, with no adapter
   how_llms_behave/   scripts behind the How LLMs Behave lessons
@@ -371,7 +466,7 @@ labs/
   provider_adapter/   starter classes for writing the adapter yourself
 data/
   helpdocs/       Kestrel Bikes help centre articles
-  evals/          eval datasets
+  evals/          eval datasets, saved runs, the labelled answers for judges (see its README)
   search/         ten test questions, and a saved index of the local model's vectors
   just_enough_ml/ saved triage labels for the precision and recall script
   tickets.jsonl   sample support tickets

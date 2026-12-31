@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8763929167762399,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating the return window is 30 days from delivery. The answer never mentions a 30-day return window or any return window length; it instead discusses refund processing times and tracking, so it omits the required fact.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 579,
+      "output_tokens": 82
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria require stating the return window is 30 days from delivery. The answer never mentions a 30-day return window or any return window length; it instead discusses refund processing times and tracking, so it omits the required fact."
+  }
+}

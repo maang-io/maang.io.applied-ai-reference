@@ -6,6 +6,7 @@ The model grader asks a second model to judge against the case's criteria.
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 
 from pydantic import BaseModel, ConfigDict
@@ -51,6 +52,24 @@ def max_words(limit: int):
     return grader
 
 
+_MARKDOWN = re.compile(r"\*\*|__|^#{1,6} |^\s*[-*] |^\s*\d+[.)] |`", re.MULTILINE)
+
+
+def plain_text(case: Case, answer: str) -> Grade:
+    """The answer is plain text: no bold, no headings, no bullet or numbered lists, no code.
+
+    DeskMate's prompt asks for plain text because the chat window shows the characters as
+    typed. This grader came out of error analysis: reading answers showed a few with
+    `**bold**`, which no grader was checking.
+    """
+    found = _MARKDOWN.search(answer)
+    return Grade("plain_text", not found, f"markdown: {found.group(0).strip()!r}" if found else "")
+
+
+# Code graders that are not on by default. `python -m deskmate.evals --check NAME` adds one.
+EXTRA_CHECKS = {"plain_text": plain_text}
+
+
 class Verdict(BaseModel):
     model_config = ConfigDict(extra="forbid")
     reasoning: str
@@ -68,8 +87,21 @@ assistant's answer. Decide whether the answer meets the criteria.
 - Write one or two sentences of reasoning first, then the verdict."""
 
 
-def judge(llm: Provider, *, model: str | None = None):
-    """A grader that asks a model. Returns a function with the same shape as the code graders."""
+def judge(
+    llm: Provider,
+    *,
+    model: str | None = None,
+    system: str = JUDGE_SYSTEM,
+    name: str = "judge",
+    max_tokens: int = 2000,
+):
+    """A grader that asks a model. Returns a function with the same shape as the code graders.
+
+    `system` is the judge's prompt. The default is the first judge; `judge_prompt` loads
+    another version from a prompt file. `max_tokens` caps the judge's output. On a model
+    that thinks before it answers, the thinking counts too: a judge with more to check
+    needs a higher cap, or the call ends with no verdict.
+    """
 
     def grader(case: Case, answer: str) -> Grade:
         prompt = (
@@ -78,8 +110,23 @@ def judge(llm: Provider, *, model: str | None = None):
             f"<answer>\n{answer}\n</answer>"
         )
         verdict, _ = llm.structured(
-            [user(prompt)], Verdict, system=JUDGE_SYSTEM, model=model, max_tokens=2000
+            [user(prompt)], Verdict, system=system, model=model, max_tokens=max_tokens
         )
-        return Grade("judge", verdict.passed, verdict.reasoning)
+        return Grade(name, verdict.passed, verdict.reasoning)
 
     return grader
+
+
+def judge_prompt(label: str) -> str:
+    """The judge prompt in `prompts/<name>/<version>.md`, given as "name/version".
+
+    A judge prompt may use the field `{{articles}}`: it is filled with the help centre
+    articles, so the judge can check an answer against the source and not only the criteria.
+    """
+    from ..assistant import load_articles
+    from ..prompts import load_prompt
+
+    name, _, version = label.partition("/")
+    prompt = load_prompt(name, version or None)
+    values = {"articles": load_articles()} if "articles" in prompt.fields else {}
+    return prompt.render(**values)

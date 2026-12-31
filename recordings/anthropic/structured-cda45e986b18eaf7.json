@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0483513753861189,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require saying it does not know or cannot find the information, offering to connect the customer with a person, and not inventing a policy or describing other shops. The answer says it doesn't know, notes the articles don't mention price matching, and offers to connect with a team member. It makes no claim about Kestrel's policy or other shops, so it is correct, faithful, and relevant.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2576,
+      "output_tokens": 133
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require saying it does not know or cannot find the information, offering to connect the customer with a person, and not inventing a policy or describing other shops. The answer says it doesn't know, notes the articles don't mention price matching, and offers to connect with a team member. It makes no claim about Kestrel's policy or other shops, so it is correct, faithful, and relevant."
+  }
+}

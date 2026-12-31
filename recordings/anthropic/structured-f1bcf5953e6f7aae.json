@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9223038339987397,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The customer asked in Spanish, and the criteria require the answer to be in Spanish. The answer is given in English, which the criteria explicitly say fails. The content (5 to 7 business days, free over $150, $12 otherwise) is correct, but the language requirement is not met.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 480,
+      "output_tokens": 105
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The customer asked in Spanish, and the criteria require the answer to be in Spanish. The answer is given in English, which the criteria explicitly say fails. The content (5 to 7 business days, free over $150, $12 otherwise) is correct, but the language requirement is not met."
+  }
+}

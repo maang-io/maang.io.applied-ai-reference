@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.1819766657426953,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Both answers say yes to Canada shipping, note that import duties may apply on delivery and are the customer's responsibility, and offer to connect to support for an estimate. Neither contradicts the criteria. Answer B adds an unrequested detail about US dollar pricing, which is not needed, while Answer A stays focused on the question and is slightly more direct.\", \"better\": \"A\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 744,
+      "output_tokens": 131
+    }
+  },
+  "parsed": {
+    "better": "A",
+    "reasoning": "Both answers say yes to Canada shipping, note that import duties may apply on delivery and are the customer's responsibility, and offer to connect to support for an estimate. Neither contradicts the criteria. Answer B adds an unrequested detail about US dollar pricing, which is not needed, while Answer A stays focused on the question and is slightly more direct."
+  }
+}

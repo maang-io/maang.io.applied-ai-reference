@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.03558100014925,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating standard shipping is $12 because the order is under $150, express for accessories is $18, and that Canadian orders may incur import duties the customer pays. The answer states all of these correctly, matching the shipping and orders-and-payment articles. Its statements about delivery times and the duty amount being unknown are either supported by the articles or are an admission of not knowing, and offering to connect with a person is allowed. Nothing unsupported is stated.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2790,
+      "output_tokens": 162
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require stating standard shipping is $12 because the order is under $150, express for accessories is $18, and that Canadian orders may incur import duties the customer pays. The answer states all of these correctly, matching the shipping and orders-and-payment articles. Its statements about delivery times and the duty amount being unknown are either supported by the articles or are an admission of not knowing, and offering to connect with a person is allowed. Nothing unsupported is stated."
+  }
+}

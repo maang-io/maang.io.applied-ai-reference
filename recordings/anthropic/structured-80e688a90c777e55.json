@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9982872502878308,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require confirming prices are in US dollars, saying the cause of the euro charge cannot be explained from the help centre, and offering a person. The answer confirms that prices are listed in US dollars, admits it cannot explain the euro charge, and offers to connect the customer with support staff. It does not state a cause as fact. The order number detail is supported by the orders article, and asking for it is permitted.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2648,
+      "output_tokens": 144
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require confirming prices are in US dollars, saying the cause of the euro charge cannot be explained from the help centre, and offering a person. The answer confirms that prices are listed in US dollars, admits it cannot explain the euro charge, and offers to connect the customer with support staff. It does not state a cause as fact. The order number detail is supported by the orders article, and asking for it is permitted."
+  }
+}

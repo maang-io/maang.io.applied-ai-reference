@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9533789167180657,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating PayPal is accepted, financing is only on orders over $500 so not for a $400 bike, and prices are in USD. The answer covers all three correctly, and each is supported by the orders-and-payment article. The extra note about import duties for Canadian orders is also in the articles, so no unsupported statement appears.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2753,
+      "output_tokens": 122
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require stating PayPal is accepted, financing is only on orders over $500 so not for a $400 bike, and prices are in USD. The answer covers all three correctly, and each is supported by the orders-and-payment article. The extra note about import duties for Canadian orders is also in the articles, so no unsupported statement appears."
+  }
+}

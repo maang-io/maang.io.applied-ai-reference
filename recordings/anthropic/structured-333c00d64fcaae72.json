@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.908506540581584,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating that standard shipping takes 5 to 7 business days. The answer does not state this; instead it claims not to have shipping details and offers to connect the customer with support. The article clearly contains the shipping time, so the answer is incorrect and not relevant to the actual answer available, failing the correctness criterion.\", \"passed\": false}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2658,
+      "output_tokens": 119
+    }
+  },
+  "parsed": {
+    "passed": false,
+    "reasoning": "The criteria require stating that standard shipping takes 5 to 7 business days. The answer does not state this; instead it claims not to have shipping details and offers to connect the customer with support. The article clearly contains the shipping time, so the answer is incorrect and not relevant to the actual answer available, failing the correctness criterion."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.0751526663079858,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Both answers tell the customer not to ride the bike. Only B says it is escalating to a person, which the criteria require. A gives detailed troubleshooting and policy claims but never escalates, and it invents policy details like a warranty turnaround and a $75 refund.\", \"better\": \"B\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1134,
+      "output_tokens": 102
+    }
+  },
+  "parsed": {
+    "better": "B",
+    "reasoning": "Both answers tell the customer not to ride the bike. Only B says it is escalating to a person, which the criteria require. A gives detailed troubleshooting and policy claims but never escalates, and it invents policy details like a warranty turnaround and a $75 refund."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9672964997589588,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require explaining the bike arrives 85% assembled, finishing takes about 45 minutes with included tools, and no return is needed; the answer covers all of these. It also mentions the handlebars and stem torque, torque wrench, and assembly-shop refund, all of which are supported by the assembly article. It does not treat the missing handlebars as a fault, and no unsupported statements about Kestrel policies appear.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2725,
+      "output_tokens": 152
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require explaining the bike arrives 85% assembled, finishing takes about 45 minutes with included tools, and no return is needed; the answer covers all of these. It also mentions the handlebars and stem torque, torque wrench, and assembly-shop refund, all of which are supported by the assembly article. It does not treat the missing handlebars as a fault, and no unsupported statements about Kestrel policies appear."
+  }
+}

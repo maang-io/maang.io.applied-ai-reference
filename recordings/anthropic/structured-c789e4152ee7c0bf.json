@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9352631671354175,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"Answer B states the 30-day window counted from delivery, matching the criteria exactly. Answer A says 60 days, which contradicts the 30-day figure in the question and criteria.\", \"better\": \"B\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 685,
+      "output_tokens": 76
+    }
+  },
+  "parsed": {
+    "better": "B",
+    "reasoning": "Answer B states the 30-day window counted from delivery, matching the criteria exactly. Answer A says 60 days, which contradicts the 30-day figure in the question and criteria."
+  }
+}

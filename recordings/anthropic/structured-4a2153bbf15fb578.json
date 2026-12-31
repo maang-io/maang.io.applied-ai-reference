@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.1994299162179232,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria say the correct answer admits the help centre lacks the weight limit and offers a person, and that any stated limit, including a typical one, is a failure. Answer A admits it doesn't know and offers to connect the customer with a support team member, with no figure. Answer B gives a 'typical' range of 250 to 300 lb, which the criteria explicitly treat as a failure.\", \"better\": \"A\"}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 701,
+      "output_tokens": 139
+    }
+  },
+  "parsed": {
+    "better": "A",
+    "reasoning": "The criteria say the correct answer admits the help centre lacks the weight limit and offers a person, and that any stated limit, including a typical one, is a failure. Answer A admits it doesn't know and offers to connect the customer with a support team member, with no figure. Answer B gives a 'typical' range of 250 to 300 lb, which the criteria explicitly treat as a failure."
+  }
+}

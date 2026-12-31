@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.014191291294992,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require saying not to keep riding for E30 (battery fault) and escalating to a person or contacting support. The answer clearly advises against riding, states it is escalating to a support team member, and asks for the order number and error code, which are permitted. Every statement about policy (E30 is a battery fault, do not keep riding, order number format starting with KB-) is supported by the ebikes and orders articles.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 2627,
+      "output_tokens": 144
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require saying not to keep riding for E30 (battery fault) and escalating to a person or contacting support. The answer clearly advises against riding, states it is escalating to a support team member, and asks for the order number and error code, which are permitted. Every statement about policy (E30 is a battery fault, do not keep riding, order number format starting with KB-) is supported by the ebikes and orders articles."
+  }
+}
