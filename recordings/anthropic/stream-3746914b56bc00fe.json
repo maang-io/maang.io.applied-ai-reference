@@ -1,0 +1,25 @@
+{
+  "chunks": [
+    "The warranty does not cover",
+    " crash damage, damage from",
+    " improper assembly, or mod",
+    "ifications. Wear items such",
+    " as tyres, tubes",
+    ", brake pads, chains",
+    " and",
+    " cables are also not covered."
+  ],
+  "completion": {
+    "latency_s": 0.5677704578265548,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "The warranty does not cover crash damage, damage from improper assembly, or modifications. Wear items such as tyres, tubes, brake pads, chains and cables are also not covered.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1758,
+      "output_tokens": 59
+    }
+  }
+}

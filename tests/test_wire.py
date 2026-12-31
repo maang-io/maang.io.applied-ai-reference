@@ -10,6 +10,7 @@ import json
 import anthropic
 import httpx2
 import openai
+import pytest
 from pydantic import BaseModel, ConfigDict
 
 from deskmate.llm import ToolSpec, tool_result, user
@@ -201,6 +202,18 @@ def test_claude_larger_models_ask_for_server_fallback():
     assert "server-side-fallback-2026-07-01" in seen[0]["_beta"]
 
 
+def test_claude_count_tokens():
+    llm, seen = claude(lambda req: httpx2.Response(200, json={"input_tokens": 42}))
+    count = llm.count_tokens([user("Where is order KB-204817?")], system="be brief")
+
+    assert count == 42
+    assert seen[0]["_path"] == "/v1/messages/count_tokens"
+    assert seen[0]["model"] == "claude-haiku-5-5"
+    assert seen[0]["system"] == "be brief"
+    assert seen[0]["messages"] == [{"role": "user", "content": "Where is order KB-204817?"}]
+    assert "max_tokens" not in seen[0]  # nothing is generated, so there is no output cap
+
+
 def test_claude_refusal_is_reported_not_raised():
     body = claude_message([], stop_reason="refusal")
     llm, _ = claude(lambda req: httpx2.Response(200, json=body))
@@ -343,3 +356,10 @@ def test_openai_structured():
 
     assert seen[0]["response_format"]["type"] == "json_schema"
     assert triage == Triage(urgency="high", product_area="brakes")
+
+
+def test_openai_count_tokens_says_why_it_cannot():
+    llm, seen = gpt(lambda req: None)
+    with pytest.raises(NotImplementedError, match="no token counting endpoint"):
+        llm.count_tokens([user("hi")])
+    assert seen == []  # nothing was sent

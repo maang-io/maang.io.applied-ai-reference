@@ -1,0 +1,39 @@
+{
+  "chunks": [
+    "Yes, Kestr",
+    "el Bikes ships to",
+    " Canada. Orders to",
+    " Canada may be charged import",
+    " duties on delivery, and",
+    " those",
+    " are the customer's responsib",
+    "ility. Standard shipping",
+    " takes 5 to 7",
+    " business days and is free on or",
+    "ders over $150;",
+    " otherwise it costs $",
+    "12. Express shipping tak",
+    "es 2 business days.",
+    " I",
+    " don't have information",
+    " on the exact du",
+    "ty amount",
+    ", so if you need that",
+    " fig",
+    "ure, I can connect you with",
+    " a person."
+  ],
+  "completion": {
+    "latency_s": 0.8075232086703181,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Yes, Kestrel Bikes ships to Canada. Orders to Canada may be charged import duties on delivery, and those are the customer's responsibility. Standard shipping takes 5 to 7 business days and is free on orders over $150; otherwise it costs $12. Express shipping takes 2 business days. I don't have information on the exact duty amount, so if you need that figure, I can connect you with a person.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1766,
+      "output_tokens": 134
+    }
+  }
+}

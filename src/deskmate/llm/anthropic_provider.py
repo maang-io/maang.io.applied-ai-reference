@@ -145,6 +145,25 @@ class AnthropicProvider:
         response = endpoint.create(**kwargs)
         return self._completion(response, started)
 
+    def count_tokens(
+        self,
+        messages: list[Message],
+        *,
+        system: str | None = None,
+        model: str | None = None,
+    ) -> int:
+        """Ask the API how many input tokens this request would use. The model does not run.
+
+        Counts are specific to a model, so the same model is named as for the real call.
+        """
+        kwargs: dict[str, Any] = {
+            "model": resolve_model(self.name, model),
+            "messages": self._messages(messages),
+        }
+        if system:
+            kwargs["system"] = system
+        return self.client.messages.count_tokens(**kwargs).input_tokens
+
     def stream(
         self,
         messages: list[Message],

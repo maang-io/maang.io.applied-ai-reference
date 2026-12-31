@@ -100,6 +100,20 @@ class ReplayProvider:
         self._write(path, {"completion": _dump(result)})
         return result
 
+    def count_tokens(
+        self,
+        messages: list[Message],
+        *,
+        system: str | None = None,
+        model: str | None = None,
+    ) -> int:
+        path = self._path("count_tokens", messages, system, model)
+        if self.mode == "replay":
+            return self._read(path)["input_tokens"]
+        count = self.inner.count_tokens(messages, system=system, model=model)
+        self._write(path, {"input_tokens": count})
+        return count
+
     def stream(
         self,
         messages: list[Message],

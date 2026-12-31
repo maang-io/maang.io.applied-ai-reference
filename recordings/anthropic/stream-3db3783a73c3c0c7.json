@@ -1,0 +1,40 @@
+{
+  "chunks": [
+    "Prob",
+    "ably not for",
+    " a ref",
+    "und. Bikes must be",
+    " unridden bey",
+    "ond a short test ",
+    "ride, clean,",
+    " and in the original box",
+    ". Riding a",
+    " bike twice lik",
+    "ely goes bey",
+    "ond that, so it",
+    " may not qualify",
+    ". However, a b",
+    "ike showing regular use",
+    " may still be eligible",
+    " for store credit",
+    ", at our disc",
+    "retion. If you",
+    "'d like that consid",
+    "ered, I can conn",
+    "ect you with a member",
+    " of our support team."
+  ],
+  "completion": {
+    "latency_s": 1.4762686248868704,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Probably not for a refund. Bikes must be unridden beyond a short test ride, clean, and in the original box. Riding a bike twice likely goes beyond that, so it may not qualify. However, a bike showing regular use may still be eligible for store credit, at our discretion. If you'd like that considered, I can connect you with a member of our support team.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1763,
+      "output_tokens": 272
+    }
+  }
+}

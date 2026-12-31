@@ -55,6 +55,16 @@ class FakeProvider:
         self.calls.append({"op": "complete", "messages": messages, "system": system})
         return self._next(messages, system)
 
+    def count_tokens(
+        self,
+        messages: list[Message],
+        *,
+        system: str | None = None,
+        model: str | None = None,
+    ) -> int:
+        """A rough estimate (about four characters per token), not a real tokenizer."""
+        return _count((system or "") + "".join(m.content for m in messages))
+
     def stream(
         self,
         messages: list[Message],

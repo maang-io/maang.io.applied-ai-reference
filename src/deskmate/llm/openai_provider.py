@@ -122,6 +122,19 @@ class OpenAIProvider:
         response = self.client.chat.completions.create(**kwargs)
         return self._completion(response, started)
 
+    def count_tokens(
+        self,
+        messages: list[Message],
+        *,
+        system: str | None = None,
+        model: str | None = None,
+    ) -> int:
+        raise NotImplementedError(
+            "The OpenAI adapter cannot count tokens before sending: the Chat Completions API "
+            "it uses has no token counting endpoint. Count locally with a tokenizer library "
+            "that matches your model, or read `usage` from the response after the call."
+        )
+
     def stream(
         self,
         messages: list[Message],

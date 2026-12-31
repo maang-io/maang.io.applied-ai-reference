@@ -7,8 +7,9 @@ Through the course you build **DeskMate**, a support assistant for a fictional o
 shop called Kestrel Bikes. Each lab adds one piece: an eval harness, retrieval, tools,
 structured extraction, a cost budget. This repo grows the same way, one lab at a time.
 
-> **Status:** early. It has the provider adapter, the model catalogue, sample data and the
-> first lab (the eval harness). More labs are added as the course lessons are written.
+> **Status:** early. It has the provider adapter, the model catalogue, sample data and three
+> labs (setup, the token and cost meter, the eval harness). More labs are added as the course
+> lessons are written.
 
 > **How to use it:** do each lab yourself first, then compare with the code here. The
 > skill the course teaches is building and measuring. Copying skips both.
@@ -64,11 +65,39 @@ DESKMATE_REPLAY=replay uv run python -m deskmate.evals --judge
 It prints the same table every time, because nothing is sent to a model. Your own live run
 will differ a little: model output varies from run to run.
 
+## Count tokens and meter the cost
+
+```bash
+uv run python -m deskmate.tokens "KB-204817" --file data/helpdocs/returns.md   # characters, words, tokens
+uv run python -m deskmate.tokens --system        # the DeskMate v0 prompt against the context size
+uv run python -m deskmate.meter                  # five questions, then the ledger: tokens, cost, time
+uv run python -m deskmate.meter --budget 0.0006  # stop before the call that would pass $0.0006
+uv run python -m deskmate.meter --stream         # also time the first chunk of each answer
+uv run python -m deskmate.meter --ledger ledger.jsonl "How do I start a return?"
+```
+
+`deskmate.meter` wraps any provider in a `MeteredProvider`. Every call adds a row to a ledger
+(tokens, cost from `models.yml`, time), and with a budget set it raises `BudgetExceeded`
+before sending a call the budget does not allow.
+
+No key? The fake provider shows the flow with estimated tokens and a cost of zero. The replay
+shows one real run, recorded on 2026-12-30 with the default Claude model in `models.yml`:
+
+```bash
+LLM_PROVIDER=fake uv run python -m deskmate.meter
+DESKMATE_REPLAY=replay uv run python -m deskmate.meter
+DESKMATE_REPLAY=replay uv run python -m deskmate.meter --budget 0.0006
+```
+
+In a replay the tokens and costs are the recorded ones. The times are near zero, because
+nothing is sent.
+
 ## Labs
 
 | Tag | Lesson | Adds |
 |---|---|---|
 | `lab-101-000` | The Applied AI Engineer | Setup, `deskmate.hello` (the first call), two recorded calls |
+| `lab-101-010` | How LLMs Behave | `count_tokens` on the adapters, `deskmate.tokens`, `deskmate.meter` (ledger, cost, budget), one recorded run |
 | `lab-101-040` | Your First Eval | `deskmate.assistant` (DeskMate v0), `deskmate.evals`, the 20-case dataset, one recorded run |
 
 ## Choosing a provider
@@ -117,6 +146,18 @@ class Triage(BaseModel):
 triage, _ = llm.structured([user("My brakes failed on a hill!")], Triage)
 ```
 
+Some providers can also count the tokens of a request without running the model:
+
+```python
+from deskmate.llm import TokenCounter
+
+if isinstance(llm, TokenCounter):
+    print(llm.count_tokens([user("Where is my order?")], system="You are DeskMate."))
+```
+
+The Claude adapter asks the API. The fake provider estimates four characters per token. The
+OpenAI adapter raises `NotImplementedError`: Chat Completions has no counting endpoint.
+
 Pass `tools=[...]` to `complete` and the result may carry `tool_calls`. Your code runs
 them and sends the results back. The model never runs anything itself.
 
@@ -163,12 +204,14 @@ src/deskmate/
   llm/            the provider interface and adapters
   models.yml      model names and prices
   hello.py        the first call
+  tokens.py       count the tokens in a text or in the DeskMate prompt
+  meter.py        MeteredProvider: a ledger of tokens, cost and time, with a budget
   assistant.py    DeskMate v0: answers from the help centre articles
   evals/          dataset loader, graders, runner
 data/
   helpdocs/       Kestrel Bikes help centre articles
   evals/          eval datasets
-recordings/       one recorded live run, for replay without a key
+recordings/       recorded live runs, for replay without a key
   tickets.jsonl   sample support tickets
 tests/
 ```

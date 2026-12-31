@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.6501807076856494,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "To start a return, open the order in your account and choose \"Return items\". You'll need your order number, which is in your confirmation email and starts with \"KB-\". Returns are generally accepted within 30 days of delivery, and refunds go back to your original payment method within 5 to 10 business days after we receive the item.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1755,
+      "output_tokens": 95
+    }
+  }
+}

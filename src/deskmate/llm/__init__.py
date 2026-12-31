@@ -1,4 +1,4 @@
-from .base import Provider, TextStream
+from .base import Provider, TextStream, TokenCounter
 from .embeddings import Embedder, cosine, get_embedder
 from .registry import get_provider
 from .types import Completion, Message, ToolCall, ToolSpec, Usage, tool_result, user
@@ -9,6 +9,7 @@ __all__ = [
     "Message",
     "Provider",
     "TextStream",
+    "TokenCounter",
     "ToolCall",
     "ToolSpec",
     "Usage",

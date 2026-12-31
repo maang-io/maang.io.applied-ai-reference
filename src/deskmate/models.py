@@ -5,11 +5,12 @@ from __future__ import annotations
 import os
 from functools import lru_cache
 from importlib import resources
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 import yaml
 
-from .llm.types import Usage
+if TYPE_CHECKING:  # deskmate.llm imports this module, so the type is not imported at run time
+    from .llm.types import Usage
 
 
 @lru_cache

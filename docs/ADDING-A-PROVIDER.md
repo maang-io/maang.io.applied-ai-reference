@@ -18,6 +18,11 @@ A provider is one class with three methods. No lesson or lab changes when you ad
      `Message.raw_provider` is your provider's name.
    - Send all tool results for one assistant turn back together.
 
+   - Optional: if the API can count the tokens of a request without running the model, add
+     `count_tokens(messages, *, system=None, model=None) -> int`. If it cannot, leave the
+     method out or raise `NotImplementedError` with the reason. Callers check with
+     `isinstance(provider, TokenCounter)`.
+
 3. **Register it.** Add an entry to `PROVIDERS` in
    [`registry.py`](../src/deskmate/llm/registry.py).
 

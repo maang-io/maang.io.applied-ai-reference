@@ -1,0 +1,30 @@
+{
+  "chunks": [
+    "To start a return, open the order",
+    " in your account and choose \"",
+    "Return items\". You'",
+    "ll need your",
+    " order number, which is",
+    " in your",
+    " confirmation email and",
+    " starts with \"KB-\"",
+    " followed by six digits.",
+    " Returns are gener",
+    "ally acc",
+    "epted within 30 days of",
+    " delivery."
+  ],
+  "completion": {
+    "latency_s": 0.7026410829275846,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "To start a return, open the order in your account and choose \"Return items\". You'll need your order number, which is in your confirmation email and starts with \"KB-\" followed by six digits. Returns are generally accepted within 30 days of delivery.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1755,
+      "output_tokens": 73
+    }
+  }
+}

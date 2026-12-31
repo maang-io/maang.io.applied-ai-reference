@@ -1,4 +1,8 @@
-"""The adapter interface. A provider is anything that implements these three methods."""
+"""The adapter interface. A provider is anything that implements these three methods.
+
+`TokenCounter` is an optional capability: an adapter has it when its API can count the
+tokens of a request without running the model.
+"""
 
 from __future__ import annotations
 
@@ -62,4 +66,19 @@ class Provider(Protocol):
         max_tokens: int = 16000,
     ) -> tuple[T, Completion]:
         """One call whose answer is validated against a Pydantic model."""
+        ...
+
+
+@runtime_checkable
+class TokenCounter(Protocol):
+    """Optional. Check with `isinstance(provider, TokenCounter)` before you rely on it."""
+
+    def count_tokens(
+        self,
+        messages: list[Message],
+        *,
+        system: str | None = None,
+        model: str | None = None,
+    ) -> int:
+        """Input tokens this request would use, counted without running the model."""
         ...

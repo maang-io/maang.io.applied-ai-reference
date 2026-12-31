@@ -109,3 +109,12 @@ def test_fake_embedder_ranks_shared_words_higher():
         ["how do I return a helmet", "return a helmet within 30 days", "battery charge time"]
     )
     assert cosine(q, near) > cosine(q, far)
+
+
+def test_models_can_be_imported_before_the_llm_package():
+    import subprocess
+    import sys
+
+    code = "from deskmate.models import resolve_model; print(resolve_model('fake'))"
+    done = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True)
+    assert done.stdout.strip() == "fake-1", done.stderr

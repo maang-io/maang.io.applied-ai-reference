@@ -1,0 +1,47 @@
+{
+  "chunks": [
+    "I",
+    " can't see live trac",
+    "king for order KB-",
+    "204817. When your order",
+    " leaves the wareh",
+    "ouse, you'll",
+    " get a tracking number",
+    " by email, and trac",
+    "king can take up to ",
+    "24 hours to show",
+    " movement. Standard",
+    " shipping takes 5",
+    " to 7 business days",
+    ", so six days",
+    " may still be within",
+    " the normal window",
+    ". If you ch",
+    "ose express shipping",
+    " (2 business days",
+    "), it's overd",
+    "ue. Check your",
+    " email for the trac",
+    "king number. If you",
+    " don't have one or",
+    " the tracking h",
+    "asn't upd",
+    "ated, I can",
+    " connect you with",
+    " a person from our support",
+    " team."
+  ],
+  "completion": {
+    "latency_s": 1.878300666809082,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I can't see live tracking for order KB-204817. When your order leaves the warehouse, you'll get a tracking number by email, and tracking can take up to 24 hours to show movement. Standard shipping takes 5 to 7 business days, so six days may still be within the normal window. If you chose express shipping (2 business days), it's overdue. Check your email for the tracking number. If you don't have one or the tracking hasn't updated, I can connect you with a person from our support team.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1769,
+      "output_tokens": 381
+    }
+  }
+}

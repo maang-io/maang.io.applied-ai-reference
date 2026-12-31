@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.8123585423454642,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Yes, Kestrel Bikes ships to Canada. Orders to Canada may be charged import duties on delivery, and those duties are the customer's responsibility. The articles don't say how much duties would be or how to estimate them, so if you need that figure before ordering, I can connect you with a person.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1766,
+      "output_tokens": 96
+    }
+  }
+}

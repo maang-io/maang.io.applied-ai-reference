@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.5088606243953109,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I'm sorry for the delay. Tracking can take up to 24 hours to start showing movement, but six days with no updates is longer than that, and I don't have information on what to do about a stalled shipment. I don't want to guess. Would you like me to connect you with a member of our team who can check order KB-204817 for you?",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1769,
+      "output_tokens": 270
+    }
+  }
+}
