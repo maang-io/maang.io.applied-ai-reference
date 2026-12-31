@@ -33,9 +33,8 @@ for seed in range(20):
     best_degrees.append(best)
     worse = best < 9 and errors[9] > 2 * errors[best]
     count += worse
-    print(
-        f"{seed:4d}  {best:11d}  {errors[best]:14.4f}  {errors[9]:19.4f}  {'yes' if worse else 'no'}"
-    )
+    flag = "yes" if worse else "no"
+    print(f"{seed:4d}  {best:11d}  {errors[best]:14.4f}  {errors[9]:19.4f}  {flag}")
 
 print()
 print(f"degree 9 at least twice as bad as the best degree: {count} of 20 seeds")
