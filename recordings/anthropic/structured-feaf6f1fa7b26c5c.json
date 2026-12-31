@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.8301136242225766,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating that Kestrel refunds up to $75 of assembly cost when the receipt is sent within 30 days of delivery. The answer states exactly that: up to $75 refund of assembly cost, receipt within 30 days of delivery. It contains no contradictions.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 557,
+      "output_tokens": 107
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require stating that Kestrel refunds up to $75 of assembly cost when the receipt is sent within 30 days of delivery. The answer states exactly that: up to $75 refund of assembly cost, receipt within 30 days of delivery. It contains no contradictions."
+  }
+}

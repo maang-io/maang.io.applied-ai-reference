@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.7287371661514044,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "The frame has a lifetime warranty against defects in materials and workmanship. It covers the original owner, but not crash damage, damage from improper assembly, or modifications. To make a claim, send us your order number, photos of the problem, and a short description. Most claims are answered within 3 business days.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1759,
+      "output_tokens": 93
+    }
+  }
+}

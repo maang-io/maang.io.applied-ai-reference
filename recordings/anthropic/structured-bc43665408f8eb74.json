@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.1097607919946313,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The answer states standard shipping is free on orders over $150 and costs $12 otherwise, matching the criteria. The additional details about delivery time, express prices, and destinations are not contradicted by the criteria, and mentioning express prices is explicitly allowed.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 576,
+      "output_tokens": 100
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The answer states standard shipping is free on orders over $150 and costs $12 otherwise, matching the criteria. The additional details about delivery time, express prices, and destinations are not contradicted by the criteria, and mentioning express prices is explicitly allowed."
+  }
+}

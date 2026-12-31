@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.8633708748966455,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Standard shipping is free on orders over $150; otherwise it costs $12. It takes 5 to 7 business days. Express shipping (2 business days) costs $45 for a bike or $18 for parts and accessories. Kestrel ships to all 50 US states and Canada.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1755,
+      "output_tokens": 91
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.9895886247977614,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "No, please don't ride it home. E30 indicates a battery fault, and the help centre says not to keep riding with E30. Stop riding and walk or arrange transport. I'm escalating this to a member of our support team now so they can help you with next steps and the warranty, since battery faults are covered for 2 years or 500 charge cycles.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1769,
+      "output_tokens": 108
+    }
+  }
+}

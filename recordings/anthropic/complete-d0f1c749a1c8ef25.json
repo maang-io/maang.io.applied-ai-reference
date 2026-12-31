@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.0358885833993554,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Refunds go back to your original payment method within 5 to 10 business days after we receive the item. Since you sent it last week, it may still be in transit or processing, so you may not see the refund yet. I don't have access to your order status, so I can't confirm when we received it. If it's been longer than 10 business days after we received it, I can connect you with a person from our support team to check.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1764,
+      "output_tokens": 116
+    }
+  }
+}

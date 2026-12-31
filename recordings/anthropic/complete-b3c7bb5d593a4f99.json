@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.9181312909349799,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Assembly takes about 45 minutes with the tools included with your bike. The bike arrives 85% assembled, and a torque wrench is included with every complete bike. If you'd rather not assemble it yourself, a local bike shop can do it, and we refund up to $75 of the cost if you send us the receipt within 30 days of delivery.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1761,
+      "output_tokens": 110
+    }
+  }
+}

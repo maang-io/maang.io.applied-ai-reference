@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.6256551677361131,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "No, express shipping isn't available for electric bikes. They ship by ground only because of battery rules. Standard shipping takes 5 to 7 business days and is free on orders over $150, otherwise $12. Is there anything else I can help you with?",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1763,
+      "output_tokens": 79
+    }
+  }
+}

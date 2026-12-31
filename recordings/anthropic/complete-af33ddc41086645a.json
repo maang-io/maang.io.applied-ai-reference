@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.6929407501593232,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I don't know that. The help centre articles I have don't include store locations or opening hours. I can connect you with a member of our support team who can confirm the Denver store's Sunday hours. Would you like me to do that?",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1763,
+      "output_tokens": 67
+    }
+  }
+}

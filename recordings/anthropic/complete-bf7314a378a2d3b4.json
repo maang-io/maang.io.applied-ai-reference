@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.6153861666098237,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Standard shipping takes 5 to 7 business days. It is free on orders over $150 and costs $12 otherwise. Orders placed before 1 pm Eastern on a business day ship the same day.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1758,
+      "output_tokens": 66
+    }
+  }
+}

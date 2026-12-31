@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.916575500741601,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating the frame has a lifetime warranty for the original owner against defects. The answer states a lifetime warranty against defects and specifies it covers the original owner, which matches. The extra details about exclusions and claim process do not contradict the criteria.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 565,
+      "output_tokens": 99
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require stating the frame has a lifetime warranty for the original owner against defects. The answer states a lifetime warranty against defects and specifies it covers the original owner, which matches. The extra details about exclusions and claim process do not contradict the criteria."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.2888999581336975,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating that orders can be changed or cancelled within 1 hour of placing them, via the order page, and that 20 minutes is within the window. The answer states the 1-hour window, directs the customer to the order page, and notes about 40 minutes remain. The added order number detail and packed-order caveat are not contradicted by the criteria, so the answer meets the requirements.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 620,
+      "output_tokens": 137
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require stating that orders can be changed or cancelled within 1 hour of placing them, via the order page, and that 20 minutes is within the window. The answer states the 1-hour window, directs the customer to the order page, and notes about 40 minutes remain. The added order number detail and packed-order caveat are not contradicted by the criteria, so the answer meets the requirements."
+  }
+}

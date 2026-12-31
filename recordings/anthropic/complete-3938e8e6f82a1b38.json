@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.021235791966319,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Yes, you can change or cancel an order within 1 hour of placing it. Go to the order page in your account and make the change there. Your order number starts with \"KB-\" and is in your confirmation email.\n\nSince 20 minutes have passed, you still have about 40 minutes. If the change option is no longer showing, it may already be packed, so contact support and we will try to help.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1773,
+      "output_tokens": 116
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.092630666680634,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating the return window is 30 days from delivery. The answer states 'within 30 days of delivery' for most items, which matches the criteria. The extra details about bikes, parts, final-sale items, and return steps do not contradict the criteria.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 562,
+      "output_tokens": 97
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require stating the return window is 30 days from delivery. The answer states 'within 30 days of delivery' for most items, which matches the criteria. The extra details about bikes, parts, final-sale items, and return steps do not contradict the criteria."
+  }
+}

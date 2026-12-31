@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.6356166247278452,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "The warranty covers electric bike batteries and motors for 2 years or 500 charge cycles, whichever comes first.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1761,
+      "output_tokens": 40
+    }
+  }
+}

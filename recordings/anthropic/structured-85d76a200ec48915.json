@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.870320750400424,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating that the left pedal has a reverse thread and is tightened anticlockwise. The answer says the left pedal is the reverse-thread one and to tighten it anticlockwise, which matches both required facts.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 88
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require stating that the left pedal has a reverse thread and is tightened anticlockwise. The answer says the left pedal is the reverse-thread one and to tighten it anticlockwise, which matches both required facts."
+  }
+}

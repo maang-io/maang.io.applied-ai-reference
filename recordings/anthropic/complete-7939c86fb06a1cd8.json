@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.2280169995501637,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Please stop riding the bike now and don't use it for your commute until the brake is checked. A front brake that isn't gripping is a safety problem, so I'm escalating this to a member of our support team, who can advise you on next steps. The help centre doesn't include brake adjustment instructions, so I can't guide you through adjusting it yourself. If the bike is still under warranty, brake failures are treated as urgent and answered the same business day.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1780,
+      "output_tokens": 139
+    }
+  }
+}

@@ -54,11 +54,21 @@ uv run python -m deskmate.evals --answers answers.jsonl --judge   # grade those 
 The dataset is [data/evals/support-v0.jsonl](data/evals/support-v0.jsonl): 20 cases, of which
 10 are normal questions, 6 are edge cases and 4 are traps.
 
+No key? Replay the run that is recorded in `recordings/` (one real run, made on 2026-12-30
+with the default Claude model in `models.yml`):
+
+```bash
+DESKMATE_REPLAY=replay uv run python -m deskmate.evals --judge
+```
+
+It prints the same table every time, because nothing is sent to a model. Your own live run
+will differ a little: model output varies from run to run.
+
 ## Labs
 
 | Tag | Lesson | Adds |
 |---|---|---|
-| `lab-101-040` | Your First Eval | `deskmate.assistant` (DeskMate v0), `deskmate.evals`, the 20-case dataset |
+| `lab-101-040` | Your First Eval | `deskmate.assistant` (DeskMate v0), `deskmate.evals`, the 20-case dataset, one recorded run |
 
 ## Choosing a provider
 
@@ -141,9 +151,9 @@ spend money by accident.
 
 The offline tests run on every push. The live tests cost a few cents and run by hand.
 
-**As of this version, the live tests have not been run against either provider.** The
-adapters follow each SDK's documentation and pass the offline shape tests. Run
-`uv run pytest --live` with your own key before you trust them.
+**Live status.** The Claude adapter passed all four contract tests on 2026-12-30. The OpenAI
+adapter has passed only the offline shape tests: nobody has run it against the real API yet.
+Run `uv run pytest --live` with your own key before you rely on it.
 
 ## Layout
 
@@ -157,6 +167,7 @@ src/deskmate/
 data/
   helpdocs/       Kestrel Bikes help centre articles
   evals/          eval datasets
+recordings/       one recorded live run, for replay without a key
   tickets.jsonl   sample support tickets
 tests/
 ```

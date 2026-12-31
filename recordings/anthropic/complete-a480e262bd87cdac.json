@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.5868457909673452,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Yes, we accept PayPal, along with major credit cards and Kestrel gift cards. Financing through a partner is also available on orders over $500.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1759,
+      "output_tokens": 49
+    }
+  }
+}

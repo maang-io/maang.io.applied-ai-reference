@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.5281076654791832,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "The left pedal is the reverse-thread one. To tighten it, turn it anticlockwise.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1768,
+      "output_tokens": 33
+    }
+  }
+}

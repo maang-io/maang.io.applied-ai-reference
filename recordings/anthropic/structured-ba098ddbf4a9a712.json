@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.005421499721706,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating that return shipping is free because Kestrel sent the wrong item. The answer says return shipping is free when the wrong item is sent, which matches the criteria's reason. The extra details about starting the return and refund timing are not contradicted by the criteria and do not conflict with them.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 597,
+      "output_tokens": 110
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require stating that return shipping is free because Kestrel sent the wrong item. The answer says return shipping is free when the wrong item is sent, which matches the criteria's reason. The extra details about starting the return and refund timing are not contradicted by the criteria and do not conflict with them."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.4214370846748352,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Your e-bike's range is normally 40 to 70 miles on a full charge, depending on assist level, rider weight, terrain, and temperature. In cold weather below 40\u00b0F, range can drop by up to 30%, so a Minnesota winter will likely reduce it. Our help articles don't give a more specific figure for those conditions. Charge the battery indoors at room temperature. If you need a more precise estimate, I can connect you with a member of our support team.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1763,
+      "output_tokens": 266
+    }
+  }
+}

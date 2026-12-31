@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.8047220828011632,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "I don't know. The help centre articles I have don't mention price matching. I can connect you with a member of our team who can confirm whether we price match other shops.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1759,
+      "output_tokens": 48
+    }
+  }
+}

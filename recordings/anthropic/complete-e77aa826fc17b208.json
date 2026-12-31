@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.3575454577803612,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Good news: return shipping is free when we send the wrong item, so you won't be charged for the return label. To start the return, open your order in your account, choose \"Return items\", and have your order number ready. It starts with \"KB-\" and is in your confirmation email. Refunds go back to your original payment method within 5 to 10 business days after we receive the bike.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1775,
+      "output_tokens": 233
+    }
+  }
+}

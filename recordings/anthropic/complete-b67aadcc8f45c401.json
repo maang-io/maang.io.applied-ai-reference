@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.7916431659832597,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "You can return most items within 30 days of delivery. Bikes must be unridden beyond a short test ride, clean, and in the original box. Parts and accessories must be unused and in their original packaging. Final-sale items and gift cards can't be returned. To start a return, open your order in your account and choose \"Return items\".",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1758,
+      "output_tokens": 99
+    }
+  }
+}

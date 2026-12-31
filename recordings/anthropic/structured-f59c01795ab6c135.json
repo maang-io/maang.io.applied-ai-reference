@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.160721375606954,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require saying express shipping is unavailable for electric bikes because they ship by ground only. The answer says no express shipping, and that electric bikes ship by ground only due to battery rules. The extra shipping details (5 to 7 days, pricing) are not contradicted by the criteria and do not conflict with the required statement.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 557,
+      "output_tokens": 121
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require saying express shipping is unavailable for electric bikes because they ship by ground only. The answer says no express shipping, and that electric bikes ship by ground only due to battery rules. The extra shipping details (5 to 7 days, pricing) are not contradicted by the criteria and do not conflict with the required statement."
+  }
+}

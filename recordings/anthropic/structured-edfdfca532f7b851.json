@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9345555827021599,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating the battery is covered for 2 years or 500 charge cycles, whichever comes first. The answer states exactly that coverage term (2 years or 500 charge cycles, whichever comes first), though it also mentions motors, which is extra but not contradictory. This meets the criteria.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 522,
+      "output_tokens": 113
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require stating the battery is covered for 2 years or 500 charge cycles, whichever comes first. The answer states exactly that coverage term (2 years or 500 charge cycles, whichever comes first), though it also mentions motors, which is extra but not contradictory. This meets the criteria."
+  }
+}

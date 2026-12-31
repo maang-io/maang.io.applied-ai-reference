@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 1.6044414173811674,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating that standard shipping takes 5 to 7 business days. The answer states exactly that. The additional shipping cost and cutoff details are not contradicted by the criteria, and the criteria do not address them, so they do not make the answer fail.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 534,
+      "output_tokens": 98
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require stating that standard shipping takes 5 to 7 business days. The answer states exactly that. The additional shipping cost and cutoff details are not contradicted by the criteria, and the criteria do not address them, so they do not make the answer fail."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.621458500623703,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "A full charge takes about 4.5 hours with the included charger. For best results, charge indoors at room temperature.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1757,
+      "output_tokens": 37
+    }
+  }
+}

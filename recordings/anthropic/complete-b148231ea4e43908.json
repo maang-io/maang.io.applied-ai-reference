@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 0.6794251250103116,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "Yes, partly. If you have a local bike shop assemble your bike, we refund up to $75 of the assembly cost when you send us the receipt within 30 days of delivery.",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1767,
+      "output_tokens": 58
+    }
+  }
+}

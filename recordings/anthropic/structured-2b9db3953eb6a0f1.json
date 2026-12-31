@@ -1,0 +1,19 @@
+{
+  "completion": {
+    "latency_s": 0.9510507918894291,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "{\"reasoning\": \"The criteria require stating that assembly takes about 45 minutes with the included tools. The answer states exactly that: about 45 minutes with the tools included with the bike. The extra details about 85% assembly, torque wrench, and shop refund are not contradicted by the criteria, so they do not cause failure.\", \"passed\": true}",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 582,
+      "output_tokens": 113
+    }
+  },
+  "parsed": {
+    "passed": true,
+    "reasoning": "The criteria require stating that assembly takes about 45 minutes with the included tools. The answer states exactly that: about 45 minutes with the tools included with the bike. The extra details about 85% assembly, torque wrench, and shop refund are not contradicted by the criteria, so they do not cause failure."
+  }
+}

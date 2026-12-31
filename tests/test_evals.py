@@ -128,3 +128,24 @@ def test_the_payment_case_rejects_a_wrong_no():
     assert contains_all(case, "Yes, we accept PayPal.").passed
     wrong = "No, we do not accept PayPal."
     assert not (contains_all(case, wrong).passed and contains_none(case, wrong).passed)
+
+
+def test_the_recorded_run_replays_without_a_key(monkeypatch, capsys):
+    """recordings/ holds one real run of the eval. Replaying it needs no key and never changes.
+
+    If this fails after you changed the prompt, the help articles or the dataset, record again:
+    DESKMATE_REPLAY=record uv run python -m deskmate.evals --judge
+    """
+    import sys
+
+    from deskmate.evals import __main__ as cli
+
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.setenv("LLM_PROVIDER", "anthropic")
+    monkeypatch.setenv("DESKMATE_REPLAY", "replay")
+    monkeypatch.setenv("DESKMATE_RECORDINGS", str(DATASET.parents[2] / "recordings"))
+    monkeypatch.setattr(sys, "argv", ["evals", "--judge"])
+    cli.main()
+    out = capsys.readouterr().out
+    assert "total   18/20 = 90%" in out
+    assert "return-refund-time        normal  FAIL    max_words (82 words)" in out

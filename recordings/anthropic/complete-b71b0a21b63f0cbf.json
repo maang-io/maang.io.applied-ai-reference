@@ -1,0 +1,15 @@
+{
+  "completion": {
+    "latency_s": 1.6372647918760777,
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "stop_reason": "end",
+    "text": "The return label for a helmet costs $8, which is taken from your refund. It's free if the helmet arrived damaged or we sent the wrong item. To qualify, the helmet must be unused and in its original packaging, and it can't be a final-sale item. To start a return, open the order in your account and choose \"Return items.\"",
+    "tool_calls": [],
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 1765,
+      "output_tokens": 271
+    }
+  }
+}
