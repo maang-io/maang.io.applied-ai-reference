@@ -1,0 +1,10 @@
+{"id": "Q01", "kind": "shared", "question": "How long does standard shipping take?", "passage": "shipping#2"}
+{"id": "Q02", "kind": "shared", "question": "How long does a full charge take?", "passage": "ebikes#2"}
+{"id": "Q03", "kind": "shared", "question": "Are brake pads covered by the warranty?", "passage": "warranty#5"}
+{"id": "Q04", "kind": "shared", "question": "Can I cancel an order after placing it?", "passage": "orders-and-payment#2"}
+{"id": "Q05", "kind": "shared", "question": "How much does the return label cost for a bike?", "passage": "returns#5"}
+{"id": "Q06", "kind": "paraphrase", "question": "When will I get my money back?", "passage": "returns#6"}
+{"id": "Q07", "kind": "paraphrase", "question": "Can I take my electric bicycle on a plane?", "passage": "ebikes#5"}
+{"id": "Q08", "kind": "paraphrase", "question": "How far can I go before the battery runs out?", "passage": "ebikes#1"}
+{"id": "Q09", "kind": "paraphrase", "question": "My card was refused at checkout. Was I charged?", "passage": "orders-and-payment#5"}
+{"id": "Q10", "kind": "paraphrase", "question": "Do you deliver to a post office box?", "passage": "shipping#5"}

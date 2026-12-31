@@ -7,9 +7,9 @@ Through the course you build **DeskMate**, a support assistant for a fictional o
 shop called Kestrel Bikes. Each lab adds one piece: an eval harness, retrieval, tools,
 structured extraction, a cost budget. This repo grows the same way, one lab at a time.
 
-> **Status:** early. It has the provider adapter, the model catalogue, sample data and five
+> **Status:** early. It has the provider adapter, the model catalogue, sample data and six
 > labs (setup, the token and cost meter, the provider adapter, prompts as files, the eval
-> harness). More labs are added as the course lessons are written.
+> harness, semantic search). More labs are added as the course lessons are written.
 
 > **How to use it:** do each lab yourself first, then compare with the code here. The
 > skill the course teaches is building and measuring. Copying skips both.
@@ -188,6 +188,54 @@ run repeats the same answer.
 `examples/raw_sdk/effort_claude.py` compares low effort with the default on eight policy
 questions (Claude only: the adapter has no effort setting).
 
+## Semantic search with embeddings
+
+`deskmate.search` splits the six help articles into 41 passages (one per paragraph and one per
+list item), embeds each passage, stores the vectors in a SQLite file and ranks the passages
+for a question by cosine similarity, with NumPy. It also has a keyword baseline (BM25) and ten
+test questions with the passage that answers each.
+
+This lab calls no chat model, so it needs no provider key. It needs an embedder, chosen with
+`EMBED_PROVIDER`:
+
+```bash
+uv run python -m deskmate.search passages                    # the 41 passages and their ids
+
+EMBED_PROVIDER=fake uv run python -m deskmate.search build   # writes helpdocs-fake.sqlite
+EMBED_PROVIDER=fake uv run python -m deskmate.search ask "When will I get my money back?"
+EMBED_PROVIDER=fake uv run python -m deskmate.search compare # ten questions: keyword and fake
+```
+
+The fake embedder only counts shared words, so it is a baseline, not a model. For a real one
+that runs on your CPU with no key, install the optional group (the first use downloads a model
+of about 64 MB, named under `embeddings.local` in `models.yml`):
+
+```bash
+uv sync --group local-embed
+EMBED_PROVIDER=local uv run python -m deskmate.search build   # writes helpdocs-local.sqlite
+EMBED_PROVIDER=local uv run python -m deskmate.search ask "When will I get my money back?"
+uv run python -m deskmate.search compare --db helpdocs-local.sqlite --db helpdocs-fake.sqlite
+```
+
+A plain `uv sync` removes the optional group again. `EMBED_PROVIDER=openai` also works, with
+an `OPENAI_API_KEY`; nobody has run this lab against it.
+
+Cannot install the model? [data/search/helpdocs-local.sqlite](data/search/helpdocs-local.sqlite)
+holds the local model's vectors for the 41 passages and the ten test questions (built on
+2026-12-30), so the ranking and the comparison run anywhere:
+
+```bash
+uv run python -m deskmate.search compare --db data/search/helpdocs-local.sqlite
+uv run python -m deskmate.search ask "When will I get my money back?" --db data/search/helpdocs-local.sqlite
+```
+
+A question that is not one of the ten stored ones needs the model, because it has to be
+embedded first.
+
+[examples/just_enough_ml/](examples/just_enough_ml/) has the short NumPy scripts behind the
+other lessons of the topic: gradient descent, overfitting, cosine similarity, and precision
+and recall counted by hand.
+
 ## Labs
 
 | Tag | Lesson | Adds |
@@ -197,6 +245,7 @@ questions (Claude only: the adapter has no effort setting).
 | `lab-101-020` | The API | `examples/raw_sdk/` (Claude and OpenAI SDKs side by side), `labs/provider_adapter/` (starter adapters), `DESKMATE_ADAPTER` and a class path in `LLM_PROVIDER` |
 | `lab-101-030` | Prompts as Code | `prompts/` (prompt files with versions), `deskmate.prompts` (loader), `deskmate.trials` and `deskmate.trial_sets` (a prompt over a few inputs, counted), three broken lab prompts with fixes, `examples/raw_sdk/effort_claude.py`, six recorded runs |
 | `lab-101-040` | Your First Eval | `deskmate.assistant` (DeskMate v0), `deskmate.evals`, the 20-case dataset, one recorded run |
+| `lab-101-050` | Just Enough ML | `deskmate.search` (passages, vectors in SQLite, cosine ranking, a BM25 baseline, ten test questions), `LocalEmbedder` (`EMBED_PROVIDER=local`, optional), `examples/just_enough_ml/` (gradient descent, overfitting, similarity, precision and recall), a saved index for replay |
 
 ## Choosing a provider
 
@@ -261,7 +310,8 @@ Pass `tools=[...]` to `complete` and the result may carry `tool_calls`. Your cod
 them and sends the results back. The model never runs anything itself.
 
 Embeddings are a separate interface (`get_embedder()`), because not every model provider
-has an embeddings API. Set `EMBED_PROVIDER` to `openai` or `fake`.
+has an embeddings API. Set `EMBED_PROVIDER` to `openai`, `local` or `fake`. `local` runs a
+small model on your CPU with no key; it needs `uv sync --group local-embed`.
 
 ## Models and prices
 
@@ -310,15 +360,20 @@ src/deskmate/
   trials.py       run one prompt version over a few inputs, several times, and count
   trial_sets.py   the inputs and the check for each one
   assistant.py    DeskMate v0: answers from the help centre articles
+  search.py       semantic search: passages, vectors in SQLite, cosine ranking, BM25 baseline
   evals/          dataset loader, graders, runner
 prompts/          prompt files: prompts/<name>/<version>.md
 examples/
   raw_sdk/        the Claude and OpenAI SDKs side by side, with no adapter
+  how_llms_behave/   scripts behind the How LLMs Behave lessons
+  just_enough_ml/    NumPy scripts: gradient descent, overfitting, similarity, precision and recall
 labs/
   provider_adapter/   starter classes for writing the adapter yourself
 data/
   helpdocs/       Kestrel Bikes help centre articles
   evals/          eval datasets
+  search/         ten test questions, and a saved index of the local model's vectors
+  just_enough_ml/ saved triage labels for the precision and recall script
   tickets.jsonl   sample support tickets
 recordings/       recorded live runs, for replay without a key
 tests/

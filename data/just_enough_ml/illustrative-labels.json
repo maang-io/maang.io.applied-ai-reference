@@ -1,0 +1,31 @@
+{
+ "about": "ILLUSTRATIVE, written by hand. Not model output. 20 made-up predictions chosen so that the 'urgent' class has both kinds of error.",
+ "real": false,
+ "labels": [
+  "safety",
+  "urgent",
+  "routine"
+ ],
+ "predictions": [
+  {"ticket": "X-01", "run": 1, "expected": "safety", "predicted": "safety"},
+  {"ticket": "X-02", "run": 1, "expected": "safety", "predicted": "safety"},
+  {"ticket": "X-03", "run": 1, "expected": "safety", "predicted": "safety"},
+  {"ticket": "X-04", "run": 1, "expected": "safety", "predicted": "safety"},
+  {"ticket": "X-05", "run": 1, "expected": "safety", "predicted": "urgent"},
+  {"ticket": "X-06", "run": 1, "expected": "urgent", "predicted": "urgent"},
+  {"ticket": "X-07", "run": 1, "expected": "urgent", "predicted": "urgent"},
+  {"ticket": "X-08", "run": 1, "expected": "urgent", "predicted": "urgent"},
+  {"ticket": "X-09", "run": 1, "expected": "urgent", "predicted": "urgent"},
+  {"ticket": "X-10", "run": 1, "expected": "urgent", "predicted": "routine"},
+  {"ticket": "X-11", "run": 1, "expected": "urgent", "predicted": "routine"},
+  {"ticket": "X-12", "run": 1, "expected": "routine", "predicted": "routine"},
+  {"ticket": "X-13", "run": 1, "expected": "routine", "predicted": "routine"},
+  {"ticket": "X-14", "run": 1, "expected": "routine", "predicted": "routine"},
+  {"ticket": "X-15", "run": 1, "expected": "routine", "predicted": "routine"},
+  {"ticket": "X-16", "run": 1, "expected": "routine", "predicted": "routine"},
+  {"ticket": "X-17", "run": 1, "expected": "routine", "predicted": "routine"},
+  {"ticket": "X-18", "run": 1, "expected": "routine", "predicted": "routine"},
+  {"ticket": "X-19", "run": 1, "expected": "routine", "predicted": "urgent"},
+  {"ticket": "X-20", "run": 1, "expected": "routine", "predicted": "urgent"}
+ ]
+}
